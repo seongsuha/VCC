@@ -141,9 +141,11 @@ class ContextManager:
     `OK`, `PRUNED` or `HARD_LIMIT_EXCEEDED`. The stored history is never modified — pruning
     produces a view, so the trajectory written at the end is the whole conversation, including the
     parts the model stopped seeing.
+
+    `max_context_tokens` left as None is set by the loop it is handed to, from its model's window.
     """
 
-    def __init__(self, *, max_context_tokens: int, token_limit: int = 240_000,
+    def __init__(self, *, max_context_tokens: int | None = None, token_limit: int = 240_000,
                  model: str = "gpt-4o", tokenizer_path: str | None = None,
                  function_tokens: int = 0, prompts_dir: Path | None = None) -> None:
         self.token_limit = token_limit

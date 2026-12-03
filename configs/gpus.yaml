@@ -15,7 +15,7 @@
 # `evo doctor` asserts no GPU is claimed twice within a mode.
 
 cluster:
-  # Hosts nothing is scheduled on, such as a login node.
+  # Hosts the external solver's allocation is never placed on.
   never_use: []
 
 single_node:

@@ -60,7 +60,7 @@ class ProposerUnavailable(RuntimeError):
 DEFAULTS = {
     # Pinned, not the `opus` alias. An alias is whatever is current, and a three-day run that starts on
     # one model and finishes on another has no single proposer in it.
-    "model": "claude-opus-5",
+    "model": "claude-opus-5-5",
     "timeout_s": 2400,
     "effort": "high",
     "tools": list(claude.TOOLS_DEFAULT),

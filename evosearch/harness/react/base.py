@@ -145,8 +145,10 @@ class ReactLoop:
         #: `call_server` and cleared at the start of each one, so "did the server answer at all"
         #: is a fact about this turn rather than about some earlier turn that did.
         self.last_reply: Any = None
-        self.context = context or ContextManager(model=model,
-                                                 max_context_tokens=self.conversation_window())
+        self.context = context or ContextManager(model=model)
+        # A candidate's own manager may leave the hard limit unset; it is this model's window.
+        if self.context.max_context_tokens is None:
+            self.context.max_context_tokens = self.conversation_window()
         self.context.function_tokens = ContextManager.function_token_cost(self.schemas, model)
 
     # ── what a family must provide ────────────────────────────────────────────

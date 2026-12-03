@@ -186,7 +186,9 @@ def build(args: argparse.Namespace) -> int:
 
     from evosearch import services
 
-    writer = ElasticsearchWriter(args.es_url or services.es_url())
+    # A representation that declares no index writes nothing to Elasticsearch, and needs no address.
+    writer = (ElasticsearchWriter(args.es_url or services.es_url())
+              if representation.indices() else None)
 
     if args.prepare:
         for spec, owner in representation.owned_specs():

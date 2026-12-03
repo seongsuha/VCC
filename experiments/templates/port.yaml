@@ -12,7 +12,7 @@
 # soccer      soccer_deploy_21-22_to_24-25_100
 # hockey      hockey_deploy_19-20_to_23-24_100
 
-instruction: ../common/PORTING.md
+instruction: ../common/TRANSFER.md
 
 source_system:
   run: <compile run id>          # a run of experiments/templates/compile.yaml
@@ -27,6 +27,7 @@ deployment_agent:
   timeout_s: 2400
   repair_attempts: 5
   corpus_access: target          # the deployment agent reads the target corpus
+# A basketball game. For another target sport, ask about a game in the target corpus.
 smoke_questions:
   - "Which two teams played in the game with game_id 176417?"
 

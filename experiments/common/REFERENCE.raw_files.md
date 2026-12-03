@@ -311,7 +311,7 @@ A custom context manager can be passed through `loop_kwargs`:
 class Candidate(RawFilesAgent):
     representation = RawFiles
     loop_kwargs = {
-        "context": MyContextManager(token_limit=180_000),
+        "context": MyContextManager(max_context_tokens=240_000, token_limit=180_000),
     }
 ```
 
@@ -444,8 +444,7 @@ tool name to the settings that tool is constructed with.
 system prompt.
 
 `RawFiles.env_description()` returns the corpus's own description of itself,
-`<corpus root>.descriptions/raw_files.txt` (in the workspace, `corpus/descriptions/raw_files.txt`),
-read from the corpus the build was made on: its directory layout, seasons, game count, file sizes,
+`<corpus root>.descriptions/raw_files.txt`, read from the corpus the build was made on: its directory layout, seasons, game count, file sizes,
 the structure of `clips_metadata.json`, and one example of each file type. It describes the source
 corpus, so a candidate that lays out its own tree describes that tree by overriding
 `env_description()`.

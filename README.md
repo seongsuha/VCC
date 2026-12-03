@@ -44,9 +44,19 @@ curl http://<es-host>:9200
 You also need:
 
 - a SLURM cluster with one 8-GPU node (the agent model on four GPUs, a tool model on one, the
-  embedder on two);
-- the [Claude Code](https://claude.com/claude-code) CLI, `claude`, on `PATH`. It is the proposer;
+  embedder on two). Evaluation workers are separate jobs placed on that node with no GPU request,
+  and they use its embedder GPUs, so SLURM must let a second job onto the held node and must not
+  confine a job to the GPUs it requested;
+- this checkout on a filesystem the login node and the GPU node share, and network access from
+  where you start `evo` to the node's model ports (8093, 8095, 8096-8097, and 8193 for the
+  external solver);
+- the [Claude Code](https://claude.com/claude-code) CLI, `claude`, on `PATH` and signed in with a
+  Claude subscription. It is the proposer. The loop removes `ANTHROPIC_API_KEY` from its
+  environment and runs it with `--dangerously-skip-permissions` inside each run's workspace;
 - for GPT agents, `OPENAI_API_KEY=...` in `secrets.env` (git-ignored).
+
+The SLURM time limits in `slurm/node.slurm` and `configs/gpus.yaml` are 14 days. Lower them if
+your partition allows less.
 
 ## Data
 
@@ -88,7 +98,7 @@ Some hockey box scores are longer and are cut.
 | Where | What |
 |---|---|
 | `services.env` | `VCC_ES_URL`, the Elasticsearch address |
-| `configs/gpus.yaml` | GPU layout, the models the node serves, the SLURM allocation; hosts to avoid under `cluster.never_use` |
+| `configs/gpus.yaml` | GPU layout, the models the node serves, the SLURM allocation; hosts the external solver must avoid under `cluster.never_use` |
 | `slurm/node.slurm`, `slurm/evaluate.slurm`, `configs/gpus.yaml` (`external_solver.allocation.partition`) | the SLURM partition, `gpu` as shipped |
 | `CONDA_PROFILE`, `CONDA_ENV` | how SLURM jobs activate the environment |
 
@@ -185,11 +195,11 @@ and its tools) and `effective_skills.json` (its research skills).
 Video mode `oracle` is the paper's ground-truth descriptions and `default` its generated
 descriptions. The last one is the soccer version ported to basketball.
 
-To evaluate one, build its own representation and run it as it is:
+To evaluate one, build its own representation on the corpus its row names, and run it as it is:
 
 ```bash
 scripts/build_on_node.sh --candidate compiled/<version>/candidate.py \
-    --sport basketball --video-mode oracle --game-set 18-19_to_21-22 --shards 8
+    --sport <sport> --video-mode <oracle|default> --game-set <seasons> --shards 8
 
 mkdir experiments/<version>
 cp experiments/templates/compile.yaml experiments/<version>/experiment.yaml
@@ -202,7 +212,8 @@ evo run --experiment <version> --prepare-only
 evo test --run <run id> --candidate iter_000 --name test
 ```
 
-For the unseen-sport version, add `--set basketball_deploy_18-19_to_22-23_100` to `evo test`.
+The unseen-sport version is built on basketball 18-19_to_22-23; add
+`--set basketball_deploy_18-19_to_22-23_100` to its `evo test`.
 
 ## Agents and models
 

@@ -259,7 +259,7 @@ A custom context manager can be passed through `loop_kwargs`:
 class Candidate(VideoResearchAgent):
     representation = FlatES
     loop_kwargs = {
-        "context": MyContextManager(token_limit=180_000),
+        "context": MyContextManager(max_context_tokens=240_000, token_limit=180_000),
     }
 ```
 
@@ -377,8 +377,7 @@ and returns configured tool instances. Tool names must be unique within a toolse
 system prompt.
 
 `FlatES.env_description()` returns the corpus's own description of itself,
-`<corpus root>.descriptions/flat_es.txt` (in the workspace, `corpus/descriptions/flat_es.txt`),
-read from the corpus the build was made on — each source, what it cannot tell you, and one example
+`<corpus root>.descriptions/flat_es.txt`, read from the corpus the build was made on — each source, what it cannot tell you, and one example
 of each — with the search tools' paging note filled in.
 
 ---

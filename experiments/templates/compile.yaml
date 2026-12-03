@@ -71,6 +71,7 @@ objectives:
 loop:
   iterations: 10                 # 0 evaluates the agent as it is, without compilation
   skill: ../common/SKILL.md      # ../common/STATIC.md when iterations is 0
+  # A basketball game. For another sport, ask about a game in that sport's corpus.
   smoke_question: Which two teams played in the game with game_id 176417?
   parent_choice: proposer
   repair_attempts: 5

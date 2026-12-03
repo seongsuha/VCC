@@ -15,8 +15,10 @@ every code path rather than only this one. The checks here refuse redirection to
 in-place flags as well, but they do not parse `awk` or `sed` scripts, so they are not what closes it.
 
 **Reading outside the corpus rests on the checks alone** — no absolute path, no `..`, no redirection
-to a file, no command substitution. That is sound for commands whose arguments can be read as
-arguments, but `awk` and `sed` carry scripting languages of their own that are not parsed here.
+to a file, no command substitution, no variable, `~` or brace expansion — and on the command
+inheriting nothing of the caller's environment but `PATH` and the locale. That is sound for commands
+whose arguments can be read as arguments, but `awk` and `sed` carry scripting languages of their own
+that are not parsed here.
 `awk`'s `system()` is refused by name; `sed`'s `e` is not. So this side holds against mistakes rather than against
 intent, which is the right shape for a solver we run ourselves against a corpus we own — but it is
 worth knowing which of the two guarantees is which.
@@ -24,7 +26,9 @@ worth knowing which of the two guarantees is which.
 
 from __future__ import annotations
 
+import os
 import shlex
+import string
 import subprocess
 from pathlib import Path
 from typing import Any
@@ -70,6 +74,26 @@ FORBIDDEN_SYNTAX = {
     "\r": "a carriage return starts a second command",
     "system(": "awk's system() runs another command, and its script is one opaque argument",
 }
+
+#: Expansions bash makes outside single quotes, after these checks have read the command. Each turns
+#: an argument that looks local into a path anywhere: `$PROJECT_ROOT/x`, `~/x` and `{..,x}/y`.
+EXPANSIONS = {
+    "$": "a `$` outside single quotes expands a variable; put a literal `$` inside single quotes",
+    "~": "`~` expands to a home directory outside the corpus",
+    "{": "a brace list expands into paths that are never checked",
+}
+
+#: What may follow a `$` for bash to expand it: a name, a positional or special parameter, a brace or
+#: a parenthesis. After anything else — the `$` that ends a `grep` pattern, say — it is a literal `$`.
+EXPANDS_AFTER_DOLLAR = set(string.ascii_letters + string.digits + "_{(@*#?$!-")
+
+#: Escapes inside `$'...'` that can spell any character, `/` and `.` included. `\t` and the other
+#: plain escapes cannot.
+SPELLING_ESCAPES = set("xuUc01234567")
+
+#: What the command inherits from the process the agent runs in. Everything else stays behind, so
+#: no credential or project path is there to be printed.
+INHERITED = ("PATH", "LANG")
 
 #: The punctuation bash acts on rather than passes to a command. Given to the lexer, so that quoting
 #: decides which occurrences count — a `|` inside a `grep` pattern is part of the pattern, and a `>`
@@ -118,8 +142,9 @@ class ShellTool(Tool):
          "description": 'A command, e.g. "ls", "find . -name clips_metadata.json", or '
                         '"grep -n \'search term\' relative/path/clips_metadata.json". '
                         'Pipes, `;`, `&&` and `2>/dev/null` all '
-                        'work. There are no shell keywords such as `for` and `while`, no `$( )`, '
-                        'and nothing can be written to a file.'},
+                        'work. There are no shell keywords such as `for` and `while`, no `$( )` '
+                        'or `$` variables outside single quotes, and nothing can be written to a '
+                        'file.'},
     ]
 
     def run(self, command: str = "", **_: Any) -> Any:
@@ -130,9 +155,11 @@ class ShellTool(Tool):
             raise ToolError("give a command to run")
 
         self._check(command)
+        environment = {key: value for key, value in os.environ.items()
+                       if key in INHERITED or key.startswith("LC_")}
         completed = subprocess.run(
-            command, shell=True, cwd=str(root), capture_output=True, text=True, errors="replace",
-            timeout=self.settings.get("timeout", TIMEOUT_SECONDS))
+            command, shell=True, cwd=str(root), env=environment, capture_output=True, text=True,
+            errors="replace", timeout=self.settings.get("timeout", TIMEOUT_SECONDS))
 
         output = completed.stdout
         limit = self.settings.get("max_output_chars", MAX_OUTPUT_CHARS)
@@ -160,6 +187,10 @@ class ShellTool(Tool):
         for text, why in FORBIDDEN_SYNTAX.items():
             if text in command:
                 raise ToolError(f"{text!r} is not allowed: {why}.")
+
+        expansion = _expansion(command)
+        if expansion:
+            raise ToolError(f"{expansion!r} is not allowed: {EXPANSIONS[expansion]}.")
 
         try:
             stages = _pipeline(command)
@@ -235,6 +266,66 @@ def _pipeline(command: str) -> list[list[str]]:
         else:
             stages.append([])
     return stages
+
+
+def _expansion(command: str) -> str | None:
+    """The first of `EXPANSIONS` bash would make in this command, or None.
+
+    Read the way bash reads quotes: nothing expands inside single quotes, a backslash makes the next
+    character literal, and inside double quotes `$` still expands while `~` and braces do not. A `$`
+    counts only before what bash expands (see `EXPANDS_AFTER_DOLLAR`), and `$'...'` stays allowed
+    unless bash could read a path in it that the checks cannot (see `_ansi_c_end`). A brace pair counts only when it lists (`{a,b}`) or
+    ranges (`{a..b}`), so `xargs -I {}` stays allowed.
+    """
+    single = double = False
+    index = 0
+    while index < len(command):
+        char = command[index]
+        if single:
+            single = char != "'"
+        elif char == "\\":
+            index += 1
+        elif char == "'" and not double:
+            single = True
+        elif char == '"':
+            double = not double
+        elif char == "$" and not double and command[index + 1:index + 2] == '"':
+            # `$"..."` is a translated string: bash drops the `$` the checks read as part of a path.
+            return "$"
+        elif char == "$" and not double and command[index + 1:index + 2] == "'":
+            end = _ansi_c_end(command, index + 2)
+            if end is None:
+                return "$"
+            index = end
+        elif char == "$" and command[index + 1:index + 2] in EXPANDS_AFTER_DOLLAR:
+            return "$"
+        elif not double and char == "~" and (index == 0 or command[index - 1] in " \t|&;<>=:"):
+            return "~"
+        elif not double and char == "{":
+            end = command.find("}", index)
+            if end != -1 and ("," in command[index:end] or ".." in command[index:end]):
+                return "{"
+        index += 1
+    return None
+
+
+def _ansi_c_end(command: str, start: int) -> int | None:
+    """Where the `$'...'` whose body begins at `start` closes, or None if bash could read a path in it
+    that the checks, which see a `$` bash drops, cannot: an empty body, a `/` or `.`, or an escape
+    that spells any character. An unclosed one runs to the end, where the parse refuses it."""
+    index = start
+    while index < len(command):
+        if command[index] in "/.":
+            return None
+        if command[index] == "\\":
+            if command[index + 1:index + 2] in SPELLING_ESCAPES:
+                return None
+            index += 2
+            continue
+        if command[index] == "'":
+            return index if index > start else None
+        index += 1
+    return len(command)
 
 
 def _xargs_command(arguments: list[str]) -> list[str]:
