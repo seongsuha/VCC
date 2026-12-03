@@ -1,0 +1,36 @@
+# Port a compiled corpus to an unseen corpus or an unseen sport.
+#
+# Copy this file to experiments/<name>/deploy.yaml and change the fields marked below. As written,
+# it ports the basketball corpus compiled on four seasons to the corpus with a fifth season added.
+# The folder's name is the deployment's name.
+#
+# Unseen corpus: the source run and the target build are the same sport.
+# Unseen sport: the source run is a different sport.
+#
+# Held-out sets, per target:
+# basketball  basketball_deploy_18-19_to_22-23_100
+# soccer      soccer_deploy_21-22_to_24-25_100
+# hockey      hockey_deploy_19-20_to_23-24_100
+
+instruction: ../common/PORTING.md
+
+source_system:
+  run: <compile run id>          # a run of experiments/templates/compile.yaml
+  candidate: <iter_NNN>          # the compiled version `evo select` chose
+target:
+  baseline_build: <build_id>/<build_exec_id>   # the build scripts/build_on_node.sh made for the target corpus
+held_out_sets: [basketball_deploy_18-19_to_22-23_100]
+
+deployment_agent:
+  model: claude-opus-5-5
+  effort: high
+  timeout_s: 2400
+  repair_attempts: 5
+  corpus_access: target          # the deployment agent reads the target corpus
+smoke_questions:
+  - "Which two teams played in the game with game_id 176417?"
+
+evaluation:
+  question_timeout_s: 10800
+build:
+  shards: 8

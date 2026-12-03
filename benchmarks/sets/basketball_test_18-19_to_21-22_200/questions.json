@@ -1,0 +1,802 @@
+[
+ {
+  "id": "q:5589d2b435f76c63",
+  "question": "Brooklyn and Cleveland needed three overtimes to settle their February 2019 game in Cleveland. Which player was the first to foul out?"
+ },
+ {
+  "id": "q:f2d7505ac29d0f1c",
+  "question": "Two Miami starters were hurt in Game 1 of the 2020 NBA Finals and both missed the next two games. How many three-pointers did Jimmy Butler attempt across those two games?"
+ },
+ {
+  "id": "q:78b98ab1ae8ab4fc",
+  "question": "Late in Chicago's January 2020 home win over San Antonio, Jim Boylen intentionally fouled a Spurs big man to keep the ball away from DeMar DeRozan. Across those intentional free-throw trips and Chicago's possession immediately after each one, what was the combined score between the two teams?"
+ },
+ {
+  "id": "q:b853c6e29e8661fb",
+  "question": "In Milwaukee's first game after the 2020 season restart, a late replay review against Boston overturned a charge on Giannis Antetokounmpo that would have been his sixth foul. From that play through the final buzzer, how did Giannis's scoring total compare with Boston's?"
+ },
+ {
+  "id": "q:1fbac49c8dcb9da6",
+  "question": "Damian Lillard's franchise-record run of consecutive 30-point games in early 2020 ended when Denver held him to 21. Compared with his 2019-20 season as a whole, how much larger a share of his points came from three-pointers during that run?"
+ },
+ {
+  "id": "q:6f431e3d7de10d5a",
+  "question": "Miami scored 22 straight points to beat Atlanta in overtime on December 10, 2019, after trailing by six in the final minute of regulation. How many of those 22 points came on baskets Duncan Robinson either made or assisted?"
+ },
+ {
+  "id": "q:6dcfb26fb200eda0",
+  "question": "Kristaps Porzingis left Dallas's first of two April 2021 home games against the Lakers with a sprained left ankle and missed the rematch two nights later. From his final basket in the first game through the end of the rematch, what was Dallas's combined scoring margin over the Lakers?"
+ },
+ {
+  "id": "q:8e374bde7fe083e6",
+  "question": "Denver beat the Clippers in their first meeting of 2019-20 while Paul George was sidelined, and the Clippers won the rematch with George back. Among the Clippers who scored in both games, how did their combined scoring change from the first meeting to the rematch?"
+ },
+ {
+  "id": "q:55d38d99daeb1c62",
+  "question": "Bobby Portis scored 28 points against his former team in the Knicks' first win of the 2019-20 season, then scored 7 in the rematch two weeks later. How did his number of unassisted made field goals change between the two games?"
+ },
+ {
+  "id": "q:1d1c4800dcb6959d",
+  "question": "Minnesota turned over much of its roster at the February 2020 trade deadline. Over the Timberwolves' remaining games before the season was suspended, what share of the team's points came from the players acquired in those deadline deals?"
+ },
+ {
+  "id": "q:4e141092f2bb5b3a",
+  "question": "Stephen Curry made nine 3-pointers as Golden State beat Portland in Game 1 of the 2019 Western Conference finals, and the Blazers changed their approach for Game 2 after repeatedly leaving him wide open in one particular action. How did the number of uncontested 3-point attempts Curry got out of that action change from Game 1 to Game 2?"
+ },
+ {
+  "id": "q:0ce4f6b27cec7624",
+  "question": "After the Knicks beat the Clippers at Madison Square Garden on January 23, 2022, Tyronn Lue said the Clippers' plan had been to keep RJ Barrett from getting to one side, and that Barrett kept getting there anyway. Over Barrett's 2021-22 season, how did his success on shots off drives to that side compare with his shots off drives the other way?"
+ },
+ {
+  "id": "q:c03b019918cbb010",
+  "question": "Toronto fell behind Dallas 83-53 late in the third quarter in December 2019 before completing a 30-point comeback. Which Raptor scored during the comeback after having been scoreless up to the 83-53 point?"
+ },
+ {
+  "id": "q:1dea328a960050e9",
+  "question": "Late in Portland's 113-110 loss at San Antonio on Oct. 28, 2019, Damian Lillard scored 18 straight points, and Gregg Popovich said afterward that Lillard 'drove it too easily.' During that 18-point burst, what share of Lillard's shots came in the restricted area, compared with his share of shots there over the 2019-20 season?"
+ },
+ {
+  "id": "q:d7d1b03a0d7a461f",
+  "question": "Miami beat Charlotte in double overtime on Feb. 17, 2022, but the Hornets were upset that officials never stopped play to review one of Kyle Lowry's overtime 3-pointers, which replays showed should have counted for only two points. If that basket had been scored correctly and everything else had played out exactly the same, which play would have won the game for Charlotte?"
+ },
+ {
+  "id": "q:e20f74a165ba6511",
+  "question": "In Boston's January 2021 win at Miami, the Heat erased a late 10-point deficit before Payton Pritchard's putback won it for the Celtics. Which Celtic was at fault defensively on both of Duncan Robinson's 3-pointers during Miami's tying run?"
+ },
+ {
+  "id": "q:76a766a8db04b3dc",
+  "question": "Chicago beat San Antonio 110-109 on Jan. 27, 2020, after the Bulls began deliberately fouling one of the Spurs' big men late in the fourth quarter, a decision Jim Boylen said was meant to take the ball out of DeMar DeRozan's hands. How did DeRozan's share of San Antonio's fourth-quarter points change once Chicago started doing that?"
+ },
+ {
+  "id": "q:3666b912a0b7b7a9",
+  "question": "Kyle Lowry's first rest in Game 4 of Toronto's 2020 Eastern Conference semifinal against Boston came late in the first quarter, and it was his first break in game action since late in the first quarter of Game 3. How much game time did Lowry play without a break over that stretch?"
+ },
+ {
+  "id": "q:d41fd1f3c670e62b",
+  "question": "Toronto routed Philadelphia 125-89 in Game 5 of their 2019 Eastern Conference semifinal to take a 3-2 series lead, setting a franchise playoff record with 16 3-pointers on a night built around not making Kawhi Leonard carry the whole offense. How did the number of different Raptors who made a 3-pointer in Game 5 compare with the most in any of the series' first four games?"
+ },
+ {
+  "id": "q:0330d3ae9da0a0fa",
+  "question": "Rick Carlisle said that Luka Doncic's neck injury in Game 4 of Dallas's 2021 first-round series against the Clippers left him unable to turn his head to the left. What share of Doncic's drives went to his left in that game, compared with his usual split over the 2020-21 season?"
+ },
+ {
+  "id": "q:548c88cf0c19000e",
+  "question": "In January 2021, Denver won a double-overtime game in Phoenix the night after it had also beaten the Suns there in overtime. What share of the Nuggets' points across the three overtime periods of those two games did Nikola Jokic score?"
+ },
+ {
+  "id": "q:906e1fec8f27b737",
+  "question": "In his final home game, on April 9, 2019, Dirk Nowitzki threw down a second-half dunk, only his second of the season. Who passed him the ball on each of those first two dunks of his final season?"
+ },
+ {
+  "id": "q:1142d269fa780ece",
+  "question": "In a January 2021 road win, Doc Rivers said Joel Embiid 'posted deeper in the second half' and that Philadelphia 'just kept going to him' because the opponent never sent a trap. How did Embiid's shooting on his post-up attempts change from the first half to the second half of that game?"
+ },
+ {
+  "id": "q:ee5be618aebd2d15",
+  "question": "Chris Paul scored 15 fourth-quarter points in Phoenix's home win over a short-handed Utah on Jan. 24, 2022, then scored 15 more in the fourth quarter when the teams met again two nights later. Across those two fourth quarters, which teammate set up the most of Paul's baskets?"
+ },
+ {
+  "id": "q:a28ba9a97abcb90a",
+  "question": "The game report from Chauncey Billups's first game back in his hometown of Denver as Portland's head coach stated how many of the Nuggets' first eight baskets Nikola Jokic had assisted. How did that figure compare with what actually happened on the floor?"
+ },
+ {
+  "id": "q:e6302e38ccf3337d",
+  "question": "Dallas and Portland played twice in three days in Portland in March 2021. After the Blazers beat the Mavericks on the offensive glass in the Friday game, Boban Marjanovic, who had sat out that game, was credited with helping keep Enes Kanter from dominating the boards in Dallas's 132-92 rout on Sunday. How did Kanter's offensive rebounding change from the first game to the second?"
+ },
+ {
+  "id": "q:f130df3642f6bbee",
+  "question": "Dallas's Feb. 4, 2022 home game against Philadelphia was halted for 44 minutes midway through the first quarter when one of the rims was found to be crooked, and the Mavericks soon fell 16 points behind. How did Dallas's shooting from the field change from before the stoppage to the stretch between the restart and the moment the deficit reached 16?"
+ },
+ {
+  "id": "q:60214ecb4995f8d1",
+  "question": "Lu Dort scored 42 points at Utah on April 13, 2021, and five days later scored 21 of his 29 in the first quarter against Toronto. Across all the games he played in that span, in which quarters did he do most of his scoring?"
+ },
+ {
+  "id": "q:a7fd9cff48837d9a",
+  "question": "Late in Miami's win over San Antonio on March 20, 2019, Dwyane Wade banked in an off-balance, left-handed fadeaway runner, and Erik Spoelstra called it 'a shot I've never seen him practice or ever attempt.' Over Wade's final season, what share of his shots were left-handed attempts other than layups, reverse layups, tip-ins or dunks?"
+ },
+ {
+  "id": "q:d12ec98932270e6a",
+  "question": "When Memphis lost to Houston on Nov. 4, 2019, early in Ja Morant's rookie season, the Grizzlies still had not won a third quarter all season. When did they finally win one?"
+ },
+ {
+  "id": "q:713e00ab33c0db43",
+  "question": "Orlando rookie Cole Anthony beat Memphis with a contested 3-pointer with 0.1 seconds left on May 1, 2021, several months after he had hit a game-winning shot against Minnesota. How did he come to have the ball on each of those two game-winners?"
+ },
+ {
+  "id": "q:8c6b0d42f7a5917f",
+  "question": "In early November 2018, Phoenix snapped a seven-game losing streak when Devin Booker hit a 17-footer with 1.7 seconds left to beat Memphis. Both teams' leading scorers were in foul trouble that night: Mike Conley picked up his fourth foul early in the third quarter and Booker his fifth midway through it. From the moment each reached that foul, how did Booker's scoring compare with Conley's?"
+ },
+ {
+  "id": "q:8731f2d2300bc0be",
+  "question": "In the season in which Russell Westbrook broke Oscar Robertson's career record for triple-doubles, how did his team fare in regular-season games in which he had a triple-double compared with the games he played without one?"
+ },
+ {
+  "id": "q:1800a49d5f9354ae",
+  "question": "James Harden missed his first 15 shots of Houston's Game 3 win at Utah in the 2019 first round before finally making one. How many consecutive field-goal attempts had he missed in the series by the time that first basket fell?"
+ },
+ {
+  "id": "q:fc61e39b81a72c06",
+  "question": "On the day Kobe Bryant died in January 2020, some NBA games opened with teams deliberately committing violations to honor the two numbers he wore, 8 and 24. In which of those games did both teams make the same tribute instead of splitting the two numbers?"
+ },
+ {
+  "id": "q:12ecfd08852253fd",
+  "question": "In Denver's Oct. 26, 2021 loss at Utah, Nikola Jokic and Aaron Gordon made their first 11 field-goal attempts between them. Late in the second quarter Jokic banged knees with Rudy Gobert and did not return. How did Gordon's own shooting from the field compare before and after Jokic went out?"
+ },
+ {
+  "id": "q:0a2a15a4303ef8b5",
+  "question": "After Boston beat Atlanta 121-109 on Feb. 19, 2021, Hawks associate head coach Nate McMillan said the Celtics 'did pretty much what we did to them in the first game, attack the paint.' How did Boston's shooting at the rim that night compare with Atlanta's shooting at the rim in that first game?"
+ },
+ {
+  "id": "q:ac023717aee29cf6",
+  "question": "James Harden took a career-high 41 shots in Houston's 125-105 win at Minnesota on Nov. 16, 2019, breaking the NBA season high another guard had set in the same arena earlier that month. Afterward Robert Covington said letting Harden shoot was the Timberwolves' plan, but 'the other guys hurt us.' How did the shooting of Harden's teammates that night compare with the shooting of that other guard's teammates in the earlier game?"
+ },
+ {
+  "id": "q:8c93f42ad47c8efd",
+  "question": "Kyrie Irving scored 40 points, including the fadeaway that forced overtime and two 3-pointers in the extra period, as Boston beat Philadelphia on Christmas 2018. Irving said afterward that Jimmy Butler had defended him well on the tying shot. How often was Butler the defender on Irving's made field goals through the first three quarters, compared with the fourth quarter and overtime?"
+ },
+ {
+  "id": "q:82a1f53426c84f17",
+  "question": "Two nights after losing a one-point game at Indiana in which Jayson Tatum's last-second 3-pointer missed, Boston rallied from 17 points down to beat the Pacers 116-111 on the same floor on Dec. 29, 2020. Counting every basket or free throw that tied the score or put the Celtics ahead in the fourth quarter of either game, how many of those scores came from Tatum?"
+ },
+ {
+  "id": "q:5fd4cb3a12545dcd",
+  "question": "LaMarcus Aldridge scored a career-high 56 points in San Antonio's double-overtime win over Oklahoma City in January 2019. When the Thunder beat the Spurs two nights later, Aldridge complained that they \"made sure that the ball wasn't in my hands.\" In the 56-point game, how many of his field goals came off an assist?"
+ },
+ {
+  "id": "q:3b4b44b03758c7eb",
+  "question": "On the last night of the 2018-19 regular season, Portland rested its regulars, played only six players and still came back from 28 points down to win, with rookie Anfernee Simons scoring 37 points in his first start. From the moment the Blazers trailed by 28 until they regained the lead, which of them scored the most points?"
+ },
+ {
+  "id": "q:21dacc4acd4d46c8",
+  "question": "Minnesota led Atlanta by 12 points at halftime on Jan. 19, 2022, but the Hawks dominated the third quarter and went on to win 134-122. Midway through that quarter Anthony Edwards was ejected after drawing two technical fouls. How did the third-quarter scoring break down between Atlanta and Minnesota before Edwards's ejection and from the ejection to the end of the quarter?"
+ },
+ {
+  "id": "q:795e94eb3e49c445",
+  "question": "Sacramento was the NBA's last winless team in 2019-20. In the game that finally ended that drought, De'Aaron Fox was said to have 'got back to attacking the rim.' Compared with the Kings' earlier loss that season to the same opponent, how did the share of Fox's field-goal attempts that came at the rim change?"
+ },
+ {
+  "id": "q:65e35ae5a2116c76",
+  "question": "Houston broke its own NBA record by making 27 3-pointers against Phoenix on April 7, 2019. Five days earlier the Rockets had also reached 26 in a game and kept firing from deep without making another. Which Rockets missed a 3-pointer while the team was stuck on 26 in both of those games?"
+ },
+ {
+  "id": "q:cdb3c1b5baae7995",
+  "question": "Sacramento led Charlotte 123-115 inside the final 75 seconds on Feb. 28, 2021, when De'Aaron Fox stole the ball and LaMelo Ball fouled him to stop the break. Charlotte went on to win 127-126. How many points did the Kings get out of that steal, counting everything up to when Charlotte next had the ball?"
+ },
+ {
+  "id": "q:6d74febba34e9bc3",
+  "question": "Chicago swept its four-game 2019-20 season series against Detroit, and Andre Drummond failed to finish two of those games: he fouled out of one and was ejected from the other. Over the rest of those two games after Drummond was gone, which team won the rebounding battle, and by what combined count?"
+ },
+ {
+  "id": "q:4c557ab3ee8c8854",
+  "question": "Billy Donovan's Chicago Bulls met his former team, the Oklahoma City Thunder, twice in the 2020-21 season. In each game the Thunder erased a double-digit Bulls lead with an unanswered run: once in Oklahoma City to force overtime, and once in Chicago to take the lead. Which Thunder player scored the most points across those two runs?"
+ },
+ {
+  "id": "q:b331ce3b2057a846",
+  "question": "Oklahoma City won only one of its four 2019-20 meetings with the Lakers, in the Orlando bubble, and Los Angeles never held a lead that night. The Lakers also had a win over the Thunder that season in which Oklahoma City never led. Which of those two wire-to-wire wins reached the bigger lead?"
+ },
+ {
+  "id": "q:68a68cdf24acb60e",
+  "question": "After going 9 of 9 from the line in Golden State's Jan. 10, 2020 loss to the Clippers, Alec Burks had made 35 free throws in a row, a career best. Counting from the first make of that streak to the miss that finally ended it, how many games did the streak span?"
+ },
+ {
+  "id": "q:8cbe43cf9030ce29",
+  "question": "Devin Booker was four points shy of 10,000 career points after Phoenix's 114-113 home loss to Memphis on Dec. 27, 2021. In the Suns' next game, which of his baskets put him over 10,000?"
+ },
+ {
+  "id": "q:a0f56e70ebe53e8f",
+  "question": "Boston swept Indiana in the first round of the 2019 playoffs largely on second-half defense, and two of the Pacers' collapses came in third quarters in which they scored 8 points in one game and 12 in another. Across those two third quarters combined, which Pacer scored the most points?"
+ },
+ {
+  "id": "q:2f2151b3081a84d9",
+  "question": "Charlotte won its first two 2020-21 meetings with Milwaukee before the Bucks avoided a season sweep by beating the Hornets 114-104 in Charlotte on April 27, 2021. Which Hornets scored more points in each meeting than they had in the one before?"
+ },
+ {
+  "id": "q:4ef417c53001fcbf",
+  "question": "Indiana and Milwaukee met four times in the 2019-20 regular season, and Giannis Antetokounmpo sat out one of those games. How did the Pacers' shooting in the restricted area in the game he missed compare with the games he played?"
+ },
+ {
+  "id": "q:ce190d94fd8f04e0",
+  "question": "Late in the 2021-22 season, Tyrese Haliburton had 30 points on 10-for-11 shooting in a road loss at Boston when a loose-ball collision gave him his fifth foul in the third quarter. He sat until early in the fourth and fouled out moments after returning. Between his fifth foul and his sixth, how did Indiana fare against the Celtics?"
+ },
+ {
+  "id": "q:42fed014dd0699d7",
+  "question": "In the 2021 Eastern Conference finals, Milwaukee won the first game it played without the injured Giannis Antetokounmpo, and Brook Lopez scored a playoff career-high 33 points as the Bucks pounded Atlanta in the paint. How did the share of Lopez's shots that were 3-pointers that night compare with his usual share that season?"
+ },
+ {
+  "id": "q:3d1a657221cb6348",
+  "question": "Trae Young was held to four points on 1-for-11 shooting in Atlanta's 116-92 loss at Utah on Jan. 15, 2021, matching the lowest-scoring game of his NBA career at that point. Compared with the earlier game in which he had first been held to four points, how did the kind of shot he missed most often change?"
+ },
+ {
+  "id": "q:47a110a63f25abd9",
+  "question": "Spencer Dinwiddie had his first career triple-double (14 points, 12 rebounds, 10 assists) and scored the go-ahead basket with about 90 seconds left in Washington's 106-103 win at Philadelphia on Feb. 2, 2022. Which Wizards teammate both set up that go-ahead basket and scored the basket that completed Dinwiddie's triple-double?"
+ },
+ {
+  "id": "q:a163714c72b4ed8a",
+  "question": "Orlando made all 27 of its free throws against Atlanta in March 2021 and still lost 115-112. After the Magic established their last 16-point lead, through the basket that first put the Hawks ahead, how did the two teams get their points?"
+ },
+ {
+  "id": "q:b3fb92c789590164",
+  "question": "Aaron Gordon scored 31 points when Orlando beat the Knicks at home on Nov. 18, 2018, a week after the Magic had beaten New York without him. Leaving out Gordon's own attempts, how did the rest of the Magic's shooting in the restricted area that night compare with the earlier win?"
+ },
+ {
+  "id": "q:e1d7c50d98a31e68",
+  "question": "Cleveland swept its three 2021-22 regular-season games against the New York Knicks, but the Knicks held leads in the first two meetings. When during the series did Cleveland face its largest deficit?"
+ },
+ {
+  "id": "q:0366893b6cbc9f65",
+  "question": "In Game 1 of the 2021 Western Conference finals, played without Chris Paul, the Clippers used a 16-2 third-quarter run to take the lead in Phoenix. Phoenix answered from that point until it first went up by 10 in the fourth quarter. What share of the Suns' points in that answering stretch did Devin Booker produce by scoring or assisting?"
+ },
+ {
+  "id": "q:a32b40018ee5a572",
+  "question": "When Stephen Curry scored 20 or more points in two different quarters against Oklahoma City in May 2021, he became the first NBA player to do that since an earlier game of his own. How did Curry's share of Golden State's points across his two 20-point quarters change from the earlier game to the Oklahoma City game?"
+ },
+ {
+  "id": "q:f1f61c3de771f7f1",
+  "question": "Charlotte beat Boston 124-117 on March 23, 2019 after trailing by 18 points in the fourth quarter. From the moment Boston's lead peaked until the Hornets next went in front, how did Kemba Walker's scoring compare with the Celtics' scoring as a team?"
+ },
+ {
+  "id": "q:6dd9c087ba487432",
+  "question": "Damian Lillard visited the Clippers in Los Angeles twice during the 2020-21 regular season and had poor shooting nights both times. Across those two games, how did his 3-point shooting compare with his 3-point percentage for the season?"
+ },
+ {
+  "id": "q:b675f07681d2beda",
+  "question": "Denver went 4-0 against Phoenix in 2019-20, and Nuggets coach Michael Malone singled out Torrey Craig's defense on Devin Booker. Across those four games, how far below his season field-goal percentage did Booker shoot?"
+ },
+ {
+  "id": "q:21277b7512f7b739",
+  "question": "Milwaukee trailed Charlotte at halftime in March 2019 before pulling away for a 131-114 win, with Brook Lopez helping the Bucks take control inside during the decisive quarter. In that quarter, how did the share of Lopez's field-goal attempts that came in the restricted area compare with his share over the season?"
+ },
+ {
+  "id": "q:9f32d276ec3c9292",
+  "question": "Atlanta reversed a road loss to Washington a few nights later by beating the Wizards at home in early November 2021. How did the scoring-margin swing toward Atlanta break down across 3-pointers, 2-point field goals and free throws?"
+ },
+ {
+  "id": "q:d98182a11dbbd1c5",
+  "question": "In early 2020 Bradley Beal tied Gilbert Arenas's Wizards record with a fifth straight game of at least 10 made free throws, during one of his runs of consecutive 30-point games. In the games of that 30-point run that came before his free-throw streak began, from what area of the floor did he score most of his points?"
+ },
+ {
+  "id": "q:46de0fa7362b2521",
+  "question": "Joel Embiid had the first 40-point, 20-rebound game of the 2018-19 NBA season, but the 76ers lost. Partway through that game the opponent changed how it defended him. How did Embiid's share of Philadelphia's field-goal attempts change from before that adjustment to after it?"
+ },
+ {
+  "id": "q:4ca3fafe9648c062",
+  "question": "Houston beat Oklahoma City in seven games in the 2020 first round. Counting only the fourth quarters and any overtime of the games in that series that either went to overtime or were decided by four points or fewer, by how many combined points did Oklahoma City outscore Houston?"
+ },
+ {
+  "id": "q:fa2f72b2f7152859",
+  "question": "Markelle Fultz scored a career-high 20 points in Orlando's win at Washington on Dec. 3, 2019, breaking the career high he had set against the Wizards about two weeks earlier. How did the kinds of shots he made change from that earlier game to the record night?"
+ },
+ {
+  "id": "q:c5a96c3cfb368382",
+  "question": "Trae Young had two 39-plus-point games against the Brooklyn Nets during the 2019-20 season, and Atlanta lost both. Comparing his lower-scoring of those two games with the higher one, where did the extra points come from?"
+ },
+ {
+  "id": "q:ddece2f1a974c475",
+  "question": "When LeBron James replaced Dwight Howard at center after halftime in Orlando on Jan. 21, 2022, one Laker made the largest scoring jump from the first half to the second. From which area did most of that player's added field-goal points come?"
+ },
+ {
+  "id": "q:06be53b3d670b27d",
+  "question": "Dallas said it played much more physically when it finally beat Utah in April 2021 after losing twice to the Jazz in January. Which Utah offensive play type showed the largest drop in attempt volume from the average of those two wins to the Dallas victory?"
+ },
+ {
+  "id": "q:2a669ea30bb8fde3",
+  "question": "Rudy Gobert's 270th dunk on March 25, 2019 broke the NBA single-season record. Among Utah teammates, where did the passer on that alley-oop rank in assists to Gobert over the 2018-19 season?"
+ },
+ {
+  "id": "q:0ff93c38b9d429cd",
+  "question": "Maxi Kleber scored 12 points in just over three minutes early in the fourth quarter at Orlando on Feb. 21, 2020, hitting three straight 3-pointers before a dunk-and-one. Which teammate assisted him both from behind the arc and on the dunk?"
+ },
+ {
+  "id": "q:51eced0c392f80d9",
+  "question": "In his rookie season, Luka Doncic twice tied games in the final eight seconds, against the Lakers on Oct. 31 and at Portland on Dec. 23. How did the play type change from the first tying basket to the second?"
+ },
+ {
+  "id": "q:cc28738a26559743",
+  "question": "Ja Morant preserved a tie by blocking Kyrie Irving's final shot of regulation and later assisted Jae Crowder's overtime winner on Oct. 27, 2019. How did the offensive play type change from Irving's stopped shot to Crowder's winner?"
+ },
+ {
+  "id": "q:1610f1d5ebe33c34",
+  "question": "Duncan Robinson made seven first-half 3-pointers against Orlando on March 4, 2020, before the Magic changed their defense at halftime. How did his 3-point shooting change after the adjustment?"
+ },
+ {
+  "id": "q:5345b696acb908f0",
+  "question": "Ime Udoka said Nikola Jokic was too comfortable in the first quarter of Denver's March 2022 loss to Boston before the Celtics mixed their defensive looks and matchups. What were Jokic's most common offensive play types in the first quarter, and what was his most common play type over the rest of the game?"
+ },
+ {
+  "id": "q:0628e445aefdf54c",
+  "question": "Jayson Tatum's early first-quarter burst put Boston ahead for good in its February 2020 win over Philadelphia. How did he score those nine points, in order?"
+ },
+ {
+  "id": "q:d64a7ea626565d15",
+  "question": "After the Lakers lost Game 1 of their 2020 second-round series with Houston, LeBron James said they needed a game to understand the speed of the Rockets' small-ball style. Which play type saw the largest increase in Lakers field-goal attempts in Game 2?"
+ },
+ {
+  "id": "q:e3213ae49955ac52",
+  "question": "Coby White set a career high with 33 points against Phoenix on Feb. 22, 2020, then matched it against Washington the next night. Across the two games, which play types tied for the most field-goal points?"
+ },
+ {
+  "id": "q:5ff98f629168d7dd",
+  "question": "Oklahoma City erased a 22-point deficit against Chicago on January 15, 2021. Which play type gained the most Thunder field-goal points from the 13-0 third-quarter run to the fourth-quarter stretch that turned a 115-101 deficit into a regulation tie?"
+ },
+ {
+  "id": "q:3e51d5f54393eda3",
+  "question": "Atlanta came back from 112-97 down in the final six minutes to beat Toronto at the buzzer on March 11, 2021. Which court area gave the Hawks their largest net field-goal scoring advantage during that comeback?"
+ },
+ {
+  "id": "q:f70f23fea0edf156",
+  "question": "Miami committed only six fouls in its November 2019 win over New Orleans. Which Heat player was the only one charged in multiple quarters with every one of his fouls sending a Pelicans player to the line?"
+ },
+ {
+  "id": "q:899e5fb5cd792d89",
+  "question": "In Game 3 of Philadelphia's 2021 playoff series at Atlanta, which finish type accounted for the largest increase in Ben Simmons's made baskets from the first half to the second?"
+ },
+ {
+  "id": "q:34850c8d04ccb490",
+  "question": "Brandon Ingram opened the second half of the Pelicans' 2022 Game 4 win over Phoenix by scoring on New Orleans' first three possessions. What was the offensive play-type sequence on those three baskets?"
+ },
+ {
+  "id": "q:6063bb87f62a9c93",
+  "question": "Bojan Bogdanovic hit two buzzer-beating winners for Utah in 2019-20. What shot profile did the two winners share?"
+ },
+ {
+  "id": "q:9e6eedecf5bd05f2",
+  "question": "When Charlotte clogged the middle in the 2021 Eastern Conference play-in game, Domantas Sabonis set up four Doug McDermott 3-pointers in the first quarter. What was the play-type sequence on those shots?"
+ },
+ {
+  "id": "q:61bb4559f74b69dd",
+  "question": "Milwaukee changed its lineup and switched everything after falling 10 points behind Indiana early in the fourth quarter on Feb. 13, 2019, then finished on a 30-11 run. Which offensive play became Giannis Antetokounmpo's leading source of made field goals during that comeback despite producing only one of his makes beforehand?"
+ },
+ {
+  "id": "q:8062ba61fec684d8",
+  "question": "When Kendrick Nunn returned from a three-game injury absence in February 2020, Tyler Herro went back to Miami's bench and scored 23 against Orlando. Compared with Herro's three starts during Nunn's absence, which offensive play type went from sharing his lead in made baskets to leading outright in the return game?"
+ },
+ {
+  "id": "q:6cf526197a883278",
+  "question": "Jared Dudley criticized Brooklyn's failure to adjust after Paul George's winner completed Oklahoma City's biggest comeback in December 2018. How did the offensive setup change from George's first three of the fourth quarter to his winning three?"
+ },
+ {
+  "id": "q:e61b2cb47db0c61d",
+  "question": "During Sacramento's comeback from 83-62 down to its first lead at 92-91 against Phoenix on January 7, 2020, which King created the most points when his own scoring and the points from field goals he assisted are combined?"
+ },
+ {
+  "id": "q:226c5b56a5db2745",
+  "question": "Paul George beat the Clippers' traps throughout Oklahoma City's December 15, 2018 win, then passed out of one final trap for the clinching dunk. Did the teammate he found on that play also receive more of George's assists in the game than any other teammate?"
+ },
+ {
+  "id": "q:b4d6190a140c76d1",
+  "question": "Houston used a starting lineup no taller than 6-foot-6 in its January 31, 2020 win over Dallas, then used no player taller than 6-foot-7 in its centerless win over the Lakers six days later. Across those two wins, which Rocket collected the most rebounds?"
+ },
+ {
+  "id": "q:b9593cad2a083b4b",
+  "question": "CJ McCollum scored at least 30 points without making a free throw twice in 2019-20, against San Antonio and Sacramento. Across those two games, which teammate assisted the most of his made field goals?"
+ },
+ {
+  "id": "q:9190012600dacc1d",
+  "question": "Indiana opened the fourth quarter with an 18-8 push against Orlando on Nov. 10, 2019, as T.J. McConnell hit three straight baskets and created scores for teammates. Across his own field goals and the field goals he assisted during that push, which offensive action produced the most points?"
+ },
+ {
+  "id": "q:2ac9353cc646b4e7",
+  "question": "In Cleveland's overtime win at Detroit, which teammate both assisted the basket that gave Tristan Thompson 35 points and scored the overtime basket that put Cleveland ahead for good?"
+ },
+ {
+  "id": "q:4cc74a09d9a4977b",
+  "question": "Among Ivica Zubac's made field goals against Dallas on Aug. 6, 2020, which teammate-and-finish pairing occurred most often on his assisted baskets?"
+ },
+ {
+  "id": "q:ccf4d500392bcfc0",
+  "question": "In Brooklyn's Jan. 5, 2022 game at Indiana, after the Nets fell 19 points behind, through the basket that first put them ahead, which offensive play type produced the most made field goals for Brooklyn's leading scorer?"
+ },
+ {
+  "id": "q:426e87888551b9e3",
+  "question": "Houston made an NBA-record 27 3-pointers against Phoenix on April 7, 2019. How did the creation of Gary Clark's record-tying three differ from Austin Rivers' record-breaker?"
+ },
+ {
+  "id": "q:166f104302d263c7",
+  "question": "Kevin Durant returned from a 23-game absence off Brooklyn's bench against New Orleans on April 7, 2021. Comparing Brooklyn's second-quarter field-goal scoring before and after he entered, which play type posted the largest increase?"
+ },
+ {
+  "id": "q:3fe1f55d3913c599",
+  "question": "Brooklyn played Cleveland twice in three days in January 2021, first in the debut of its new Big Three and then without Kevin Durant. Across those two games, which Nets teammate had the largest increase in field-goal points scored off James Harden assists?"
+ },
+ {
+  "id": "q:cea347681c0d050b",
+  "question": "Boston beat Atlanta twice in early 2022 after trailing at halftime. Counting only the quarter in which Boston erased its halftime deficit in each win, how many free throws did each team attempt across the two games?"
+ },
+ {
+  "id": "q:b9424ce60db36def",
+  "question": "During Milwaukee's 2022 first-round series against Chicago, Grayson Allen was booed throughout the games at United Center over his hard foul on Alex Caruso, and Mike Budenholzer said Allen had played some of his best basketball in Chicago. How many total points did Allen score in the series games played in Chicago compared with the games played in Milwaukee?"
+ },
+ {
+  "id": "q:963381e73e737eb6",
+  "question": "Luka Doncic scored 21 points in the third quarter of Dallas's 118-110 win over Chicago on January 6, 2020, which was only the second time that season he had scored 20 or more in a single quarter. Compared with his earlier 20-point quarter that season, how did the main source of his points change?"
+ },
+ {
+  "id": "q:bd2fa30b06a03300",
+  "question": "Enes Kanter set a Portland franchise record with 30 rebounds against Detroit in April 2021, surpassing his own previous career high. Compared with the game in which he had set that previous career high, how did his offensive and defensive rebound totals change?"
+ },
+ {
+  "id": "q:72866317bf697377",
+  "question": "In the Lakers' November 2019 home win over Miami, the Heat pulled within six on a 3-pointer with nearly nine minutes left and then went a long stretch without another field goal. After that 3-pointer and before Miami's next made field goal, how many points did LeBron James score, and how many did the Heat score as a team?"
+ },
+ {
+  "id": "q:09b7152e3f84f3d5",
+  "question": "Bradley Beal said Toronto rookie Scottie Barnes 'was making jump hooks all night' when Barnes set a career high in scoring at Washington in January 2022. Later that season Barnes set career highs in both points and rebounds in an overtime loss to the Lakers. How many fewer of his made field goals came on hook shots in the Lakers game than in the Washington game?"
+ },
+ {
+  "id": "q:1406dd747da788b9",
+  "question": "Joel Embiid left Philadelphia's April 21, 2021 home game against Phoenix late in the third quarter after slamming his left knee on the court, and he did not return until a little more than six minutes remained. How did the 76ers' scoring margin while he was off the floor compare with their margin after he came back?"
+ },
+ {
+  "id": "q:1c72614973c1630b",
+  "question": "Dwight Howard set a new 2019-20 scoring high in the Lakers' loss at Indiana while Anthony Davis sat out with a sprained ankle, then raised that high again a few weeks later. How did the number of his made baskets that were alley-oop finishes change from the first of those games to the second?"
+ },
+ {
+  "id": "q:8d1a0a042a3f47db",
+  "question": "Richaun Holmes was ejected early in the third quarter of Sacramento's 112-99 home win over New Orleans on Nov. 3, 2021, and the Pelicans then surged in front. From the last time New Orleans led by its biggest margin after the ejection until Sacramento went ahead for good, which Kings player scored the most points?"
+ },
+ {
+  "id": "q:0d559fbeb0900da1",
+  "question": "When Milwaukee beat Toronto on Nov. 2, 2019, the Bucks had already blown two big leads that season and lost both games. Counting each collapse from the first time Milwaukee reached its biggest lead until that lead was erased, which opposing player scored the most total points across the two games?"
+ },
+ {
+  "id": "q:c8a2d53b0ca16e1c",
+  "question": "Paul George set his playoff career high in points to keep the Clippers alive in the 2021 Western Conference finals, two nights after a poor shooting game in the previous game of the series. What share of the additional field goals he made in the career-high game came in the restricted area?"
+ },
+ {
+  "id": "q:ec09dcaf6458bff6",
+  "question": "In Brooklyn's 113-107 home win over Cleveland on March 6, 2019, Larry Nance Jr.'s two free throws cut the Nets' lead to 96-94 midway through the fourth quarter, and Brooklyn answered with 14 unanswered points. How many of those 14 points did Spencer Dinwiddie either score himself or create with an assist?"
+ },
+ {
+  "id": "q:065d9c1c896977c9",
+  "question": "In Miami's January 2022 game at Portland, the Trail Blazers tied the game for the last time early in the fourth quarter before Miami pulled away with a 15-2 run in which Max Strus made three 3-pointers. In order, which offensive action produced each of those three 3-pointers?"
+ },
+ {
+  "id": "q:1b92037fa227abef",
+  "question": "Washington swept its two-game 2020-21 season series against Utah, and both times the Wizards broke the game open with a big run: a 13-0 burst in the first quarter of the first meeting, and a 30-10 surge that began right after Utah's last lead of the second meeting. Which Wizards scored in both of those runs?"
+ },
+ {
+  "id": "q:cd5e8af2ace64dfe",
+  "question": "From Game 1 to Game 2 of the Lakers' 2020 Western Conference semifinal against Houston, which finishing method accounted for the largest increase in LeBron James's made field goals?"
+ },
+ {
+  "id": "q:41049ef6c4b6dff6",
+  "question": "Cleveland went ahead 95-87 on the opening basket of the fourth quarter in its April 25, 2021 loss at Washington. Over the rest of the game, by how many more points did Washington score on possessions immediately following Cleveland turnovers than Cleveland scored on possessions immediately following Washington turnovers?"
+ },
+ {
+  "id": "q:62b5ccca148bdec0",
+  "question": "Seth Curry made six 3-pointers in a 23-point first quarter at Oklahoma City. How did the play type of his late 3-pointer that stopped the Thunder's final push differ from the leading play type among those six first-quarter 3s?"
+ },
+ {
+  "id": "q:dd146515be7111fc",
+  "question": "Philadelphia's surprise matchup zone fueled a 31-6 closing run against Indiana on Jan. 31, 2021. Which Pacer both committed multiple turnovers and made Indiana's only field goal during that stretch?"
+ },
+ {
+  "id": "q:ac80d8c392b4af5f",
+  "question": "Torrey Craig went 8-for-8 against Houston on March 16, 2022. What kind of offensive play produced most of his baskets from the teammate who assisted him most often?"
+ },
+ {
+  "id": "q:5b9af4601b9ba141",
+  "question": "Sacramento beat Houston on Dec. 9, 2019, and Oklahoma City two nights later on late go-ahead 3-pointers by Nemanja Bjelica and Bogdan Bogdanovic. What ball-handling move did Bogdanovic add on the second winner that Bjelica had not used on the first?"
+ },
+ {
+  "id": "q:3fe756f424c18f21",
+  "question": "During Charlotte's 24-0 third-quarter run against Indiana in the 2021-22 season opener, which teammate combined with LaMelo Ball for baskets in both directions, setting Ball up and also scoring from his assist?"
+ },
+ {
+  "id": "q:cf8a534aa5d89771",
+  "question": "During Miami's 25-2 run against the Clippers from late in the third quarter until late in the fourth, how did the play type of Los Angeles's only made field goal differ from the play type behind most of its misses?"
+ },
+ {
+  "id": "q:e6cf9923875175b4",
+  "question": "Jamal Murray missed his first eight shots before making eight of nine in the fourth quarter of Denver's 2019 Game 2 comeback against San Antonio. How did his most common shot type change between those eight misses and eight makes?"
+ },
+ {
+  "id": "q:f08d952353fd901e",
+  "question": "Anthony Edwards hit three late 3-pointers to help Minnesota hold off Denver on April 1, 2022. How did the creation of the first two differ from the third?"
+ },
+ {
+  "id": "q:dd72e546634d42bd",
+  "question": "After Portland cut Toronto's lead to 99-96 with 1:21 left on Jan. 7, 2020, what was the ordered scorer-passer-and-play-type sequence on the two field goals that completed the comeback?"
+ },
+ {
+  "id": "q:8c552e2485def888",
+  "question": "The Clippers beat Miami twice less than two weeks apart in early 2020, setting a franchise record with 24 threes in the rematch after facing the Heat's zone. How did their leading setup man on made 3-pointers change from the first win to the second?"
+ },
+ {
+  "id": "q:0bcb17862ca76c6a",
+  "question": "Delon Wright recorded his first two career triple-doubles in consecutive games against Dallas in April 2019. How did his most frequent assist recipient change from the first game to the second?"
+ },
+ {
+  "id": "q:a4798ba81153579c",
+  "question": "Salah Mejri tied Dallas's April 7, 2019 game at Memphis and then scored the Mavericks' first seven overtime points. What was the ordered sequence of play types on those four baskets?"
+ },
+ {
+  "id": "q:4c6eaa98a7e269a8",
+  "question": "Nickeil Alexander-Walker scored a career-high 37 points in his first start of 2020-21 against the Clippers. Which shot type accounted for the largest increase in his made baskets from the first half to the second?"
+ },
+ {
+  "id": "q:0d2003d387fde452",
+  "question": "Against Oklahoma City on March 14, 2022, Isaiah Thomas made four second-quarter 3-pointers and LaMelo Ball made four in the third. How did the offensive-play pattern change between those two bursts?"
+ },
+ {
+  "id": "q:818e128eb8578ea0",
+  "question": "Charlotte used a switching defense against Utah on Feb. 5, 2021, when Bojan Bogdanovic and Donovan Mitchell scored 31 and 30 points. Which court area produced the most made 3-pointers between those two scorers?"
+ },
+ {
+  "id": "q:b06a32be56865914",
+  "question": "DeMar DeRozan erased Indiana's 106-103 lead on Dec. 31, 2021 by scoring on both sides of his late steal before the buzzer. How did his scoring method change across that takeaway?"
+ },
+ {
+  "id": "q:79d964e8cfeeb5c0",
+  "question": "Across the 2018-19 through 2021-22 seasons, among the single-game co-leaders in number of different teammates who assisted their baskets, which player relied most heavily on one offensive action for those assisted makes?"
+ },
+ {
+  "id": "q:ad28d6913870358a",
+  "question": "Across overtime wins from the 2018-19 through 2021-22 seasons, which team made the largest shift toward the restricted area from regulation to overtime?"
+ },
+ {
+  "id": "q:50d8068195345bec",
+  "question": "Across the 2018-19 through 2021-22 seasons, in games where both teams scored at least 120 points, which offensive action gave winners the largest average season-by-season advantage over losers in share of field-goal attempts?"
+ },
+ {
+  "id": "q:7f2f0da118ad29d4",
+  "question": "Across the 2018-19 through 2021-22 seasons, two passer-scorer combinations had a game in every season where the passer assisted the scorer in all four quarters. Which combination had the better record in those games and also finished above the overall winning rate for all such connections?"
+ },
+ {
+  "id": "q:ed3398010214887b",
+  "question": "Across the 2018-19 through 2021-22 seasons, two overtime winners had never led during regulation. In only one, the same player both tied the game near the end of regulation and first put his team ahead in overtime. What was the sequence of scoring plays?"
+ },
+ {
+  "id": "q:9a099743a693fff9",
+  "question": "Across the 2018-19 through 2021-22 seasons, among the players tied for the most times as the outright fourth-quarter scoring leader in a win after trailing through three quarters, one did so for two franchises. How did his leading assisting teammate on those fourth-quarter field goals change from the first franchise to the second?"
+ },
+ {
+  "id": "q:8f9a8417a91ebb80",
+  "question": "Across the 2018-19 through 2021-22 seasons, among players making their first career NBA start, who was the only one whose points all came from dunks or alley-oops?"
+ },
+ {
+  "id": "q:bf59d3b8da951262",
+  "question": "Across the 2018-19 through 2021-22 seasons, which finish-and-court-zone combinations were most common among made field goals that turned a tie or deficit into a lead for the eventual winner and also produced the game's final score?"
+ },
+ {
+  "id": "q:fb27236a930908de",
+  "question": "Across the 2018-19 through 2021-22 seasons, among player performances with at least one made field goal from each of the eight court zones, which players used the greatest variety of offensive play types on those makes?"
+ },
+ {
+  "id": "q:7451658b12c7749e",
+  "question": "Among comeback wins from 2018-19 through 2021-22 in which the winner trailed after three quarters, which trio produced the most baskets on assists within the trio while every member assisted each of the other two?"
+ },
+ {
+  "id": "q:059ee41301fb30b4",
+  "question": "From 2018-19 through 2021-22, how much higher was the continuation free-throw rate after and-one baskets in the final two minutes of regulation or overtime that put a team ahead for good than after other and-ones in the same late-game window?"
+ },
+ {
+  "id": "q:51f1834db13e6eb0",
+  "question": "Across the 2018-19 through 2021-22 seasons, in the two postseason games where the winner was outscored in each of the first three quarters, how did the basket that put each winner ahead for good differ in offensive action?"
+ },
+ {
+  "id": "q:39a081af30935599",
+  "question": "Across wins from 2018-19 through 2021-22, how large was the biggest positive difference in an offensive action's share of the winner's first made field goal between wire-to-wire wins and other wins?"
+ },
+ {
+  "id": "q:235450b4b1518172",
+  "question": "Across the 2018-19 through 2021-22 seasons, among games where one teammate assisted every made field goal by a player, how did the scorer's offensive action change from his first basket to his last in the game with the most such makes?"
+ },
+ {
+  "id": "q:d2db6094351cae2f",
+  "question": "Across 2018-19 through 2021-22 games in which a box-and-one defense was aimed at a named scorer, which targeted player accounted for the largest share of his team's assists over those games?"
+ },
+ {
+  "id": "q:6d9d60d61cb2795c",
+  "question": "Across overtime games from 2018-19 through 2021-22, how did the most common play type on the eventual winner's first overtime field goal differ according to which team made the last tying score of regulation?"
+ },
+ {
+  "id": "q:83127464c9a049cb",
+  "question": "From 2018-19 through 2021-22, among players who changed teams within a season and scored for both clubs in that season's head-to-head meetings, who produced the largest increase in total head-to-head points after the move?"
+ },
+ {
+  "id": "q:7083b070ce96e7d5",
+  "question": "From 2018-19 through 2021-22, which teammate pair combined for the most assisted baskets among pairs that exchanged assisted baskets in all four seasons and were each other's most frequent scoring recipient in at least three seasons?"
+ },
+ {
+  "id": "q:a3d4430d776d0d78",
+  "question": "From 2018-19 through 2021-22, which player stayed with the same team across all four seasons and changed both his most-used offensive play type and preferred driving direction at every season boundary?"
+ },
+ {
+  "id": "q:65f677fd65fda9ea",
+  "question": "For the player who had the most games with made baskets from at least five different offensive play types from 2018-19 through 2021-22, which play type was most often his fifth distinct type in those games?"
+ },
+ {
+  "id": "q:36776bac39303175",
+  "question": "Across foul-outs from 2018-19 through 2021-22, by how many percentage points was a player's team more likely to win when it was tied or ahead at his sixth foul than when it was behind?"
+ },
+ {
+  "id": "q:d8d52d27196d3ca4",
+  "question": "Which players had more than one game from 2018-19 through 2021-22 with at least one made 2-pointer, one made 3-pointer and one made free throw in every regulation quarter?"
+ },
+ {
+  "id": "q:bc2df00383ce4b3e",
+  "question": "Which teammate pair accounted for the highest-scoring regulation quarter from 2018-19 through 2021-22 in which their team had exactly two scorers?"
+ },
+ {
+  "id": "q:01841f7da597cb86",
+  "question": "Among regulation games tied after three quarters from 2018-19 through 2021-22 where the eventual winner scored the first go-ahead points of the fourth, what percentage of those games saw the winner stay ahead without allowing another tie?"
+ },
+ {
+  "id": "q:d2310b0328004e8b",
+  "question": "Among regulation winners from 2018-19 through 2021-22 that were tied or ahead after the first quarter but trailed at halftime, what share of their combined positive second-half point differential came in the third quarter and what share came in the fourth?"
+ },
+ {
+  "id": "q:9f2d7bf7ab8b0124",
+  "question": "For one-handed field-goal attempts taken off a drive from 2018-19 through 2021-22, what share used the matching hand on left drives, and what share did so on right drives?"
+ },
+ {
+  "id": "q:e79f14e6c1db7ae0",
+  "question": "Among the largest comeback wins of each season from 2018-19 through 2021-22, including both games tied at 28 points in 2018-19, in which game did transition baskets account for the largest share of the winner's made field goals after it first reached its maximum deficit?"
+ },
+ {
+  "id": "q:d0fdfb2dc7c2da6c",
+  "question": "Which court area had the largest drop in field-goal percentage on contested attempts compared with uncontested attempts from 2018-19 through 2021-22?"
+ },
+ {
+  "id": "q:e215e33f4e05e615",
+  "question": "What percentage of regulation buzzer-beating field goals from 2018-19 through 2021-22 that turned a tie or deficit into a win were assisted?"
+ },
+ {
+  "id": "q:23af3b1dfcb4ca64",
+  "question": "Among regulation games decided by three points or fewer from 2018-19 through 2021-22, which scoring method most often produced the first fourth-quarter lead change in each season, in chronological order?"
+ },
+ {
+  "id": "q:f1928d277a7fac1b",
+  "question": "Which player assisted the longest streak of consecutive made field goals by one team in a game from 2018-19 through 2021-22, with every basket in the streak assisted by him, and which game was it?"
+ },
+ {
+  "id": "q:94e446814ad42d75",
+  "question": "For each season from 2018-19 through 2021-22, who had the most evenly distributed performance of at least 50 points in a regulation game, measured by the smallest difference between his highest- and lowest-scoring quarters? Give the players in season order."
+ },
+ {
+  "id": "q:bd14cc847d4e1373",
+  "question": "For the player who most often was his team's outright scoring leader in all four regulation quarters from 2018-19 through 2021-22, what was his team's win-loss record in those qualifying games?"
+ },
+ {
+  "id": "q:994337a7e52c2ba7",
+  "question": "Who most often made both his team's last field goal before a regulation-quarter break and its first field goal after the break from 2018-19 through 2021-22?"
+ },
+ {
+  "id": "q:53642ef977e31f88",
+  "question": "Among players who picked up their fifth personal foul before the fourth quarter, avoided fouling out, and later took another field-goal attempt from 2018-19 through 2021-22, what was the most common result of that next attempt?"
+ },
+ {
+  "id": "q:3fd4b463cad9f42b",
+  "question": "Which players scored exactly as many points as their age while playing on their birthday from 2018-19 through 2021-22?"
+ },
+ {
+  "id": "q:c42db64fdeffe385",
+  "question": "What was the season-by-season sequence of the most common offensive play on made field goals from 2018-19 through 2021-22?"
+ },
+ {
+  "id": "q:4e90234af0820dc2",
+  "question": "Which teams overcame the largest end-of-first-quarter, halftime, and end-of-third-quarter deficits in wins from 2018-19 through 2021-22, respectively?"
+ },
+ {
+  "id": "q:6dcf4a25d858051d",
+  "question": "Among winners from 2018-19 through 2021-22 that had both a lower field-goal percentage and fewer rebounds than their opponent, which team had the largest made-free-throw advantage?"
+ },
+ {
+  "id": "q:fba0d0f85a9c929b",
+  "question": "Among runs tied for the largest unanswered point total from 2018-19 through 2021-22, which team used the most different scorers?"
+ },
+ {
+  "id": "q:c859320800b53c57",
+  "question": "How much lower or higher was the win rate from 2018-19 through 2021-22 for teams whose regulation scoring increased every quarter than for teams whose scoring decreased every quarter?"
+ },
+ {
+  "id": "q:d8d0fbc60f784824",
+  "question": "In the only perfect-shooting game that matched the four-season high for distinct finish types, in what order did the player first use those finishes?"
+ },
+ {
+  "id": "q:39181bfcfbf2b196",
+  "question": "When the same player made consecutive field goals for his team in the fourth quarter or overtime from 2018-19 through 2021-22 and each basket moved the team from tied or trailing to ahead, which shot transition occurred most often?"
+ },
+ {
+  "id": "q:b8cd800fff78419b",
+  "question": "In the longest run of consecutive team points scored by one player from 2018-19 through 2021-22, how did that team's margin change from immediately before the run to immediately after it?"
+ },
+ {
+  "id": "q:c447ad575c593681",
+  "question": "What percentage of one-possession wins from 2018-19 through 2021-22 had the winner's final made field goal assisted?"
+ },
+ {
+  "id": "q:11d4b1541785cdd3",
+  "question": "In the fastest same-quarter rally from at least 15 points behind to the lead from 2018-19 through 2021-22, which players were the rally's top scorer and the scorer of the lead-taking basket, respectively?"
+ },
+ {
+  "id": "q:b9fb987cc3526cd3",
+  "question": "Which passer-scorer pair most often produced an assisted go-ahead field goal in the final 30 seconds of the fourth quarter or overtime from 2018-19 through 2021-22 when the new lead was never relinquished?"
+ },
+ {
+  "id": "q:2bad82af318f59a0",
+  "question": "Among one-point games from 2018-19 through 2021-22, which play type was most overrepresented on the winner's final made field goal compared with the loser's final made field goal?"
+ },
+ {
+  "id": "q:52e6951866ef6d50",
+  "question": "Which team had the highest share of steals from 2018-19 through 2021-22 that were followed by a made basket by that team on the very next field-goal attempt?"
+ },
+ {
+  "id": "q:88525d49dd35a879",
+  "question": "Among teammate pairs that assisted each other at least once from 2018-19 through 2021-22, which pair had the largest four-season gap between the two assist directions? Give the pair from the more frequent passer to the scorer."
+ },
+ {
+  "id": "q:760cb29bc75eec38",
+  "question": "Which NBA teams increased their share of field-goal attempts taken from 3-point range at every season-to-season step from 2018-19 through 2021-22?"
+ },
+ {
+  "id": "q:41b1ab82e344103e",
+  "question": "When a driving basket in the final minute of the fourth quarter or overtime put a team ahead and the scorer had a clear preferred drive direction on his other attempts that game, what percentage of those baskets went in his less-used direction from 2018-19 through 2021-22?"
+ },
+ {
+  "id": "q:458f82e62ab37226",
+  "question": "Among field-goal attempts from 2018-19 through 2021-22 with a dribble move and a known contested or uncontested status, which move gained the most in shooting percentage when uncontested?"
+ },
+ {
+  "id": "q:5adff0488de0f14f",
+  "question": "Among games from 2018-19 through 2021-22 delayed at least 36 minutes by an arena or security problem, which matchup had the highest combined score?"
+ },
+ {
+  "id": "q:7a9379057c93c561",
+  "question": "Which offensive play types had the highest Shannon entropy for court-area distribution and finish-type distribution, respectively, across field-goal attempts from 2018-19 through 2021-22?"
+ },
+ {
+  "id": "q:81457d98acffc67d",
+  "question": "After a player missed two consecutive field-goal attempts with the same play type from 2018-19 through 2021-22, was he more accurate on his next attempt when switching play types or staying with the same one, and by how much?"
+ },
+ {
+  "id": "q:81e451b0364854c4",
+  "question": "Which players recorded their first career triple-double from 2018-19 through 2021-22 while also serving as their team's sole leader in points, rebounds, and assists in that game?"
+ },
+ {
+  "id": "q:3ddc34183dd07694",
+  "question": "When a game's unique longest unanswered scoring run was followed immediately by an opposing field goal from 2018-19 through 2021-22, which response play type was most common when the responding team eventually won, and which was most common when it lost?"
+ },
+ {
+  "id": "q:d5e96e957e3fd56a",
+  "question": "Treat a team's assist network as directed from passer to scorer, with a mutually connected group meaning every player can reach every other through those assist links. Across NBA games from 2018-19 through 2021-22, which team-game had the largest such group, using assisted baskets within the group to break a size tie?"
+ },
+ {
+  "id": "q:f5cc052f5ca0718b",
+  "question": "In NBA games from 2018-19 through 2021-22 featuring a named primary-defender matchup, which defender's assignment involved the scorer finishing furthest below his season scoring average?"
+ },
+ {
+  "id": "q:bedcb13c891c7210",
+  "question": "Which finish type increased both its share of field-goal attempts and its conversion rate from the first quarter to the fourth quarter from 2018-19 through 2021-22?"
+ },
+ {
+  "id": "q:2395f6b9fc46c9d0",
+  "question": "Which team won from 2018-19 through 2021-22 without leading at any earlier scoring state before its final made field goal put it ahead for good?"
+ },
+ {
+  "id": "q:007c055eff94d070",
+  "question": "In the game with the most lead changes during the final two minutes of regulation from 2018-19 through 2021-22, what was the chronological sequence of scorers on those lead-changing plays?"
+ }
+]

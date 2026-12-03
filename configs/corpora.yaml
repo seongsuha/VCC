@@ -1,0 +1,34 @@
+# The corpus root for each video mode, sport and game set. Read once, by whoever starts a build or a
+# run, and recorded; nothing reads this file again for a build or a run already under way.
+#
+#   oracle    a clip's text is its recorded event captions
+#   default   a clip's text is one caption generated offline from its frames
+#
+# A game set is the seasons a corpus holds. Each is its own corpus, a copy: a build's scope hides a
+# season from a search index but not from a shell, which reads every file under its root.
+#
+# Paths are relative to the project. data/inference_corpus holds (or links to) the released corpora.
+# A build records a root as it is written here, relative to the project, so every host reads it as
+# the same folder. A mode, sport or game set with no entry has no corpus, and asking for one raises.
+
+oracle:
+  basketball:
+    18-19_to_22-23: data/inference_corpus/oracle/basketball/18-19_to_22-23
+    18-19_to_21-22: data/inference_corpus/oracle/basketball/18-19_to_21-22
+  soccer:
+    21-22_to_24-25: data/inference_corpus/oracle/soccer/21-22_to_24-25
+    21-22_to_23-24: data/inference_corpus/oracle/soccer/21-22_to_23-24
+  hockey:
+    19-20_to_22-23: data/inference_corpus/oracle/hockey/19-20_to_22-23
+    19-20_to_23-24: data/inference_corpus/oracle/hockey/19-20_to_23-24
+
+default:
+  basketball:
+    18-19_to_22-23: data/inference_corpus/default/basketball/18-19_to_22-23
+    18-19_to_21-22: data/inference_corpus/default/basketball/18-19_to_21-22
+  soccer:
+    21-22_to_24-25: data/inference_corpus/default/soccer/21-22_to_24-25
+    21-22_to_23-24: data/inference_corpus/default/soccer/21-22_to_23-24
+  hockey:
+    19-20_to_22-23: data/inference_corpus/default/hockey/19-20_to_22-23
+    19-20_to_23-24: data/inference_corpus/default/hockey/19-20_to_23-24

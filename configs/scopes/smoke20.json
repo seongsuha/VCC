@@ -1,0 +1,34 @@
+{
+ "name": "smoke20",
+ "purpose": "test fixture \u2014 a structurally complete twenty-game subset",
+ "selection": "the densest 20-game run for one team in one season, chosen deterministically by shortest calendar span",
+ "season": "19-20",
+ "team": "Charlotte Hornets",
+ "date_range": [
+  "2019-11-07",
+  "2019-12-11"
+ ],
+ "span_days": 34,
+ "games": [
+  "204558",
+  "176189",
+  "176195",
+  "176215",
+  "176228",
+  "176238",
+  "176252",
+  "176266",
+  "176277",
+  "176287",
+  "176306",
+  "176315",
+  "176329",
+  "176344",
+  "176354",
+  "176367",
+  "176381",
+  "176397",
+  "176413",
+  "176421"
+ ]
+}

@@ -1,0 +1,31 @@
+# outputs — large, regenerable
+runs/
+builds/
+scratch/
+
+# the leakage barrier: answer files never enter git or a workspace
+benchmarks/answers/
+
+# scratch. Ignored as a directory rather than by pattern: a pattern only catches what someone
+# anticipated, and a copy of an answer key written here would walk straight around the rule above.
+# Nothing under here is part of the project, and run artifacts do not belong in history either.
+tmp/
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# SLURM output written where a job was launched. loop/evaluate.py sends its logs elsewhere; a stray
+# one must never make the tree dirty and block the next run.
+slurm-*.out
+slurm-*.err
+
+# NFS placeholders: the old copy of a file edited while a process holds it open. They disappear on
+# their own, and one in a commit leaves the tree dirty once it goes, which stops `evo run`.
+.nfs*
+
+# credentials, read by evosearch/services.py. services.env is versioned and this must never be.
+secrets.env

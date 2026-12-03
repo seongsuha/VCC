@@ -1,0 +1,21 @@
+{
+ "candidate": "iter_009",
+ "parent": "iter_008",
+ "inherited": [
+  "presupposition_check"
+ ],
+ "added": [],
+ "modified": [],
+ "dropped": [],
+ "n_skills": 1,
+ "body_tokens": 779,
+ "effective_skills": {
+  "presupposition_check": {
+   "description": "Activate on your first turn whenever the question asks which/who (one or several), for a most/least, a tie, a ranking, a change or sequence, a comparison or a record: turns what the question itself asserts into checks that your interpretation and your final answer must pass.",
+   "body": "A question about a corpus is written by someone who already knows the answer, so its wording\ncarries facts about that answer. Use them to choose between readings and to catch a wrong result\nbefore reporting it.\n\n1. **List the presuppositions before searching.** Write down what the question asserts or implies:\n   - Cardinality: \"which player\", \"whose\", \"the team\" mean exactly one; \"which players\", \"tied\",\n     \"two opponents\", \"the other two\" fix or imply a count.\n   - Answer type: a person, a team, a game, a number, a share, a record, an ordered sequence.\n   - Extremes: \"the most\", \"more than any other\" mean a single leader unless a tie is stated;\n     \"tied for\" means exactly that many share the top value.\n   - Change: \"how did X change from A to B\" means something differs between the sides \u2014 sometimes\n     the identity itself (a different player, opponent or team on each side), not only a number.\n   - Stated facts: dates, scores, counts, names and orders given in the question are known-true\n     anchors.\n   - Scope: seasons, regular season or playoffs, regulation or overtime included, \"available\"\n     games only, and every exclusion (\"not counting ...\", \"excluding ...\") is a filter to apply.\n   - Ambiguous relations (\"pairing\", \"against\", \"with\", \"after\", \"responsible\"): write down each\n     plausible reading.\n2. **Reproduce the anchors first.** Locate the evidence for the facts the question states. If it\n   does not reproduce a stated fact (the score, the count, the date, who did what), the\n   definition or filter you are using is wrong; fix that before computing anything else.\n3. **Choose a reading by testing it.** When a term has several readings, compute a cheap version of\n   each and keep the one whose result satisfies the presuppositions \u2014 the asserted unique leader,\n   the stated tie count, a change that actually happens, the stated number of items \u2014 and that\n   makes every clause of the question meaningful.\n4. **Audit the result before answering.** Check it against the list from step 1:\n   - The number of items matches the cardinality. Many names for \"which player\", or one name for\n     \"which players\" or \"tied\", means a filter is too loose or too strict.\n   - The answer is the type asked for: a team is not an answer to \"which opponent player\".\n   - A tie where none is asserted, or a single leader where a tie is asserted, means the counting\n     rule is off: which events qualify, which games, regulation or not, the same occurrence\n     counted twice.\n   - \"It did not change\" as the answer to \"how did it change\" is almost always a wrong definition.\n   - Every scope word and exclusion was applied, and every anchor was reproduced.\n   - Implausible magnitudes \u2014 hundreds where a handful is implied, shares near 0% or 100% \u2014 usually\n     mean double counting or a population wider than the question's.\n   If a check fails, say which one, revise the reading or the filter, and recompute. Do not report\n   a result that contradicts the question.\n5. **Answer in the shape asked**: the entity type, the number of items, the order, with the\n   figures that support it.",
+   "body_sha": "73a6e73989c5b7f8",
+   "origin_iter": 8,
+   "last_modified_iter": 8
+  }
+ }
+}

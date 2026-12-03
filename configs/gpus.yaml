@@ -1,0 +1,137 @@
+# The only place GPU assignment lives.
+#
+# **One node, in one of four modes.** A single allocation holds eight GPUs, and which services run on
+# them is the node's mode, set only by the run-group coordinator through `scripts/node_mode.sh`:
+#
+#   eval    the agent server (which also serves the judge) and the tool model: smoke gates,
+#           evaluations, judging
+#   model   the build-time model servers: the derive pass of a build that declares build_calls_model
+#   embed   no service; a build's embedding shards take the GPUs
+#   down    no service, between modes
+#
+# The evaluation workers are separate jobs pinned to this node. They hold no GPU, so the allocation
+# claims only the CPUs and memory its own services and builds need and leaves the rest to them.
+#
+# `evo doctor` asserts no GPU is claimed twice within a mode.
+
+cluster:
+  # Hosts nothing is scheduled on, such as a login node.
+  never_use: []
+
+single_node:
+  # What `slurm/node.slurm` asks for. SLURM reads its own header before any script runs, so the
+  # header repeats these and the job checks that the two agree.
+  allocation:
+    gpus: 8
+    cpus: 32
+    mem: 256G
+    time_limit: "14-00:00:00"
+
+  # Environment variables every vLLM server is started with. Empty unless your cluster needs some.
+  # A cluster whose default compiler cannot build the kernels vLLM compiles at start-up needs, e.g.,
+  #   VLLM_USE_FLASHINFER_SAMPLER: "0"
+  #   CUDAHOSTCXX: /usr/bin/g++-11
+  vllm_environment: {}
+
+  eval:
+    agent:
+      model: Qwen/Qwen3.6-35B-A3B
+      gpus: [0, 1, 2, 3]
+      tensor_parallel: 4
+      port: 8093
+      max_model_len: 262144
+      cpus: 8
+      # The parsers have to match the format the model was trained to write, or every call and its
+      # reasoning arrive as text.
+      tool_call_parser: qwen3_coder
+      reasoning_parser: qwen3
+
+    tool_model:                  # document_qa and video_qa read with this
+      model: Qwen/Qwen3-VL-8B-Thinking
+      gpus: [4]
+      port: 8095
+      max_model_len: 32768
+      cpus: 8
+      reasoning_parser: qwen3
+
+    # **Not a server.** Every evaluation worker loads this in its own process to turn the agent's
+    # query into a vector, and they take these devices by array index. With nothing claiming a
+    # device, torch falls through to `cuda:0`, which is the agent model's first rank.
+    embedder:
+      model: BAAI/bge-m3
+      gpus: [6, 7]
+
+  model:
+    # The model a build's `derive()` calls. The window holds the prompt and the reply together, and a
+    # rung near the top of a ladder is asked about everything below it, so it is sized for the
+    # largest input rather than for the reply.
+    build_llm:
+      model: Qwen/Qwen3.6-35B-A3B
+      tensor_parallel: 4
+      port: 8096                 # copy i serves on port + i, on GPUs [i·tp, (i+1)·tp)
+      max_model_len: 262144
+      copies: 2
+      cpus: 8
+      reasoning_parser: qwen3
+
+  # A build runs as one step in the allocation — prepare, derive and merge — and its embedding
+  # shards as one step each, one GPU apiece. Each asks for its cores explicitly, because a step that
+  # asks for none takes the job's whole CPU budget and nothing else can start beside it.
+  #
+  # The cluster allocates whole cores of two threads, so a request is rounded up to an even number
+  # of CPUs. Both counts are even so that what is asked for is what is held: the build step's 8 and
+  # eight shards at 2 each come to 24 of the allocation's 32, and every shard starts at once.
+  build:
+    cpus: 8
+  embed:
+    cpus_per_shard: 2
+
+  # A server is ready when its /v1/models answers; it has this long.
+  ready_s: 900
+
+  # A mode is left when every card reads below `free_mib`, polled for up to `wait_s` with each reading
+  # bounded by `probe_s`, because a reading is itself a step in the allocation.
+  release:
+    free_mib: 1024
+    wait_s: 400
+    probe_s: 30
+
+  # **Measured, never assumed.** How many runs may evaluate at once on this node, bounded by the RAM
+  # and CPUs the workers need beside the services. Raise it only after measuring the node's load.
+  capacity:
+    max_concurrent_evaluations: 1
+
+# An external solver: a solver model the shared node does not serve, which scripts/external_solver.sh
+# starts on an allocation of its own. Enabled only after its resource and service profile is reviewed.
+external_solver:
+  enabled: true
+  allocation:
+    partition: gpu               # your cluster's GPU partition
+    gpus: 4
+    cpus: 32
+    mem: 256G
+    time_limit: "14-00:00:00"
+  ready_s: 900
+  wait_s: 400
+  probe_s: 30
+  service:
+    model: Qwen/Qwen3.8-27B
+    revision: 37561816e66b5b9153b1b64c10968c18c1e6f4a0
+    gpus: [0, 1, 2, 3]
+    tensor_parallel: 4
+    cpus: 8
+    port: 8193
+    max_model_len: 262144
+    dtype: bfloat16
+    tool_call_parser: qwen3_coder
+    reasoning_parser: qwen3
+    prefix_caching: true
+    language_model_only: true
+    # {project} is this checkout. Add what `single_node.vllm_environment` holds if your cluster
+    # needs it there.
+    environment:
+      HF_HUB_CACHE: "{project}/scratch/solver_model_cache"
+      HF_XET_CACHE: "{project}/scratch/solver_xet_cache"
+      FLASHINFER_WORKSPACE_BASE: "{project}/scratch/solver_flashinfer"
+      VLLM_CACHE_ROOT: "{project}/scratch/solver_vllm_cache"
+      TRITON_CACHE_DIR: "{project}/scratch/solver_triton_cache"

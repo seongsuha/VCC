@@ -1,0 +1,402 @@
+[
+ {
+  "id": "q:4f3b5aac3cfd4c76",
+  "question": "Across the available EPL and LaLiga match footage from 2021-22 through 2024-25, how many teams had a player sent off before the 45:00 mark while the score was level and still won the match?"
+ },
+ {
+  "id": "q:91b5ecdc2b5e358d",
+  "question": "In the available EPL and LaLiga match footage from 2021-22 through 2024-25, what share of saved penalties were followed later in the match by a goal for the penalty taker’s team?"
+ },
+ {
+  "id": "q:535bd8f2b09f6a51",
+  "question": "Across the available EPL and LaLiga match footage from 2021-22 through 2024-25, which player scored the most headed goals in phases following corners?"
+ },
+ {
+  "id": "q:827bbd7ed2096b17",
+  "question": "Among the available EPL team-seasons from 2021-22 through 2024-25, which combined a season-leading total of points recovered after halftime deficits with the largest average second-half increase in shot volume in those recovery matches?"
+ },
+ {
+  "id": "q:a3b5b8661dd19125",
+  "question": "In the available EPL and LaLiga match footage from 2021-22 through 2024-25, which teammate pair produced the most goals by assisting each other, with a tie decided by the more even split of assists between the two directions?"
+ },
+ {
+  "id": "q:a8cba3a9f5197501",
+  "question": "Among players who scored both for and against their own team in the same match in the available EPL and LaLiga footage from 2021-22 through 2024-25, who scored the most goals for his own side?"
+ },
+ {
+  "id": "q:dcc2f2f4fb240686",
+  "question": "Across the available EPL and LaLiga match footage from 2021-22 through 2024-25, which recurring attacker-defender matchup produced the most successful take-ons, with ties decided by the number of different matches?"
+ },
+ {
+  "id": "q:4d8a6c49506f92f2",
+  "question": "Across the available EPL and LaLiga match footage from 2021-22 through 2024-25, which player assisted goals with a cross, a through ball, a standard open-play pass and a duel?"
+ },
+ {
+  "id": "q:49c37b30a6e75546",
+  "question": "Among the available EPL and LaLiga team-seasons from 2021-22 through 2024-25, which scored in both halves in the largest proportion of its matches?"
+ },
+ {
+  "id": "q:027b774b15652b06",
+  "question": "Among teams in the available EPL and LaLiga matches from 2021-22 through 2024-25 that recovered from a halftime deficit to win, what was the most common direction of the pass that assisted the equaliser in the available match footage, considering only assists with a classified direction?"
+ },
+ {
+  "id": "q:58d0c7cf93c55f00",
+  "question": "Among goals in the available EPL and LaLiga match footage from 2021-22 through 2024-25 whose assist, second assist and third assist were all passes with an identified direction, which two direction sequences were joint-most common when read from the third assist through the assist?"
+ },
+ {
+  "id": "q:3b6a201caeefcd8b",
+  "question": "Among clubs represented in the available EPL or LaLiga matches in every season from 2021-22 through 2024-25, which had a strictly increasing season-by-season share of goals scored after halftime and the largest overall rise in that share?"
+ },
+ {
+  "id": "q:7cf7fa24015ad715",
+  "question": "In Arsenal's available 2024-25 Premier League matches through March 16, 2025, how many times as high was Mikel Merino's shot-conversion rate in halves where he played centre-forward as in his halves at other positions?"
+ },
+ {
+  "id": "q:3a0ea9842058365a",
+  "question": "What action pattern carried Manchester United from André Onana's early intervention to Rasmus Højlund's opener against Tottenham in January 2024?"
+ },
+ {
+  "id": "q:1188197ddf6653b8",
+  "question": "What creator-to-finish sequence followed Real Madrid's outside-inside striker switch in the goal that ended Kylian Mbappé's scoring drought at Leganés?"
+ },
+ {
+  "id": "q:82b7ae32a6a8d26d",
+  "question": "Across the available Premier League and LaLiga matches from 2021-22 through March 16, 2025, what best explains how the aggregate shot-conversion rate changed after halftime for players who scored in both halves of the same match?"
+ },
+ {
+  "id": "q:b7876e6f8200f014",
+  "question": "Among comeback wins in the available EPL and LaLiga match footage from 2021-22 through 2024-25, how much later was the median equaliser for teams trailing by at least two goals at half-time than for teams one goal down?"
+ },
+ {
+  "id": "q:915df7171ff5699e",
+  "question": "Among penalties shown in Premier League and LaLiga footage from 2021-22 through March 2025 that were awarded for a foul on a named player, how did conversion compare when the fouled player took the kick himself versus when a teammate took it?"
+ },
+ {
+  "id": "q:cae0dd647b083aa4",
+  "question": "Across Premier League and LaLiga footage through March 2025, during second-half spells with a one-goal lead, how did the leading team's share of the two sides' open-play passes change from 45:00-74:59 to 75:00 onward?"
+ },
+ {
+  "id": "q:9ce081de62b77074",
+  "question": "How did the rate of dissent cards per match in the available Premier League footage change from 2022-23 to 2023-24 and then in the 2024-25 matches through March 16, 2025?"
+ },
+ {
+  "id": "q:0cdf8b14e829b531",
+  "question": "Among fouls on named players shown in Premier League and LaLiga footage through March 2025, how many times more likely was a foul on the most-fouled player to bring the offender a card than a foul on anyone else?"
+ },
+ {
+  "id": "q:634a388095bd4aa0",
+  "question": "Looking season by season across the available Premier League and LaLiga matches from 2021-22 through March 16, 2025, one club had opponents caught offside more often per match than any other. For that club in that season, how many more points per game did it take when opponents were caught offside above its season average rather than below it?"
+ },
+ {
+  "id": "q:80fdb32716e65a2b",
+  "question": "Among penalised defensive ground challenges shown in Premier League and LaLiga footage through March 2025, how many times as likely was a sliding tackle to bring a card as a challenge made without a slide?"
+ },
+ {
+  "id": "q:cffa2717d68f9b0e",
+  "question": "Alexander-Arnold's share of league passes from the middle 40% of the pitch rose from his earlier 2022-23 matches to his matches from late April 2023 through May 2024, then fell again in his available 2024-25 matches through March 8, 2025. Roughly what fraction of that earlier rise had been undone by the later period?"
+ },
+ {
+  "id": "q:3da73795559d5349",
+  "question": "Southampton dismissed Russell Martin in December 2024. In the available match footage of their league games that season, how did the taking of Southampton's goal kicks change after his departure?"
+ },
+ {
+  "id": "q:a9c1a113ebbfbf6a",
+  "question": "Rodri was ruled out long-term early in Manchester City's 2024-25 season. In the available match footage, how did City's long cross-field passes in open play per match change from the 2023-24 and 2024-25 league matches he played to their 2024-25 league matches during his absence?"
+ },
+ {
+  "id": "q:77ffb058f758a42f",
+  "question": "For non-penalty free kicks shown in Premier League and LaLiga footage through March 2025 that were played as a pass rather than shot directly at goal, how many times as likely was the taking side to score within 20 seconds when the kick came within five seconds of the foul rather than six to 40 seconds later?"
+ },
+ {
+  "id": "q:4ba53ab54c064828",
+  "question": "Among 2024-25 Premier League and LaLiga matches with footage through March 16, one team lost after leading by two goals and, five weeks later, won after trailing by two. How was the winger who had played for Manchester United earlier that season involved in the goals of those two matches?"
+ },
+ {
+  "id": "q:00ddf5a252742851",
+  "question": "After David Raya took over in goal at Arsenal, how did the spread of the goalkeeper's completed forward-progressing passes among his team-mates change compared with the matches of the keeper he displaced, in the available Premier League footage?"
+ },
+ {
+  "id": "q:14eb69d552877362",
+  "question": "Across Premier League matches with footage, how did the penalty-kick rate in the available 2024-25 games through March 16 compare with the lowest rate in any of the previous three seasons?"
+ },
+ {
+  "id": "q:d1b02df217af1bc1",
+  "question": "Among LaLiga clubs that appear in every season from 2021-22 through the available 2024-25 matches, which were never shown taking a goal kick by having an outfield player play the ball short to their own goalkeeper, despite having goal kicks on video in every season?"
+ },
+ {
+  "id": "q:743798e64cf750e7",
+  "question": "For penalties shown in Premier League and LaLiga footage, how did the share awarded for handball change in each league from 2021-22 and 2022-23 combined to 2023-24 and the available 2024-25 matches through March 16, 2025?"
+ },
+ {
+  "id": "q:fbef9b388848802d",
+  "question": "In the available EPL and LaLiga match footage from 2021-22 through 2024-25, some teams protecting a one-goal lead in the second half switched from a back four to a back five, pushing their full-backs on as wing-backs either side of three centre-backs. Compared with other teams that were leading by one goal at the same stages of matches without making that switch, how often did the switching teams fail to win?"
+ },
+ {
+  "id": "q:a0102b7bec2e0de7",
+  "question": "In LaLiga 2024-25 (to mid-March 2025), one player's goals were worth more league points to his club than anyone else's: had his goals not counted, with everything else unchanged, his club would have lost more points than for any other scorer. How did his club's scoring rate in the available league matches he missed compare with its rate in the matches he played?"
+ },
+ {
+  "id": "q:99ed9eecb6e5fb81",
+  "question": "In the available EPL and LaLiga match footage from 2021-22 through 2024-25, one player was fouled for more penalties than anyone else, for two different clubs, and never took any of those kicks himself. How did the conversion of the penalties he won change from his first club to his second?"
+ },
+ {
+  "id": "q:9df02326f1395408",
+  "question": "Nottingham Forest changed their first-choice left-back during their 2024-25 Premier League season. In the available league matches through mid-March 2025, how did the share of defensive duels won by the player starting at left-back change from the old first choice to the new one?"
+ },
+ {
+  "id": "q:60ad1850cdd5c635",
+  "question": "In the available EPL and LaLiga match footage from 2021-22 to 2024-25, only one player scored more than once straight after taking the ball past the goalkeeper in a one-on-one, and both of those goals came in the same match. How did the two moves that led to them begin?"
+ },
+ {
+  "id": "q:7f2d4e22d4e8faa2",
+  "question": "In the available EPL and LaLiga match footage from 2021-22 to mid-March 2025, how did the conversion rate of penalties taken more than four minutes after the offence that earned them compare with that of all other penalties?"
+ },
+ {
+  "id": "q:a903cd50944e680e",
+  "question": "Tottenham were 3-0 down after barely a quarter of an hour at Anfield in April 2023 and rearranged their team within a few minutes, before eventually losing 4-3. How many of Tottenham's three goals were scored or directly set up by players who had changed position in that early rearrangement?"
+ },
+ {
+  "id": "q:38167570fe9c3af9",
+  "question": "In the available EPL and LaLiga match footage from 2021-22 to mid-March 2025, the player who took the most shots directly from free kicks never scored with any of them. If each of his attempts had gone in at the same rate as all the other direct free-kick shots in that footage, how likely is it that he would still have drawn a blank on that many attempts?"
+ },
+ {
+  "id": "q:88cab5b06a4a54f9",
+  "question": "Is it riskier to hit a penalty straight down the middle? In the available EPL and LaLiga match footage from 2021-22 to mid-March 2025, how did the conversion rate of penalties struck through the middle of the goal compare with that of penalties aimed towards either side?"
+ },
+ {
+  "id": "q:474dfae22b116c33",
+  "question": "In the available EPL and LaLiga match footage from 2021-22 to mid-March 2025, consider players who, in the last 15 minutes of matches (from the 75th minute on), were challenged one-on-one on the ground while on the ball, both in matches where they had come on as second-half substitutes and in matches where they had been on the pitch since the first half. How often did they keep the ball in those late challenges as substitutes, compared with when they had been playing since the first half?"
+ },
+ {
+  "id": "q:8a154105fe7dcb59",
+  "question": "In the available footage of Fulham's 2024-25 Premier League matches (up to mid-March 2025), Fulham twice let a 1-0 lead slip to an equaliser in second-half stoppage time. What restart, taken by which opposing player position, started both of those equalising moves?"
+ },
+ {
+  "id": "q:f6e07074ae3623e2",
+  "question": "Roy Hodgson's Crystal Palace conceded several late goals in 2023-24. In the available footage of the Premier League matches that season in which Hodgson was in charge of Palace, how many points in total did goals Palace conceded after the 75th minute cost them, compared with the results had the score at 75 minutes stood?"
+ },
+ {
+  "id": "q:74c474cb347a9af0",
+  "question": "Between 2021-22 and 2024-25 (to mid-March 2025), one club's passes per league match fell more steeply from one season to the next than any other EPL or LaLiga club's, counting the available matches of each season. That fall can be split into a part due to the club having a smaller share of the passes played in its matches and a part due to fewer passes being played in its matches overall. Roughly what share of the fall came from the club's smaller share of the passes?"
+ },
+ {
+  "id": "q:e39c5995d80742e6",
+  "question": "Across the available Premier League match footage from 2021-22 through 2024-25, which player had the stronger possession outcome in the most frequently repeated player-to-player duel matchup, comparing the attacker's successful ball retention with the defender's successful recoveries in their ground duels?"
+ },
+ {
+  "id": "q:2cc8d75d32606601",
+  "question": "In the available LaLiga match footage, by how much did the fastest same-half two-goal burst in 2024-25 improve on the fastest such burst from 2021-22 through 2023-24?"
+ },
+ {
+  "id": "q:317447544d812508",
+  "question": "In the available EPL match footage from 2021-22 through 2024-25, which player completed a three-way set of goal assists via a cross, a through ball and a headed pass only after adding the missing method in 2024-25?"
+ },
+ {
+  "id": "q:6d876c1093ab3d49",
+  "question": "In the available EPL match footage, how did the win rate for teams receiving a first-half red card change from 2021-22 through 2023-24 to the available 2024-25 matches?"
+ },
+ {
+  "id": "q:8a2830dedd961fb1",
+  "question": "In the available EPL match footage from 2021-22 through 2024-25, what kind of offence was the 2024-25 first-half dismissal that added a new dismissal category to the cases in which the ten-man team still won?"
+ },
+ {
+  "id": "q:77afbc594a89f5ec",
+  "question": "Among EPL clubs present in both the available 2023-24 and 2024-25 matches, which club improved its goals-per-shot rate the most while taking fewer shots per match in 2024-25?"
+ },
+ {
+  "id": "q:c7eb003fc5e5391c",
+  "question": "In the available EPL and LaLiga match footage from 2021-22 through 2024-25, which teammate pair had the most assisted goals between them among partnerships that became reciprocal in 2024-25 after previously operating in only one direction?"
+ },
+ {
+  "id": "q:a719f8a21b94d3c3",
+  "question": "When Cole Palmer became the first player to score four goals in the first half of a Premier League match, where did he place those four finishes, in order from first to fourth?"
+ },
+ {
+  "id": "q:db4ba015e58abbdd",
+  "question": "In the available footage of Celta Vigo's 2024-25 LaLiga matches, which player assisted their first goal in the 3-2 comeback from 2-0 down and then played the headed pass before the final assist for their equaliser?"
+ },
+ {
+  "id": "q:7fdaca10e0aaaf26",
+  "question": "Across Manchester United's available 2024-25 Premier League matches through 16 March 2025, which half showed the larger improvement in average goal differential per match from Rúben Amorim's first league game onward compared with their earlier games?"
+ },
+ {
+  "id": "q:449bb7d22d1af66b",
+  "question": "In Fulham's available 2024-25 Premier League footage, which scorer initiated one goal with a pass and another by intercepting the ball, and what kind of final pass returned it to him for the second finish?"
+ },
+ {
+  "id": "q:76da251582c09130",
+  "question": "In West Ham's 1-0 win at Southampton, how did the retained corner phase progress from Edson Álvarez's delivery to Jarrod Bowen's finish?"
+ },
+ {
+  "id": "q:f1bb49d2a8ea5a71",
+  "question": "In Girona's 2-2 draw at Celta in 2024-25, what was the reciprocal delivery pattern between Yangel Herrera and Viktor Tsygankov across the goal that put Girona ahead and the later equaliser?"
+ },
+ {
+  "id": "q:0b40ec5410da87f8",
+  "question": "Athletic Bilbao were reduced to ten men against Las Palmas before the resulting free kick cut their lead to 2-1. What was the attacking sequence for Athletic's goal that restored their two-goal cushion?"
+ },
+ {
+  "id": "q:06bca355e21d353d",
+  "question": "In Girona's 4-1 win over Espanyol, two players returning from injury combined for the fourth goal. What was the attacking sequence?"
+ },
+ {
+  "id": "q:f1fa4dcf609f292e",
+  "question": "How did the supply-and-finish pattern progress across Omar Marmoush's hat-trick against Newcastle United?"
+ },
+ {
+  "id": "q:3c2774f72751cd51",
+  "question": "Ryan Sessegnon's goal against Tottenham began with Fulham recycling the ball toward their own goal. What attacking sequence turned that recycle into the finish?"
+ },
+ {
+  "id": "q:4d0fee92e8f0ddf9",
+  "question": "Comparing Federico Valverde's available 2023-24 and 2024-25 LaLiga records, which part of his passing output, completed passes, attempts, long passes or crosses, rose most proportionally per appearance?"
+ },
+ {
+  "id": "q:75ed83f949276088",
+  "question": "Across Anthony Gordon's available 2024-25 Premier League appearances for Newcastle, how did his crossing rate change in matches that included a centre-forward stint compared with his other appearances?"
+ },
+ {
+  "id": "q:7c23f97d320ce278",
+  "question": "Across the available 2024-25 EPL and LaLiga match footage, what action began the equalising move in the late two-goal comeback where the same two teammates exchanged scorer and assister roles?"
+ },
+ {
+  "id": "q:8ee3f0648ab35ff1",
+  "question": "Brighton came from behind in both 2024-25 Premier League meetings with Manchester City. How did the source of their recovery goals change from the November win to the March draw?"
+ },
+ {
+  "id": "q:cb7ad7162923e44e",
+  "question": "In Chelsea's 5-1 win at Southampton, which scorer's goal came from a move in which Chelsea first kept the ball through an attacking ground duel and then won it in a defensive ground duel before the final pass?"
+ },
+ {
+  "id": "q:49a29635f4e46236",
+  "question": "Across Bournemouth's available 2024-25 Premier League matches, by how many shots per half did Antoine Semenyo's rate rise when he played solely on the right of attacking midfield rather than solely on the left?"
+ },
+ {
+  "id": "q:0f0c6b8587e6eb51",
+  "question": "How did Bryan Gil's role progress across Girona's first three goals in their 4-1 win over Espanyol in November 2024?"
+ },
+ {
+  "id": "q:8c9cc297ff52ff1e",
+  "question": "How did the win rate of Premier League teams that were outshot in the first half change from the available 2021-22 through 2023-24 matches to the available 2024-25 matches?"
+ },
+ {
+  "id": "q:37107d00090e7cfc",
+  "question": "Across Premier League and LaLiga matches from 2021-22 through the available 2024-25 games, consider the win in which the winning side had the smallest share of the match's passes. In what order did the winners' goals originate?"
+ },
+ {
+  "id": "q:54a1ed816d043d92",
+  "question": "Across the available Premier League and LaLiga matches from 2021-22 through March 16, 2025, one player was caught offside more times in a single match than anyone else. How many different teammates played the passes from which he was flagged offside?"
+ },
+ {
+  "id": "q:99147b32cb96699f",
+  "question": "Among Premier League clubs that played in both 2023-24 and 2024-25, take the club whose share of the passes in its matches fell the most from 2023-24 to the available 2024-25 matches. In 2024-25, how did its points per game compare between matches in which it made fewer passes than its opponent and matches in which it made more?"
+ },
+ {
+  "id": "q:c677149b8056fca5",
+  "question": "Nottingham Forest's passing in the attacking third and penalty area swung sharply towards the left flank in their available 2024-25 Premier League matches compared with 2023-24. What personnel change contributed most to that swing?"
+ },
+ {
+  "id": "q:4d5ab0a051c5bc42",
+  "question": "Among match-winning goals shown in Premier League and LaLiga footage through March 16, 2025, which second-half substitute scored the decisive goal more than once?"
+ },
+ {
+  "id": "q:d88bee19477e9699",
+  "question": "For the player with the most headed goals in Premier League and LaLiga footage through March 2025, how did the teammates supplying those headed goals change in 2024-25 compared with the earlier seasons?"
+ },
+ {
+  "id": "q:1ae3975e2a5b33bd",
+  "question": "Across Wolves' available 2024-25 Premier League matches under Gary O'Neil, how many fewer goals per game did they concede when they started with three centre-backs rather than a back four?"
+ },
+ {
+  "id": "q:5999e5fdf8873f5c",
+  "question": "In Premier League matches in which Liverpool had fewer than half of the match's passes, how did their win rate in the available 2024-25 matches compare with 2021-22 through 2023-24?"
+ },
+ {
+  "id": "q:8e8278e21eae33e0",
+  "question": "Among Premier League clubs that changed their permanent manager during 2024-25, take the club whose points per game fell the most from the new manager's first match onward, using the available matches through mid-March 2025. What share of that club's decline in goal difference per match came from scoring fewer goals?"
+ },
+ {
+  "id": "q:e187835f6391edb2",
+  "question": "Among penalties shown in Premier League and LaLiga footage through March 2025 where the goalkeeper who conceded the foul also faced the resulting kick, which goalkeeper was the only one to save it?"
+ },
+ {
+  "id": "q:d796fd8650b6985e",
+  "question": "In Real Madrid's available LaLiga footage, how did the return of their most frequent direct free-kick shooter in 2024-25 compare with all of the club's direct free-kick attempts shown from 2021-22 through 2023-24?"
+ },
+ {
+  "id": "q:77c793533b7d9dd2",
+  "question": "Among LaLiga clubs that played in both 2023-24 and the available 2024-25 matches, take the club whose yellow cards per match rose the most. By what percentage did its yellow cards per foul committed rise?"
+ },
+ {
+  "id": "q:c4097c46e8d08d79",
+  "question": "Looking season by season at teams with at least five matches in Premier League and LaLiga footage through March 2025, one side generated more attempts per match after its own throw-ins than any other. Whose throw-ins set up most of those attempts?"
+ },
+ {
+  "id": "q:a02e0d24d41ad68d",
+  "question": "Across Premier League and LaLiga full-backs with at least ten halves played solely at full-back in both 2023-24 and the available 2024-25 matches, one player's share of his passes made in the central lanes of the pitch rose far more than anyone else's. How did the other players who filled his club's right-back role in both seasons compare?"
+ },
+ {
+  "id": "q:603dc665b5991a83",
+  "question": "Up to and including Tottenham's 2-0 win at Brentford on 2 February 2025, how many league points did Spurs drop from winning positions in their available 2024-25 Premier League matches, counting matches in which they led at some point but failed to win?"
+ },
+ {
+  "id": "q:2686b91e86c9a56b",
+  "question": "Across Girona's available LaLiga matches, what share of the drop in their goals per match from 2023-24 to 2024-25 came from reduced scoring by players who appeared for the club in both seasons?"
+ },
+ {
+  "id": "q:b3f4e356c70e4e0d",
+  "question": "In the available LaLiga match footage from 2021-22 to 2024-25, which player was most involved, counting passes made and passes received, in the longest unbroken run of completed passes that led to a goal?"
+ },
+ {
+  "id": "q:34ddcebe65954230",
+  "question": "Among Premier League players who featured in at least 20 halves of the available matches in both 2023-24 and 2024-25, one had by far the largest rise in ball-winning actions (interceptions plus defensive duels won) per half played. What positional change accompanied that rise?"
+ },
+ {
+  "id": "q:75aa6d1fa5b4297a",
+  "question": "From the available 2023-24 matches to the available 2024-25 matches, one club's shots per match fell more steeply than any other club's in the Premier League or LaLiga. Which player's missing shot output accounts for the largest part of that fall?"
+ },
+ {
+  "id": "q:5a9bfda4dd66b3a8",
+  "question": "In the available Premier League and LaLiga matches since 2021-22, Kylian Mbappé was caught offside eight times against Barcelona in October 2024, more than any other player in a single match. Measured as offsides per completed pass he received, how many times higher was his offside rate in that match than across his other 2024-25 LaLiga matches in the available footage?"
+ },
+ {
+  "id": "q:cc1f39ed44b16d42",
+  "question": "In the available Premier League and LaLiga match footage since 2021-22, only one goalkeeper has saved two penalties in the same match, and his side still lost to a later spot-kick. How did the player who finally beat him from the spot change his placement compared with his own earlier penalty that the keeper had saved?"
+ },
+ {
+  "id": "q:b01ab09b2b448557",
+  "question": "Across Southampton's available 2024-25 match footage under Russell Martin and Ivan Juric, how did the main receiver of Southampton's completed long passes change from Martin's matches to Juric's?"
+ },
+ {
+  "id": "q:ec8ccf9e5f6d0eb2",
+  "question": "Among the goal-line clearances by outfield players described in the available 2024-25 Premier League and LaLiga match reports, if each cleared effort had gone in and every other goal had still stood, which player's clearances saved his side the most league points?"
+ },
+ {
+  "id": "q:3e4727394bf4d8ee",
+  "question": "In the available Manchester City match footage, how did the share of completed passes Erling Haaland received from City's own goalkeepers in 2024-25 compare with his 2022-23 and 2023-24 seasons combined?"
+ },
+ {
+  "id": "q:2a309a937989a28d",
+  "question": "Among Premier League clubs that played in both 2023-24 and 2024-25, take the club whose goalkeepers increased the share of their passes that were long balls by the most from 2023-24 to the available 2024-25 matches. Suppose that club's 2023-24 first-choice goalkeeper had kept his 2023-24 long-pass rate in 2024-25, with every goalkeeper's number of passes unchanged. How many percentage points of the club's increase would have remained?"
+ },
+ {
+  "id": "q:6c5c503e0faf47e1",
+  "question": "In the available 2024-25 Premier League and LaLiga matches, which goalkeeper conceded the most league goals after coming off the bench during a match?"
+ },
+ {
+  "id": "q:f3a4014fe9432cc2",
+  "question": "In the available 2024-25 LaLiga matches in which Kylian Mbappé played for Real Madrid, how did his goals per match without Vinícius Júnior compare with those in which both of them played?"
+ },
+ {
+  "id": "q:4239f81880543e2d",
+  "question": "Among Premier League players shown in at least five matches of the available 2024-25 footage, one completed more open-play passes into the opposition penalty area per match than anyone else. Compared with his own 2023-24 footage, what kind of pass accounted for most of his increase?"
+ },
+ {
+  "id": "q:01fc3c2804c76d10",
+  "question": "In Arsenal's available Premier League matches across 2023-24 and 2024-25, counting only halves that an Arsenal player started as the central striker (centre-forward or second striker), how many times as often per half was Kai Havertz flagged offside in 2024-25 as Arsenal's other central strikers across the two seasons?"
+ },
+ {
+  "id": "q:86e121e32a8b0681",
+  "question": "Over a season since 2021-22, one Premier League side's centre-backs exchanged a larger share of its completed open-play passes among themselves than any other side's in the available match footage (at least five matches shown). That club changed head coach during the season. In the new coach's matches, how many times as high was that share as in the club's previous season?"
+ }
+]

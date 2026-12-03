@@ -1,0 +1,16 @@
+# A run group: several ordinary experiment runs sharing the one GPU node, at most K evaluating at once.
+#
+#   evo run-group example              start, or continue after an interruption
+#   evo run-group example --status
+#
+# Every key is required. `id` is this file's name. `max_concurrent_evaluations` may not exceed
+# `single_node.capacity.max_concurrent_evaluations` in configs/gpus.yaml. Each run's directory is
+# runs/<id>/<name>/, and `experiment` is a folder under experiments/. Make each experiment first by
+# copying experiments/templates/compile.yaml to experiments/<name>/experiment.yaml.
+id: example
+max_concurrent_evaluations: 1
+runs:
+  - name: basketball_coding_agent_vcc
+    experiment: basketball-seen_corpus-ground_truth-qwen3.6-coding_agent_vcc
+  - name: soccer_coding_agent_vcc
+    experiment: soccer-seen_corpus-ground_truth-qwen3.6-coding_agent_vcc

@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "q:e15653de56c10434",
+  "question": "Across NHL games with footage from 2019-20 through 2022-23, one player pairing fought in more games than any other. How did the team matchup change from their earliest fight to their latest?"
+ },
+ {
+  "id": "q:ea019f64fad9d0bf",
+  "question": "Among 2022-23 NHL regular-season games with footage that went beyond regulation after a team had trailed by at least two goals during the third period, how did those comeback teams fare in overtime-decided games versus shootout-decided games?"
+ },
+ {
+  "id": "q:4ad1eae97a44183e",
+  "question": "Matthew Tkachuk moved from Calgary to Florida in the summer of 2022. Counting his regular-season goals in the available game footage from his last Calgary season and his first Florida season, how did the share of his goals set up by his single most frequent primary passer change?"
+ },
+ {
+  "id": "q:d76f982a7de7afee",
+  "question": "Excluding fighting majors, one skater had by far the largest positive gap between penalties drawn and taken in the 2019-20 regular-season footage. How did his net penalties drawn per game change across 2019-20, 2021-22 and 2022-23?"
+ },
+ {
+  "id": "q:529cb8a1e425901e",
+  "question": "In the available NHL game footage from 2019-20 through 2022-23, only one skater scored three goals against the same goaltender in two different games. Counting those six goals, how many came with his team trailing, how many with the game tied and how many with his team leading at the moment he scored?"
+ },
+ {
+  "id": "q:6a840d92d83127d2",
+  "question": "Across games with footage from 2019-20 through 2022-23, two opponents tied for being penalized for fouling Matthew Tkachuk in the most games. Which of the two was penalized for fouling him against both NHL teams Tkachuk played for during that span?"
+ },
+ {
+  "id": "q:0bfdf3549cd17f97",
+  "question": "Nazem Kadri was injured on Evander Kane's boarding hit early in a 2022 Western Conference final game and later came back during the Stanley Cup Final, playing through the injury. In Colorado's 2022 playoff games with available footage, how did Kadri's faceoffs per game change between the games played before he was hurt and the games after his return?"
+ },
+ {
+  "id": "q:3d31dc73539daa0c",
+  "question": "Among regulation wins in the available footage from the 2019-20, 2021-22 and 2022-23 seasons, for the games tied for the largest successful comeback, what was the difference between their comeback times, measured from the opponent's goal that created the maximum deficit to the tying goal?"
+ },
+ {
+  "id": "q:38036e64aeac2307",
+  "question": "Across 2019-20 through 2022-23, what final result did the teams with the two largest improvements in shot-attempt differential from the first period to the third have in common?"
+ },
+ {
+  "id": "q:d91bb41ff29ff6e6",
+  "question": "In the available regulation footage from 2019-20 through 2022-23, one skater scored more goals against the same goaltender across two clubs than any other player. How did his goal total against that goalie change from his first club to his second?"
+ },
+ {
+  "id": "q:0ef02576684e00d5",
+  "question": "NHL teams often stop before a home game to honor one of their own veterans with an on-ice ceremony after he reaches a career milestone such as 1,000 games, 1,000 points or a franchise scoring mark. From 2019-20 through 2022-23, among skaters honored this way before home games with available footage, how did their scoring on ceremony night compare with their usual output for that club that season?"
+ },
+ {
+  "id": "q:84907d3d0af2db89",
+  "question": "From 2019-20 through 2022-23, in the available game footage, how much more common were deflection goals when the goal came within 10 seconds after a shown faceoff than among goals overall?"
+ },
+ {
+  "id": "q:0e9a0b199cdbcd89",
+  "question": "Among teammate pairs who combined as scorer and assist provider on at least one goal in the available game footage from 2019-20 through 2022-23, which pair completed the most passes to each other, counting both directions?"
+ },
+ {
+  "id": "q:171f567ba74a60d2",
+  "question": "After beating the depleted Bruins 3-1 on Dec. 16, 2021, Islanders goalie Semyon Varlamov said Boston was attacking the net and looking for rebounds. In the available footage, what share of Boston's shots on goal that night were followed by another Boston shot attempt within three seconds, compared with Boston's other 2021-22 games?"
+ },
+ {
+  "id": "q:1b7f7b8f62f5cbbc",
+  "question": "In NHL games with available footage from 2019-20 through 2022-23, a few starting goaltenders were pulled after giving up a pile of goals, only to be sent back in when the goaltender who replaced them was hurt or thrown out of the game. Which of those goaltenders ended up credited with the win?"
+ },
+ {
+  "id": "q:fc692e4ebfbe9ec2",
+  "question": "In Seattle's Jan. 10, 2023 win at Buffalo, Matty Beniers scored the go-ahead goal early in the third and set up Justin Schultz's insurance goal. What happened immediately before Beniers's go-ahead goal and immediately before his assist on Schultz's goal?"
+ },
+ {
+  "id": "q:a98d3d80b8fc300f",
+  "question": "In the available regulation footage from 2019-20 through 2022-23, how were the credited assists of the goaltender who led that span in assists divided between first and second assists?"
+ },
+ {
+  "id": "q:88da6e720e820fd0",
+  "question": "Some defensemen are very hard to beat one-on-one. In the available game footage from 2019-20, 2021-22 and 2022-23, playoffs included, among skaters who faced at least 50 deke attempts, who stopped the largest share above what would be expected given the season and where on the ice those dekes were attempted?"
+ },
+ {
+  "id": "q:d6ad203c5dec16f8",
+  "question": "In the 2021-22 Sabres-Senators game where Mark Jankowski scored a bizarre go-ahead goal while most skaters watched a melee at the benches, what breakdown created the chance?"
+ },
+ {
+  "id": "q:d97d181343bbe71a",
+  "question": "Joonas Donskoi scored Colorado's first goal and later added an empty-netter in the Avalanche's 2019-20 opener against Calgary. How did he score the two goals, in order?"
+ },
+ {
+  "id": "q:df01a03fb67ae6fa",
+  "question": "Across the available regulation footage from 2019-20, 2021-22 and 2022-23, how much playing time separated the goals when the same skater scored in the last 60 seconds of one period and again in the first 60 seconds of the next?"
+ },
+ {
+  "id": "q:dcc6764efffc9b6a",
+  "question": "After Anaheim's first regulation win of 2022-23 on Nov. 23, Troy Terry said the Ducks had developed a habit of becoming less aggressive when games were tied or they were ahead. In the available footage of Anaheim's earlier games that season, did their share of shot attempts actually drop when tied or ahead rather than trailing, once compared with the league-wide shift between those score states over the same early-season stretch?"
+ },
+ {
+  "id": "q:2ce1f10f396052c3",
+  "question": "Seattle's only lead in its 5-2 loss at Vancouver on Feb. 21, 2022 came on a short-handed goal. Kraken coach Dave Hakstol later said the Canucks' goal early in the third period was 'one we need a kill on.' Which Seattle players both set up the short-handed goal and made the mistakes that led to that third-period goal?"
+ },
+ {
+  "id": "q:86655c9ef8930bf0",
+  "question": "Jack Campbell replaced Stuart Skinner in Edmonton's Game 4 against Los Angeles and Games 5 and 6 against Vegas in 2023, stopping every shot he faced in each relief stint. What did Edmonton do on the scoreboard after Campbell entered in each of those three games, in order?"
+ },
+ {
+  "id": "q:65706d4470a70209",
+  "question": "Tampa Bay answered its 7-0 loss in Game 2 of the 2022 Stanley Cup Final by scoring six times in Game 3. In the available regulation footage, which of its Game 3 scorers had the biggest increase in successful offensive-zone entries from Game 2 to Game 3?"
+ },
+ {
+  "id": "q:1b8b242ccdb7fb47",
+  "question": "In Vancouver's 6-3 win over Colorado on March 6, 2020, Zack MacEwen said his line was 'creating offense off our forecheck.' Which of that line's goals did not come from the Canucks winning the puck back from Colorado during play?"
+ },
+ {
+  "id": "q:ed1850f9a5bd8f90",
+  "question": "Eight NHL clubs changed head coaches during the 2019-20 regular season. In those clubs' available regular-season footage, which team's share of attempts taken as slapshots, including hard slapshots, rose the most after the coaching change?"
+ },
+ {
+  "id": "q:1ad272d42e26ab5a",
+  "question": "Nick and Brett Ritchie were traded for each other in March 2023, and each brother scored in his first game for his new club. How were the two debut goals scored, from Nick's Calgary goal to Brett's Arizona goal?"
+ },
+ {
+  "id": "q:2060675c659f0766",
+  "question": "Just before the 2023 trade deadline, the NHL had its first trade of one brother for another. Counting 2022-23 regular-season games with available footage, which of the two brothers saw his goals per game rise more after the swap?"
+ },
+ {
+  "id": "q:f98a9b210cffdc1d",
+  "question": "From 2019-20 through 2022-23, in the available game footage, which skater scored the most goals on which his own goaltender was credited with an assist?"
+ },
+ {
+  "id": "q:646d40152032d9a9",
+  "question": "Minnesota won the opener of its 2023 first-round series at Dallas 3-2 in double overtime on Ryan Hartman's goal. Several of the regulation goals in that game were scored within seconds of a faceoff. Which player took the faceoff before two of those goals?"
+ },
+ {
+  "id": "q:78bb5448366b6776",
+  "question": "The 2022-23 team that set NHL records for both wins and points spent much of the season protecting leads. In its regular-season games with available footage, what share of all shot attempts did it take while leading, compared with while trailing?"
+ },
+ {
+  "id": "q:5f56e08e6f02c712",
+  "question": "After Calgary's 5-4 overtime win in Vancouver on March 31, 2023, Canucks coach Rick Tocchet pointed to Calgary's use of dump-ins and forechecking. In the available game footage, how did the share of Calgary's offensive-zone entries made by dump-in that night compare with the Flames' share over their other 2022-23 regular-season games?"
+ },
+ {
+  "id": "q:f4da71500ecd05e7",
+  "question": "On Nov. 30, 2021 in St. Louis, Corey Perry and Erik Cernak scored five seconds apart for Tampa Bay, the fastest pair of goals in Lightning history. In the 2021-22 season's available game footage, playoffs included, which pair of teammates scored two goals for their team even faster than that?"
+ },
+ {
+  "id": "q:343c4336c45e07e6",
+  "question": "From 2019-20 through 2022-23, playoffs included, some players switched clubs during a season and later faced a club they had already left that same season. In the available game footage, which player recorded the most points in such games against a club he had left earlier that season?"
+ },
+ {
+  "id": "q:78218e0bc01670be",
+  "question": "After Anaheim's 6-3 loss to Buffalo on Jan. 21, 2023, Dallas Eakins said Trevor Zegras had gotten much better at managing the puck. In the available regular-season game footage, measured against the rest of the Ducks in the same games, how did the share of Zegras's passes that ended up on an opponent's stick change from his 2021-22 season to the 2022-23 games before that night?"
+ },
+ {
+  "id": "q:5ab2c9e2d321f47b",
+  "question": "Darcy Kuemper beat Tampa Bay for the 2022 Stanley Cup with Colorado and then faced the Lightning again after signing with Washington. In the available game footage of his games against Tampa Bay, which Lightning players had a goal or an assist on a goal scored against Kuemper in every game in which the Lightning drove him from the net?"
+ },
+ {
+  "id": "q:274313ac603be418",
+  "question": "Across Washington's available 2021-22 meetings with Florida, one Capitals defenseman was at fault on three Aleksander Barkov goals, one in the regular season and two in the playoffs. What shot types did Barkov use on those three goals, in chronological order?"
+ },
+ {
+  "id": "q:42e9a2ccd43e6db8",
+  "question": "After scoring twice against Dallas on Dec. 21, 2022, Edmonton's Mattias Janmark remarked that he believed all of his points that season had come against former teams. In the available game footage up to that game, against which opponent had he already recorded a point despite never having played for them?"
+ },
+ {
+  "id": "q:5954a79325fd20ea",
+  "question": "Patrick Kane was traded from Chicago to the New York Rangers just before the 2023 trade deadline. Counting the regulation goals he scored or assisted on in the available 2022-23 footage, playoffs included, how did the share of those goals that also involved his most frequent scoring partner change from his Chicago games to his Rangers games?"
+ },
+ {
+  "id": "q:28d4ac46333e2d39",
+  "question": "In Ottawa's Feb. 27, 2020 win over Vancouver, the Senator playing his first home game in more than three months completed a hat trick. What was the Vancouver goaltending situation on each of his three goals, in scoring order?"
+ },
+ {
+  "id": "q:f0ac3906a6591d05",
+  "question": "Across the available regulation footage from 2019-20, 2021-22 and 2022-23, which scorer-goaltender pairing produced goals in the greatest number of different games?"
+ },
+ {
+  "id": "q:4c7a404277dfaa13",
+  "question": "Across the 2019-20 through 2022-23 games, which player progressed from two unsuccessful penalty shots in one season to an overtime penalty-shot winner in a later season?"
+ },
+ {
+  "id": "q:99f95e46572a05d8",
+  "question": "In the available regulation footage from the 2020 postseason, which opposing player pairs produced a three-game alternation in which one player hit the other, the second returned the hit in the next available meeting, and the first did so again in the third?"
+ },
+ {
+  "id": "q:120e496ee1c18544",
+  "question": "How did Tampa Bay's failed challenge of Jack Roslovic's second-period goal directly turn into Winnipeg's next score?"
+ },
+ {
+  "id": "q:01ccefc09fb7028e",
+  "question": "What attacking sequence turned Calgary's missed 3-on-1 into Justin Dowling's first NHL goal on Nov. 13, 2019?"
+ },
+ {
+  "id": "q:5fcbc2a5c833c827",
+  "question": "After Jeff Skinner's first four-goal game in Montreal on Feb. 13, 2022, Tage Thompson credited their line with forcing turnovers. Which Canadiens were each at fault on more of Skinner's goals than any other Montreal player?"
+ },
+ {
+  "id": "q:b20f824b17cffca3",
+  "question": "Pittsburgh erased a 6-3 third-period deficit in its 8-6 win over Vancouver on Nov. 27, 2019. Which Canucks skater made an error leading to both the tying goal and the deciding goal?"
+ },
+ {
+  "id": "q:aa0e26f5ec91f9e8",
+  "question": "In the available game footage from 2019-20 through 2022-23, which team scored the most regulation goals after one of its skaters was ejected, and how many?"
+ },
+ {
+  "id": "q:8b26e5d495b78200",
+  "question": "Across NHL games from 2019-20 through 2022-23 that were interrupted after puck drop by a problem with arena infrastructure or rink equipment, which game featured the largest deficit overcome by the eventual winner?"
+ },
+ {
+  "id": "q:3f554ea591c63620",
+  "question": "On March 8, 2022, Minnesota coach Dean Evason reunited Joel Eriksson Ek between Marcus Foligno and Jordan Greenway, and the trio combined for five points in a 5-2 win over the Rangers. In the available footage of the Wild's 2021-22 regular season, how did the number of goals on which all three of them earned a point change from the games before that reunion to the games from that night on?"
+ },
+ {
+  "id": "q:69e9cac628954c6f",
+  "question": "Brock Nelson tormented Pittsburgh as the Islanders swept their four-game 2022-23 season series. How many goals and assists did he have in New York's two February comeback wins over the Penguins?"
+ },
+ {
+  "id": "q:372bef4aaaef745d",
+  "question": "Adam Ruzicka was a healthy scratch for 10 of Calgary's first 11 games in 2022-23, then drew into the lineup for a run of consecutive games that ended on the night the Flames snapped a seven-game winless skid. Across that run, which Calgary player scored or assisted on every goal on which Ruzicka recorded a point?"
+ },
+ {
+  "id": "q:147a7b7e1199db32",
+  "question": "In the game where Dylan Holloway scored his first NHL goal during Edmonton's four-goal third-period comeback against the Rangers, what type of shot did all four Oilers goals have in common?"
+ },
+ {
+  "id": "q:7ba08c7929729782",
+  "question": "After Jack Campbell relieved Stuart Skinner in Edmonton's Game 4 comeback against Los Angeles, which Kings skater had the most shots saved by Campbell in the available regulation footage among players who had at least one shot stopped in both the second and third periods?"
+ },
+ {
+  "id": "q:861dd025f4462228",
+  "question": "Alex Ovechkin spent part of February 2020 stuck on 698 career goals before he reached 700. Among the opponents in the available games from that stretch, which team blocked the largest share of his shot attempts?"
+ },
+ {
+  "id": "q:9e672a74bdc27126",
+  "question": "Pavel Francouz lost his first career shutout bid to a late goal in consecutive Colorado wins in December 2019. What body position was he in on both shutout-breaking goals?"
+ },
+ {
+  "id": "q:9c1a1354e7129307",
+  "question": "Across 2019-20 through 2022-23, which goalie posted a shutout in the same game that he assisted a regulation goal visible in the available footage?"
+ },
+ {
+  "id": "q:253908c994c0dde8",
+  "question": "Dallas's Jamie Benn–Tyler Seguin line helped tie Winnipeg late and then won it 54 seconds into overtime on Feb. 23, 2022. What scoring credit did Benn and Seguin receive on the regulation equalizer and on the overtime winner?"
+ },
+ {
+  "id": "q:8c93fc3cc7781f3a",
+  "question": "Andre Burakovsky opened Colorado's sweep-clinching win over Nashville with the shot that went through the back of the net, then figured in both goals that erased and reversed the Predators' third-period lead. What was Burakovsky's scoring role on each of those three Avalanche goals, in order?"
+ },
+ {
+  "id": "q:4b76d089d296b5ba",
+  "question": "Anze Kopitar set a Kings opening-night record with five points and a hat trick against Vegas in October 2021. Which Golden Knights defender was involved in a defensive error on all three Kopitar goals?"
+ },
+ {
+  "id": "q:a34cb991b857a0aa",
+  "question": "Dallas beat Anaheim 5-0 on Dec. 1, 2022, a night Jason Robertson had a hat trick. One Duck fought Mason Marchment in the final minute of the first period. On how many of the Stars' goals was that Duck directly to blame, either at fault on the play or because the goal came on a power play from his penalty?"
+ },
+ {
+  "id": "q:d2ec27ef40b3bbbf",
+  "question": "Dylan Ferguson made 48 saves in his first NHL start as Ottawa won 2-1 at Pittsburgh on March 20, 2023. Which Penguins player was directly implicated in both Ottawa goals?"
+ },
+ {
+  "id": "q:27e0d4e9b0ca2d37",
+  "question": "Across Mark Scheifele's multi-goal performances against the Rangers in 2022-23, how did the teammate who set up both goals change from the first meeting to the second?"
+ },
+ {
+  "id": "q:538ffbda976de6b0",
+  "question": "Timo Meier moved from San Jose to New Jersey at the 2023 trade deadline. Among his 2022-23 regular-season goals whose finishing method is observable in the available game footage, how did his finishing profile change after the trade?"
+ },
+ {
+  "id": "q:7bc855de4a7b2b78",
+  "question": "Vegas fired coach Gerard Gallant in January 2020 and replaced him with Peter DeBoer. In the available footage of the Golden Knights' 2019-20 regular season, who most often took Vegas's opening faceoff under Gallant, and who did so under DeBoer?"
+ },
+ {
+  "id": "q:6d724ba286c83b66",
+  "question": "From 2019-20 through 2022-23, in NHL games whose available footage shows every regulation goal, some games went back and forth so evenly that no team ever scored two goals in a row, overtime included. Which such game had the most goals?"
+ },
+ {
+  "id": "q:4edecdeb8f4e55b4",
+  "question": "Philadelphia's nine-game winning streak in February and March 2020 ended with a 2-0 home loss to Boston, and in that run the Flyers scored five goals four times. Which Flyers had a goal or an assist in every one of those five-goal wins?"
+ },
+ {
+  "id": "q:1ff949620f1cd7d9",
+  "question": "Fighters sometimes renew old scores even after being traded. In the available 2022-23 NHL game footage, which two players fought each other in two different games and were both playing for different teams in the rematch than in their first fight?"
+ },
+ {
+  "id": "q:59118ee07e3e2631",
+  "question": "In the available footage from Detroit's opening eight-minute push against Zach Fucale in his shutout NHL debut, which Red Wings skater took the only shot attempt with Fucale screened?"
+ },
+ {
+  "id": "q:8e80863e40a549d6",
+  "question": "David Perron's sixth career hat trick against Los Angeles had one teammate involved in all three goals. What assist role did that teammate have on the hat-trick-clinching goal?"
+ },
+ {
+  "id": "q:299df64c16ffd5e3",
+  "question": "Across the 2019-20, 2021-22 and 2022-23 NHL regular seasons, counting only available games, one team won every game in which its season points leader recorded a point. Who scored the game-winning goals in that team's wins when he was held without a point?"
+ },
+ {
+  "id": "q:4224e3b90bfd0a7e",
+  "question": "Mitch Marner reached 500 career points in Toronto's 4-1 win over Detroit on Jan. 7, 2023, four days after Auston Matthews had reached the same mark. Did either star figure in the other's 500th point, and if so, how?"
+ },
+ {
+  "id": "q:7f09cfbdd54dbe63",
+  "question": "In Ottawa's 2022-23 wins over the Islanders and Flyers, Claude Giroux scored off assists by NHL debutants Ridly Greig and Tyler Kleven, respectively. How did Giroux's shot type change from the Greig-assisted goal to the Kleven-assisted goal?"
+ },
+ {
+  "id": "q:248999e071a0511f",
+  "question": "Mattias Janmark scored against former clubs in the available 2022-23 regulation footage. Against the one former club he scored against both at home and on the road, how did the score state immediately after his first goal change from the road win to the home win?"
+ },
+ {
+  "id": "q:5341ac3ddd790fd6",
+  "question": "Roope Hintz's first career hat trick, against Minnesota in the 2023 playoffs, contained a short-handed goal, an even-strength goal and a power-play goal, in that order. How many assists were credited on each of his three goals, in order?"
+ },
+ {
+  "id": "q:2d9def200df3c6a4",
+  "question": "Among the available regulation footage of wins where the eventual winner trailed after two periods and scored at least four third-period goals, which shot type was most common on its first go-ahead goal in each season from 2019-20 through 2022-23?"
+ },
+ {
+  "id": "q:9006acbc9eabf04f",
+  "question": "In the available regulation footage from 2019-20 through 2022-23, when a team that was still trailing with two minutes left came back to win in regulation, who scored its tying and winning goals, and how far apart were they?"
+ },
+ {
+  "id": "q:f982014c6831b176",
+  "question": "Troy Terry's first two career penalty shots were stopped by Pekka Rinne in Nashville and Jonas Johansson in Buffalo during 2019-20. How did the goalies' save posture change from the first attempt to the second?"
+ },
+ {
+  "id": "q:ede78045596e3a10",
+  "question": "Toronto and Tampa Bay met in the first round of the 2022 playoffs. In the available footage of that series, one Maple Leaf blocked far more of Nikita Kucherov's shot attempts than any teammate did. How many times as large was this player's share of Kucherov's blocked attempts as his share of Toronto's blocks on attempts by other Lightning shooters?"
+ },
+ {
+  "id": "q:444757040d8ca0d9",
+  "question": "Edmonton and Ottawa traded a short-handed goal and a power-play goal during the same second-period penalty on Feb. 11, 2023. Which Oiler was serving that penalty?"
+ },
+ {
+  "id": "q:4aee0d4cef395a37",
+  "question": "In Nashville's 6-5 shootout win at New Jersey on Jan. 30, 2020, which players scored in regulation and also converted a shootout attempt?"
+ },
+ {
+  "id": "q:d646a0383373e0ab",
+  "question": "Hockey's code says a player who lays out an opponent may have to answer for it by fighting one of that opponent's teammates. In the available NHL game footage from 2019-20 through 2022-23, playoffs included, which player most often had to drop the gloves with a teammate of the player he had just hit, within 20 seconds of the hit?"
+ },
+ {
+  "id": "q:5e70f37a403b0f85",
+  "question": "Roman Josi did not return after the first period of Nashville's 3-2 overtime loss to Winnipeg on March 18, 2023, and John Hynes said nobody could fill the captain's role in breaking the puck out of the zone, so the Predators would have to divide it up. In the available game footage of the 2022-23 regular season, from the second period of that game through the end of the season, what was the largest share of Nashville's successful breakouts made by any one Predator, compared with the share Josi himself had made before he got hurt?"
+ },
+ {
+  "id": "q:c21e4ce0df0c8e9a",
+  "question": "New Jersey fired John Hynes during the 2019-20 season and finished the year under interim coach Alain Nasreddine. In the available footage of that Devils season, which centre did New Jersey usually send out for the opening faceoff under each coach?"
+ },
+ {
+  "id": "q:43b9c492c4ddf0af",
+  "question": "In Ottawa's 2021-22 season, one opposing club was penalized for fouling Tim Stützle more often than any other in the available game footage. Which players from that club took penalties on Stützle that Ottawa turned into power-play goals?"
+ },
+ {
+  "id": "q:a888c080a66b40ff",
+  "question": "In November 2022 Marc-Andre Fleury set an NHL record by recording a regular-season shutout against his 28th different opponent. Which team became the 29th?"
+ },
+ {
+  "id": "q:4fc5bdc8773b0261",
+  "question": "Tampa Bay scored the fastest three-goal burst ever conceded by Chicago when Victor Hedman, Corey Perry, and Mikhail Sergachev struck in 32 seconds. What were their shot types in scoring order?"
+ },
+ {
+  "id": "q:be5988cba81a8f58",
+  "question": "Noah Gregor scored twice in 26 seconds after Edmonton breakdowns during San Jose's late-April visit to the Oilers. Which Oilers made the mistakes behind each goal, in scoring order?"
+ },
+ {
+  "id": "q:85701977ecb49ecb",
+  "question": "Across the available regulation footage from 2019-20 through 2022-23, which skaters assisted on every one of their team's goals in a game where the team scored at least three, and did that in more than one game?"
+ },
+ {
+  "id": "q:3bc580e623cc422b",
+  "question": "In the 2019-20 game where Dallas scored within the first 81 seconds of every period, what shot types did the Stars use on those three period-opening goals, in order?"
+ },
+ {
+  "id": "q:b38e68c750fee359",
+  "question": "Calgary fell to 0-18-3 in 2022-23 when trailing after two periods with its 3-2 loss to Vegas on March 23, 2023. Among the games from that stretch in the available footage, whenever the Flames battled back to tie it in the third period but still lost in regulation, which Calgary player's mistake led to the winning goal?"
+ },
+ {
+  "id": "q:ec0ac2ec7f5135e9",
+  "question": "The New York Islanders shut out the Rangers 3-0 at Madison Square Garden on the night Mathew Barzal recorded his 300th career point. In the build-up to two of the Islanders' three goals that night, an Islanders puck carrier beat the same Rangers player one-on-one. Who was that Rangers player?"
+ },
+ {
+  "id": "q:aca0943031545ed6",
+  "question": "Carolina's franchise-record 11-game winning streak in 2022-23 was followed by a four-game slide (0-3-1) that ended when Frederik Andersen came back from a 29-game injury absence. Across those four losses, how much total regulation time did the Hurricanes spend holding the lead?"
+ },
+ {
+  "id": "q:2f3594b7da5e95ee",
+  "question": "In the available footage of Montreal and Philadelphia's three-goal exchange in 72 seconds on Nov. 30, 2019, what were the finishing methods of those goals in order?"
+ },
+ {
+  "id": "q:949b45f67c8fc7ae",
+  "question": "On Oct. 29, 2021, Detroit trailed Florida 2-1 with about six minutes left when a shift of repeated shot blocks drew praise from Alex Nedeljkovic and Jeff Blashill, and Pius Suter later tied the game. Which Red Wing blocked shots on that shift and also set up Suter's tying goal?"
+ },
+ {
+  "id": "q:c0e80e0aad095d07",
+  "question": "Brandon Saad hurt his ankle when he was checked into the boards in Chicago's Dec. 19, 2019 game at Winnipeg, and he didn't play again until mid-January. In the available 2019-20 regular-season footage, how did Patrick Kane's involvement in Saad's goals change from before the injury to after Saad's return?"
+ },
+ {
+  "id": "q:1dfa44beb9e886df",
+  "question": "Before Jon Cooper benched the Point-Stamkos-Kucherov line for the third period of Tampa Bay's Mar. 4, 2023 loss at Buffalo, what role reversal had that line undergone in the scoring?"
+ },
+ {
+  "id": "q:647e3238bfe9b26f",
+  "question": "Across the available regulation footage from 2019-20 through 2022-23, which game featured two different opponent pairs where each player scored a goal caused by the other's mistake, with both exchanges completed before the third period?"
+ },
+ {
+  "id": "q:ffe062ef2bd8d165",
+  "question": "Across Arizona's 2019-20 meetings with Nashville in the available footage, Christian Dvorak scored once in the regular season and twice in the qualifying series. What shot types did he use on those three goals, in order?"
+ },
+ {
+  "id": "q:fd46eb97d43b7196",
+  "question": "From 2019-20 through 2022-23, teams sometimes framed their next game as a response to an embarrassing loss. What was their combined record in immediate rematches with the same opponent versus response games against a different opponent?"
+ },
+ {
+  "id": "q:a70bcddd4470f9d1",
+  "question": "Mark Jankowski went without a goal in Calgary's first 38 games of 2019-20. He then scored five goals in a seven-game burst that began with his first of the season in Ottawa. How many of those five goals turned out to be game-winning goals?"
+ },
+ {
+  "id": "q:369b7c762bd707e2",
+  "question": "When the Rangers beat the New York Islanders 4-1 on Nov. 24, 2021, the Islanders were without a long list of regulars because of COVID-19 protocol and injuries. In the teams' other three meetings that season, which Islander who had been out of the lineup that night was involved in the most Islanders goals, as scorer or assister?"
+ },
+ {
+  "id": "q:c3c7ffabb0aee110",
+  "question": "Tristan Jarry was one of Pittsburgh's best players over the first two-plus months of 2022-23, then got hurt in the Winter Classic on Jan. 2, 2023 and was out about a month. In the available footage of his 2022-23 games, how did the share of regulation goals he allowed on which Jarry himself made a mistake leading to the goal change from before that injury to after his return?"
+ },
+ {
+  "id": "q:715e2ca13442cde8",
+  "question": "Chris Kreider set the Rangers' single-season record for power-play goals in the season he scored 52 times. In the available regular-season footage from that season, how often did his most frequent primary setup man have the primary assist on Kreider's tip-in and redirected goals compared with his other goals?"
+ },
+ {
+  "id": "q:9bb0fdd568f79b0c",
+  "question": "Between 2019-20 and 2022-23, a number of NHL head coaches were fired by or left one club and later ran another club's bench against it. Counting only regular-season games in which a coach was actually behind the bench against a club he had coached earlier in that span, what was the coaches' combined record (wins, regulation losses, overtime or shootout losses) in the available games?"
+ },
+ {
+  "id": "q:67b9b1862a0c5679",
+  "question": "Across 2019-20, 2021-22 and 2022-23, which skaters had the most points in their first game back after at least three consecutive healthy scratches?"
+ },
+ {
+  "id": "q:ee94625495926c6f",
+  "question": "From 2019-20 through 2022-23, a handful of NHL teams won games after falling behind by four goals. In the available game footage, which of those comebacks wiped out the four-goal deficit in the least amount of game time?"
+ },
+ {
+  "id": "q:8be4990de6bff6fa",
+  "question": "Across the 2019-20, 2021-22 and 2022-23 seasons, several players scored against a team and then joined that opponent later in the same season. In the available game footage, which of them scored the most regular-season goals for his new team after the move?"
+ },
+ {
+  "id": "q:6addb8af1ba6cf1f",
+  "question": "In the available regulation footage from 2019-20 through 2022-23, when a scorer and one of his assisters had both played for the opponent earlier in the span, which scorer-assister pair did it in a win with the assister earning the primary assist?"
+ },
+ {
+  "id": "q:820439ff5bfdb96a",
+  "question": "In the available regulation footage from the 2022 first-round series between Toronto and Tampa Bay, who blocked Nikita Kucherov's shots most often for Toronto, and who did so against Steven Stamkos?"
+ },
+ {
+  "id": "q:8bab35127782e783",
+  "question": "In games from 2019-20 through 2022-23 where the available footage covers every regulation goal, among three-goal runs in which one player scored one goal, had the primary assist on another and the secondary assist on the third, what was the most common chronological order of those three roles?"
+ },
+ {
+  "id": "q:c7a793d767922686",
+  "question": "After Zach Parise's initially disallowed goal was restored on review in the Islanders' 5-2 win at Seattle on Feb. 22, 2022, which Kraken was charged with mistakes on each of New York's next two goals?"
+ },
+ {
+  "id": "q:df9c4169a264425f",
+  "question": "Shooters often say a goaltender making the first start of his NHL career is tough to beat because nobody has a book on him yet. Among goaltenders who made their first NHL start in an available game from 2019-20 through 2022-23 and also appeared in later available games in that span, how did their combined save percentage in those first starts compare with their combined save percentage in all their later games, playoffs included?"
+ },
+ {
+  "id": "q:37f3585318428cec",
+  "question": "Tuukka Rask re-signed with Boston in January 2022 after offseason hip surgery. After his fourth start back, a 5-3 loss at Anaheim, it was noted that he had played poorly in two of those four starts. In those two poor starts, on how many of the goals Rask allowed was he himself at fault?"
+ },
+ {
+  "id": "q:e8c677e138c5ca85",
+  "question": "Tampa Bay and Washington played a home-and-home in November 2022, beginning with a penalty-filled 5-1 Capitals win in Washington. In the available footage of the two games, one player fought in both. Whom did he fight in the second game?"
+ },
+ {
+  "id": "q:58bf2da5582b77f4",
+  "question": "When Dallas beat Chicago 2-1 in a shootout on Nov. 23, 2019, Anton Khudobin stopped both Jonathan Toews and Patrick Kane. Among the Blackhawks' later 2019-20 regular-season games that went to a shootout and are available, in how many did Toews and Kane both score in the shootout?"
+ },
+ {
+  "id": "q:a323990f97b09b3a",
+  "question": "John Tortorella's Columbus teams were known for blocking shots. Brad Larsen succeeded him as Blue Jackets coach for 2021-22. In the available regular-season game footage, how did the share of opponents' shot attempts that Columbus blocked compare with the league-wide share in 2019-20 under Tortorella, and then in Larsen's first season?"
+ },
+ {
+  "id": "q:75d5e2dbaf86a003",
+  "question": "Matthew Tkachuk was known for mixing it up after the whistle. Not counting fighting majors, what share of his penalties in the available footage came with the opponent he had fouled being penalized at the same moment for a foul on him, and how did that share change from his last season with Calgary to his first season with Florida, playoffs included?"
+ },
+ {
+  "id": "q:9826d5739cd699b2",
+  "question": "In late January 2022, three New York Islanders had played in every one of the team's games that season, but when the regular season ended Zach Parise was the only Islander to have played all 82. In what order did the other two lose their perfect attendance?"
+ },
+ {
+  "id": "q:31933eb5b455df76",
+  "question": "From 2019-20 through 2022-23, playoffs included, which pair, after one was penalized for fouling the other while they were opponents, later combined on the most goals as teammates with one supplying the primary assist?"
+ },
+ {
+  "id": "q:cd17029d77e81948",
+  "question": "From 2019-20 through 2022-23, playoffs included, when a team won despite being outshot in all three regulation periods, how did its shutout rate compare with the shutout rate for wins overall?"
+ },
+ {
+  "id": "q:31cf68bd214edbb8",
+  "question": "After Pittsburgh successfully challenged two Seattle goals in the second period on October 29, 2022, Jordan Eberle tied the game and Morgan Geekie put the Kraken ahead. How were those two valid response goals scored, in order?"
+ },
+ {
+  "id": "q:a5027123f49eabcc",
+  "question": "Cole Caufield tied Philadelphia twice on November 19, 2022—once on a five-on-three power play and again with three seconds left and an extra attacker. How did Carter Hart's sightline change between the two goals?"
+ },
+ {
+  "id": "q:c90d51e78828966e",
+  "question": "In the available regular-season footage, what was Joe Pavelski's most common goal-scoring shot type in 2019-20, 2021-22 and 2022-23, in chronological order?"
+ },
+ {
+  "id": "q:41a3eba7e5220b9f",
+  "question": "In chronological order, who was the most frequent primary assister on Alexander Ovechkin's regulation goals in the available regular-season footage in 2019-20, 2021-22 and 2022-23?"
+ },
+ {
+  "id": "q:399eaf4f75634f0f",
+  "question": "Sean Monahan's first Canadiens goal came against Toronto; on his return to Calgary, he helped on both Montreal goals. How did his scoring role change between those two nights?"
+ },
+ {
+  "id": "q:2d399a448f67441b",
+  "question": "Kirill Marchenko's first career hat trick helped Columbus upset Carolina on Jan. 7, 2023. How were the two power-play goals that built the Blue Jackets' 2-0 lead scored, in order?"
+ },
+ {
+  "id": "q:4e8f26e40cf33042",
+  "question": "Jonathan Marchessault scored twice as Vegas chased Sergei Bobrovsky in its 7-2 win in Game 2 of the 2023 Stanley Cup Final. How did his shooting method and the goaltender's sightline change from his first goal to his second?"
+ },
+ {
+  "id": "q:c6fc4b8ad03d6a44",
+  "question": "From 2019-20 through 2022-23, which goalies tied for the most saves after re-entering a game they had earlier been pulled from, without allowing another goal?"
+ },
+ {
+  "id": "q:7c2438d99a909423",
+  "question": "Across the available regulation footage from 2019-20 through 2022-23, playoffs included, how did teams' pass-completion advantage when trailing rather than leading change from the defensive zone to the neutral zone to the offensive zone?"
+ },
+ {
+  "id": "q:67c7ecb20259d764",
+  "question": "Of the NHL teams that changed head coach during the 2019-20, 2021-22 or 2022-23 regular season, which new coach had the largest rise in win percentage between his team's available games before and after the change?"
+ },
+ {
+  "id": "q:2a19a5b4dfb0822c",
+  "question": "How did the shot types on the two power-play goals compare with those on the two even-strength goals in Winnipeg's four-goal, 4:17 burst after Joel Farabee's major against Philadelphia on Dec. 15, 2019?"
+ },
+ {
+  "id": "q:e22fbab8edfdca0a",
+  "question": "Thomas Chabot was hurt early in the second period of Ottawa's March 16, 2022 home loss to Columbus and did not return until April 23, missing 19 games with a fractured hand. In the available 2021-22 regular-season footage, how did the other Senators' controlled breakouts per game while he was out compare with their rate in the games he played?"
+ },
+ {
+  "id": "q:3912f27024aa34ab",
+  "question": "The Seattle Kraken's first win in franchise history came 4-3 at Nashville in October 2021, and afterward Alex Wennberg admitted the team had taken a step back, trying to play it safe to protect its lead. In the game footage, how did the share of Seattle's exits from its own zone that were dump-outs, rather than skated or passed breakouts, change in the period Wennberg was describing compared with the periods before it?"
+ },
+ {
+  "id": "q:8d3f309a4934d91b",
+  "question": "After Philadelphia lost 4-1 at home to Chicago on Jan. 19, 2023, John Tortorella said the Flyers had not forechecked enough in the first or second period, adding, 'We're a forechecking team. I think we forgot that a little tonight.' In the available game footage, how did the share of the Flyers' entries into the attacking zone that were dump-ins, rather than carried or passed in, over the first two periods of that game compare with the same share over the first two periods of their other 2022-23 games?"
+ },
+ {
+  "id": "q:fc527f9200377eae",
+  "question": "Nashville recovered from a mistake-filled game to beat Washington 5-4 on Jan. 29, 2020. What was Ryan Johansen's role on Washington's opening goal and on Nashville's final two goals, in order?"
+ },
+ {
+  "id": "q:1cced35e51ef6a6e",
+  "question": "Brock Boeser and Elias Pettersson rekindled their connection in Boeser's hat trick at Los Angeles on Oct. 30, 2019. How were Boeser's first two goals set up and finished, in order?"
+ },
+ {
+  "id": "q:79bc4d8d58703e03",
+  "question": "Across the available regulation footage from 2019-20 through 2022-23, playoffs included, which opposing pair took the most faceoffs against each other in games where both players scored?"
+ },
+ {
+  "id": "q:099b6b95efb169c5",
+  "question": "Across the available regulation footage from 2019-20 through 2022-23, playoffs included, which opposing player pairs tied for the most goals in a reciprocal blame pattern—each player scored at least once on a goal for which the other was at fault?"
+ },
+ {
+  "id": "q:a1f037bffcea1c50",
+  "question": "In the available regulation footage, playoffs included, how did Zach Hyman's most common shot type change from 2019-20 with Toronto to 2021-22 with Edmonton?"
+ },
+ {
+  "id": "q:933322472cbd1eb3",
+  "question": "Jordan Binnington was ejected from St. Louis's 8-5 loss to Minnesota on March 15, 2023 for swinging his blocker at Ryan Hartman after Hartman scored. In the available footage of Wild–Blues games in which Binnington was in goal, how did Hartman's finishing on shots on goal against Binnington in the 2022-23 regular season compare with all their earlier meetings, including the 2022 playoffs?"
+ },
+ {
+  "id": "q:a86a2cd257035b1a",
+  "question": "In the available game footage from 2019-20, 2021-22 and 2022-23, two opponents were penalized for fouling Matthew Tkachuk in more games than anyone else. Which of the two had more of those penalties lead to power-play goals for Tkachuk's team?"
+ },
+ {
+  "id": "q:906585cf3e1b8874",
+  "question": "Goals banked in or jammed home from behind the goal line have a reputation as goals the goaltender should have stopped. In the available NHL game footage from 2019-20 through 2022-23, playoffs included, how much more often was the beaten goaltender himself blamed for goals scored from behind the net than for all other goals scored against a goaltender?"
+ },
+ {
+  "id": "q:fa35f8a27ec94797",
+  "question": "Ryan Strome finished more of Artemi Panarin's setups than any other Ranger in 2021-22, then left New York as a free agent. The free-agent center the Rangers signed that offseason opened 2022-23 centering Panarin's line. In the available regular-season footage, how did the share of Panarin-assisted Rangers goals scored by Panarin's center change from Strome in 2021-22 to that newcomer in 2022-23?"
+ },
+ {
+  "id": "q:fc9b78bac35e0800",
+  "question": "In Edmonton's 2022-23 games with available footage, regular season and playoffs, how did Connor McDavid's share of the Oilers' third-period goals that stretched a one-goal lead to two, empty-net goals excluded, compare with his share of all their regulation goals scored against a goaltender?"
+ },
+ {
+  "id": "q:3a73088fcfdec719",
+  "question": "Washington lost all six games it played without Alex Ovechkin in 2022-23, a run of nine straight losses without him dating back to the previous season. In the Capitals' available 2021-22 and 2022-23 regular-season games, using regulation shots on goal and regulation goals scored against a goaltender, how did the rest of the Capitals' shots on goal per game and shooting percentage in the games he played compare with the team's in the games he missed?"
+ },
+ {
+  "id": "q:b684802ecb081dbe",
+  "question": "Across the available footage from 2019–20, 2021–22 and 2022–23, which defender–scorer matchup recurred most often among goals attributed to a defender’s mistake while appearing in every season of the span?"
+ },
+ {
+  "id": "q:c7d75a1d1e114e96",
+  "question": "Which players scored hat tricks for two different clubs during the 2019–20, 2021–22 and 2022–23 span?"
+ },
+ {
+  "id": "q:129792364f5aeafe",
+  "question": "When Alex Tuch was absent for Buffalo's 7-4 win over Washington on Feb. 26, 2023, the rookie who replaced him on the top line assisted on two goals. How did the shot type change from his first assisted goal to his second?"
+ },
+ {
+  "id": "q:68d83237869324ce",
+  "question": "Among opponent pairs shown fighting in 2019-20 who later appeared as teammates, which pair directly combined on a goal in the available 2021-22 footage, and who set up whom?"
+ },
+ {
+  "id": "q:9d21a942df6bc8fc",
+  "question": "When Jon Cooper sat Tampa Bay's top line for the third period of the Lightning's March 4, 2023 loss in Buffalo, which Tampa Bay skater had the largest increase in his share of the team's shot attempts compared with the first two periods?"
+ },
+ {
+  "id": "q:7ab281182e952776",
+  "question": "In Game 7 of Dallas-Seattle on May 15, 2023, which Kraken players each blocked more than one shot during the Stars' only power play?"
+ },
+ {
+  "id": "q:fa672cbb3dc2a475",
+  "question": "On the night Quinton Byfield snapped an 11-game goal drought with the first two-goal game of his NHL career in 2021-22, Kings coach Todd McLellan said the young center had shown much more of a physical attitude, getting involved in piles, scrums and the net front. In the available 2021-22 game footage, how did Byfield's body-checking change from his games before that night to his games from that night through the end of the season?"
+ },
+ {
+  "id": "q:ba1a1a41e6651c47",
+  "question": "James Reimer made 29 saves in San Jose's 2-0 shutout win at Chicago on Nov. 28, 2021, and defenseman Mario Ferraro's shot-blocking that night drew notice. How many of the shots Ferraro blocked came while the Sharks were protecting a one-goal lead?"
+ },
+ {
+  "id": "q:4926a66b5f93bf44",
+  "question": "During the Islanders' seventh straight win, their forecheck twice turned Travis Sanheim's puck trouble into first-period goals. In scoring order, how did the initiating Islander's scoring role differ between those two plays?"
+ },
+ {
+  "id": "q:3c93e6522c4fbe72",
+  "question": "Braden Holtby's stickless save against Florida in November 2019 and Linus Ullmark's stickless save against Toronto in January 2023 each launched a goal at the other end. How did the finishing method change from the Capitals goal to the Bruins goal?"
+ },
+ {
+  "id": "q:27d5790d3276930f",
+  "question": "Among players whose first NHL goal and first career hat trick both occurred in the 2019-20, 2021-22 or 2022-23 games, whose first-goal primary assister also provided the primary assist on two of his hat-trick goals?"
+ },
+ {
+  "id": "q:bd8dce3f60d17985",
+  "question": "Vegas received two-goal return performances from Zach Whitecloud in his first game after hand surgery and Mark Stone in his second game after back surgery. How did the shot types on their two goals compare?"
+ },
+ {
+  "id": "q:d2770dcc1f8190c6",
+  "question": "Across Ottawa's three 2022-23 meetings with Philadelphia, which former Flyers teammate was both Claude Giroux's most frequent puck-battle opponent and the other participant in a body check involving Giroux in each game?"
+ },
+ {
+  "id": "q:96186fc191ca748b",
+  "question": "Vegas briefly celebrated Alex Tuch's apparent goal before Chicago turned a 2-1 deficit into a 3-2 lead in 65 seconds. How did Marc-Andre Fleury's position change between the two Chicago goals?"
+ },
+ {
+  "id": "q:e9dae53e1300fd64",
+  "question": "From 2019-20 through 2022-23, which team most often scored in both the opening minute and final minute of the same regulation period in the available footage?"
+ },
+ {
+  "id": "q:4303b2f1fc7f6472",
+  "question": "In Tampa Bay's 3-2 win over Boston on Dec. 12, 2019, Andrei Vasilevskiy stopped two David Pastrnak shots from the left circle and a Jake DeBrusk chance in close during the second period. What common posture did he use on all three saves?"
+ },
+ {
+  "id": "q:8eb5a1cae1bd2e1c",
+  "question": "In Boston's Nov. 10, 2022 win over Calgary, defensemen Noah Hanifin and Charlie McAvoy scored the game's two go-ahead goals. What goalie situation did the goals share?"
+ },
+ {
+  "id": "q:0dc59b2d32874f3a",
+  "question": "Thomas Chabot and Evgeny Kuznetsov each scored a late go-ahead goal in his return from an absence. Earlier in those games, which opposing scorer capitalized on each returnee's mistake, Chabot's game first?"
+ },
+ {
+  "id": "q:81e8b066303c436e",
+  "question": "Sidney Crosby scored twice in very different ways in Pittsburgh's Dec. 6, 2022 win over Columbus—first chipping a puck in while being shoved down, then having one deflect off him at the post. What goalie situation did the two goals share?"
+ },
+ {
+  "id": "q:c2f0077c8642a7d3",
+  "question": "In the available regulation footage from 2019-20 through 2022-23, which player scored the most unassisted goals that came directly from an opponent's mistake?"
+ },
+ {
+  "id": "q:d2660898cd727e30",
+  "question": "In the available regulation footage from 2019-20, 2021-22 and 2022-23, Brent Burns scored against Columbus once in each season. What was the season-by-season sequence of how he finished those goals?"
+ },
+ {
+  "id": "q:89d2ac46f17aeaf5",
+  "question": "In John Hynes's first game back in New Jersey as Nashville's coach, the Predators twice tied the game in the third period before winning in a shootout. Which Devils skater was implicated in the defensive breakdown on both equalizers?"
+ },
+ {
+  "id": "q:b305c482eeb6bea3",
+  "question": "From 2019-20 through 2022-23, when a team won after falling four goals behind and both teams changed goaltenders, how were the two changes positioned around the goal that made the score 4-0?"
+ },
+ {
+  "id": "q:ae4af6c8ad9ca8a3",
+  "question": "When Winnipeg became the first NHL team to blow a four-goal lead and still win by four, which Jets scored in one of Winnipeg's two four-goal bursts and recorded an assist in the other?"
+ },
+ {
+  "id": "q:828b4bceb04987da",
+  "question": "Winnipeg's injury-depleted qualifying-round win over Calgary produced the first career playoff goals for both a replacement rookie and the eventual game-winner. How were those two goals scored, in order?"
+ },
+ {
+  "id": "q:2b42152ec0a6b5e4",
+  "question": "Patrick Kane was traded from Chicago to the New York Rangers at the 2023 deadline. In the available 2022-23 game footage, comparing his most frequent pass receiver with the Blackhawks and his most frequent pass receiver with the Rangers, which player had a larger share of his goals in those games assisted by Kane?"
+ },
+ {
+  "id": "q:7f4131662185e6ce",
+  "question": "Joe Pavelski reached 1,000 career points in April 2023 with a goal on which he redirected a teammate's point shot, a goal described as typical of him. In the available footage of Dallas's 2022-23 regular season, on how many of Pavelski's redirected goals did that same teammate earn an assist?"
+ },
+ {
+  "id": "q:3e45e4ddaff8b2c8",
+  "question": "Chicago traded away Patrick Kane, Max Domi and other regulars before the March 3, 2023 trade deadline. In the available footage of the Blackhawks' 2022-23 games, one Blackhawk made the most successful offensive-zone entries per game after the deadline. How did his zone entries per game change from before the deadline to after it?"
+ },
+ {
+  "id": "q:4b372251ae405084",
+  "question": "During 2022-23, Jordan Staal's club faced the club of his brothers Eric and Marc in both the regular season and the playoffs. In the available footage of those meetings, which goal was set up by one Staal brother and came directly off another Staal brother's mistake?"
+ },
+ {
+  "id": "q:53eaf25efc6440fa",
+  "question": "Detroit's 5-1 loss at Pittsburgh on Feb. 16, 2020 completed a run of games in which the Red Wings took a 1-0 lead and then gave up four unanswered goals. Across that run, which Red Wings were charged with mistakes on the most goals against?"
+ },
+ {
+  "id": "q:80b28f8892ea15a8",
+  "question": "In Game 3 of the 2023 second-round series between Toronto and Florida, a Maple Leafs defenseman tripped Carter Verhaeghe and also crashed into his own goalie, Ilya Samsonov, who had to leave the game. In the available footage of that series, which Florida player hit that defenseman most often?"
+ },
+ {
+  "id": "q:7659e913d91d06f3",
+  "question": "Kirill Kaprizov was temporarily moved away from his usual line against Dallas on Nov. 18, 2021. Which new linemate assisted on Kaprizov's goal and then scored from a Kaprizov assist?"
+ },
+ {
+  "id": "q:0bda346121a1c6f9",
+  "question": "Troy Terry missed the first two penalty shots of his NHL career, then later won an overtime game against St. Louis with another penalty shot. What was his shot-selection sequence across those three attempts?"
+ },
+ {
+  "id": "q:c0925e24881440f5",
+  "question": "In the available regulation footage from 2019-20, 2021-22 and 2022-23, which skater was successfully beaten one-on-one by the greatest number of different puck carriers?"
+ },
+ {
+  "id": "q:5b62e59ff0c5a527",
+  "question": "Nicklas Backstrom missed the start of Washington's 2022-23 season while recovering from hip resurfacing surgery. In the available footage from before his season debut, which Capitals center took the faceoff on the most Alex Ovechkin goals that came just seconds after a draw?"
+ },
+ {
+  "id": "q:2600a86d47ec0dcb",
+  "question": "Jordan Martinook went without a point in Carolina's six-game first-round series in 2023, then had nine points through the first four games of the second round against New Jersey. How many of those nine points did he score in Games 2 and 3?"
+ },
+ {
+  "id": "q:fb097cb2cb6765a6",
+  "question": "Montreal acquired Kirby Dach from Chicago at the 2022 draft, and in November 2022 he said he was finding chemistry with two Canadiens on the club's top line. In the available game footage, how many faceoffs per game did Dach take in Montreal's 2022-23 games in which he figured in a goal together with either of those two linemates, compared with his 2021-22 games for Chicago?"
+ },
+ {
+  "id": "q:c249b380b4ded603",
+  "question": "In John Tortorella's first season behind Philadelphia's bench, 2022-23, the Flyers threw far more hits per game than in 2021-22. In the available regular-season footage, how did that rise in Flyers hits per game split between players who also suited up for Philadelphia in 2021-22 and the turnover in personnel (newcomers' hits minus those of departed players)?"
+ },
+ {
+  "id": "q:a6a0de941ca8c5fd",
+  "question": "In the available NHL game footage from 2019-20 through 2022-23, playoffs included, for the pair of opposing centers that took more faceoffs against each other than any other pair, how did their point totals compare over the games in which they met on the draw?"
+ },
+ {
+  "id": "q:c075e13ce6a3c2a2",
+  "question": "From 2019-20 through 2022-23, in the available game footage, which players were at fault on the opponent's goal that tied the game and sent it to overtime, and then scored the overtime winner themselves?"
+ },
+ {
+  "id": "q:f398238a324efc85",
+  "question": "Jonathan Huberdeau moved from Florida to Calgary after 2021-22. In the available regular-season regulation footage, how did his most frequent completed-pass recipient change from his final Panthers season to his first Flames season?"
+ },
+ {
+  "id": "q:7771e680be44d595",
+  "question": "From 2019-20 through 2022-23, the player who took the most shootout attempts without ever scoring still saw his team win most of those shootouts. In those wins, which of his teammates scored the most shootout goals?"
+ },
+ {
+  "id": "q:f82ab4d9c2fedb17",
+  "question": "Jeff Skinner scored Buffalo's tying and go-ahead goals 4:20 apart in the third period against Minnesota on March 4, 2022, each after an earlier try failed. How did his shot type change from the tying goal to the go-ahead goal?"
+ },
+ {
+  "id": "q:d30aa1076d6eb818",
+  "question": "Across the available Oilers-Predators games in which Leon Draisaitl scored at least twice in 2019-20, 2021-22 and 2022-23, what assist role or roles did the teammate who helped on a Draisaitl goal in every game have in each game, chronologically?"
+ },
+ {
+  "id": "q:3f6e2ead2c52edff",
+  "question": "In the available regulation footage from the 2019-20, 2021-22 and 2022-23 seasons, which hat-trick scorer turned both one of his own hits and one of his own takeaways directly into goals in the same game?"
+ },
+ {
+  "id": "q:0955a3958688fce1",
+  "question": "Counting overtime as part of a game's length, which team spent the largest share of a game in the lead and still lost, judging from the available footage of games from 2019-20 through 2022-23?"
+ },
+ {
+  "id": "q:c5601170520e5bd1",
+  "question": "In Game 6 of the Rangers' 2022 first-round series at Pittsburgh, Chris Kreider threw Mika Zibanejad's iPad to the ground after Zibanejad kept dwelling on a second-period breakaway that hit the post, and both players finished with two goals in the 5-3 win. From that breakaway to the end of the game, what was Zibanejad's part in the Rangers' scoring?"
+ },
+ {
+  "id": "q:097673671fd05b26",
+  "question": "In Nashville's March 29, 2022 win over Ottawa, the short-handed equalizer came after Anton Forsberg was stranded by the trapezoid rule, and the same Predator later scored the go-ahead goal. How did he score those two goals, in order?"
+ },
+ {
+  "id": "q:c450e4dd441f67cd",
+  "question": "In the available regulation footage from 2019-20 through 2022-23, when two teammates each scored on the other's primary assist in the same game, by how many percentage points was a same-period exchange more common in the regular season than in the playoffs?"
+ },
+ {
+  "id": "q:acecb93125ed9f2c",
+  "question": "Two longtime Chicago teammates finished 2019-20 through 2022-23 tied for the most shootout goals in the span. Counting their shootout attempts for any team, how did their combined shootout success in 2019-20 compare with their combined success over the two later seasons?"
+ },
+ {
+  "id": "q:9053c17ac44e01e3",
+  "question": "Arizona's 5-2 win at Florida on Jan. 7, 2020 included five second-period goals in a span of 5:19, and one Coyote figured in all three Arizona goals of that burst. Which Panther both earned a point on one of Florida's goals in the burst and was faulted on the goal that Coyote scored himself?"
+ },
+ {
+  "id": "q:c8edc5624a72b94b",
+  "question": "Arizona's only loss in its 2020 qualifying-round series against Nashville came in Game 2, after which Rick Tocchet said his players got frustrated by having their shots blocked. In the available game footage, what share of Arizona's regulation shot attempts did Nashville block in that game, compared with the rest of the series?"
+ },
+ {
+  "id": "q:ff9a42a4cb94f7a9",
+  "question": "Washington forward T.J. Oshie was often sent out for important offensive-zone draws. In the available footage of the games he played from 2019-20 through 2022-23, playoffs included, when an opponent leading the Capitals by one or two goals iced the puck in the last three minutes of regulation, what share of the ensuing faceoffs did Oshie take for Washington, compared with his share of the Capitals' other offensive-zone faceoffs in those games?"
+ },
+ {
+  "id": "q:4c1fb9a0e426ec79",
+  "question": "San Jose fired Peter DeBoer in December 2019, and interim coach Bob Boughner then talked about an open competition in goal between Martin Jones and Aaron Dell. In the Sharks' 2019-20 games with available footage, how did the split of starts between the two goalies change from DeBoer's games to Boughner's?"
+ },
+ {
+  "id": "q:08056dd6cda6ce19",
+  "question": "Carolina shut out the New York Rangers 2-0 in Game 2 of their 2022 second-round series, and one Hurricanes defenseman blocked five shots that night. In the other games of that series with available footage, on how many of the Rangers' goals was that defenseman charged with a mistake leading to the goal?"
+ },
+ {
+  "id": "q:06fa8d02b2bb5ae3",
+  "question": "After Boston beat Winnipeg 2-1 on Jan. 31, 2020, Jets coach Paul Maurice called Jake DeBrusk's winning goal a freak play: two of his players had their skates lock together and both fell. Which of those two Jets was at fault on both of Boston's goals that night?"
+ },
+ {
+  "id": "q:20400983ed30af0a",
+  "question": "Toronto and Tampa Bay met in the first round of the playoffs in both 2022 and 2023, and the Maple Leafs finally won the 2023 series. Counting each season's regular-season and playoff meetings between the two clubs in the available game footage, which Lightning skater was charged with a mistake on the most Toronto goals, and how did that player change from 2021-22 to 2022-23?"
+ },
+ {
+  "id": "q:01826cc3ac5b59af",
+  "question": "Ottawa moved Nicholas Paul to center twice in 2021-22 to cover absences—first after Shane Pinto was hurt, then while Tim Stützle was in COVID protocol. In the available footage, who was Paul's most frequent faceoff opponent in each of those games, in chronological order?"
+ },
+ {
+  "id": "q:4afd285059fbb7a0",
+  "question": "Mark Stone returned from back surgery for Vegas's 2023 first-round series against Winnipeg. Across the available Golden Knights wins, what scoring contributions did he record in each game, in chronological order?"
+ },
+ {
+  "id": "q:04e0af776b7425a7",
+  "question": "Among regulation goals from 2019-20 through 2022-23 explicitly described as coming immediately after the scorer finished serving a penalty, and shown in the available footage, which shot type was most common?"
+ },
+ {
+  "id": "q:3f4ea7f0b5e3ab77",
+  "question": "Among skater pairs who directly opposed each other in the available 2019-20 regulation footage and later became teammates, which pair assisted each other's goals most often across 2021-22 and 2022-23 combined?"
+ },
+ {
+  "id": "q:8d2b41f9774196a2",
+  "question": "Across the available 2019-20, 2021-22 and 2022-23 games, which players were stopped on a regulation penalty shot and then also missed a shootout attempt later in that same game?"
+ },
+ {
+  "id": "q:9ee9ab3cca44681a",
+  "question": "Late in the 2021-22 season, a Montreal Canadiens forward publicly accused Ottawa's Tim Stützle of feigning injury. In the available 2021-22 regular-season game footage, among penalties each player drew, meaning infractions called on an opponent against him, excluding fighting majors and any call where he was also penalized at the same stoppage, what was the accuser's per-game rate as a share of Stützle's?"
+ },
+ {
+  "id": "q:77fc9191116181ca",
+  "question": "Staying out of the penalty box is supposed to help a team win. In the available NHL games from 2019-20, 2021-22 and 2022-23, regular season and playoffs with overtime included, how did the winning percentage of teams that were not called for a single penalty compare with that of teams that were called for more penalties than their opponents, excluding any game with a penalty, such as a too-many-men bench minor, that could not be charged to one team?"
+ },
+ {
+  "id": "q:5c6ccdd269dd0d40",
+  "question": "Florida's Chris Tierney left the Panthers' 4-0 home win over Columbus on Dec. 13, 2022 after a second-period hit. How did Florida's hits and penalties against the Blue Jacket who delivered that hit change afterward compared with before it?"
+ },
+ {
+  "id": "q:349d98e0e6056ff9",
+  "question": "From 2019-20 through 2022-23, when an NHL team played on consecutive days and started the same goaltender both nights, did fatigue show up on the second night? Counting back-to-backs in which both games are available, how did those goalies' combined save percentage on the second night compare with the first?"
+ },
+ {
+  "id": "q:fcf5df8bf37f4863",
+  "question": "By late January 2022, one NHL team had already had six goals waved off for offside that season, the latest a would-be tying goal by Max Domi in a loss to Pittsburgh. In the available game footage, how did that team's rate of offside calls per game compare with the league average in the 2021-22 regular season and again in 2022-23?"
+ },
+ {
+  "id": "q:a68303e6b8fe6d0c",
+  "question": "A goal in the last minute of the second period is often called a backbreaker. In games with available footage from 2019-20 through 2022-23 that were tied or separated by one goal at the second intermission, how did teams that scored in the final minute of the second period, with no reply from the opponent in that minute, fare compared with what their intermission score alone would predict?"
+ },
+ {
+  "id": "q:ec5868e7d7dd05c3",
+  "question": "Michael Bunting was suspended for his illegal check to Erik Cernak's head in the 2023 Toronto-Tampa Bay playoff opener. Counting the hits and penalties each player had inflicted on the other in the available footage of their games up to that check, what was the tally between them?"
+ },
+ {
+  "id": "q:9989d51f1ca87df7",
+  "question": "After a 4-1 home loss to Chicago in January 2023, Philadelphia's coach described the Flyers as a team built around forechecking. Judged by how often they dumped the puck in rather than carrying it into the offensive zone, how did their league ranking change from the season before he arrived to his first season with the team, in the available regular-season footage?"
+ },
+ {
+  "id": "q:97a89e78eb522d37",
+  "question": "Florida was depleted by injuries and illness when two Charlotte call-ups scored against Detroit on Dec. 8, 2022. How did their finishing methods differ?"
+ },
+ {
+  "id": "q:8b716abb5b4d3747",
+  "question": "Patrice Bergeron scored four times against Detroit on Nov. 4, 2021, with Brad Marchand setting up every goal. What sightline pattern did Thomas Greiss face on the four goals in scoring order?"
+ },
+ {
+  "id": "q:fe4a5db29fdb5e1d",
+  "question": "Jordan Kyrou scored a hat trick against Columbus on March 11, 2023. Who carried St. Louis into the offensive zone before each of his three goals, in scoring order?"
+ },
+ {
+  "id": "q:b1748401f5833142",
+  "question": "Dylan Strome and Alex DeBrincat were reunited on a line for the first time that season when Chicago beat Los Angeles on Oct. 27, 2019. How did they set each other up on the goals they scored that night?"
+ },
+ {
+  "id": "q:05e183b7cff68a71",
+  "question": "In Seattle's first franchise win and first home win, the same player scored twice in each. What finishing method did his second goal use in both games?"
+ },
+ {
+  "id": "q:3d1b86a8f8a682d8",
+  "question": "Across the available regulation footage from 2019–20 through 2022–23, what combined record did teams post in games where their goaltender both assisted one of their goals and was credited with an error leading to an opponent goal?"
+ },
+ {
+  "id": "q:0ab000bb2c21a030",
+  "question": "New Jersey ended a 12-game skid against St. Louis and the Blues' eight-game winning streak on the night one Devils defenseman scored his first NHL goal. What roles did that defenseman play, in order, on the three goals involving him?"
+ },
+ {
+  "id": "q:1c2a35302f7a6748",
+  "question": "When Toronto ended Pittsburgh's five-game winning streak in November 2022, Rickard Rakell had an apparent equalizer waved off because the referee lost sight of the puck. What roles did Rakell play, in order, from that no-goal through the Penguins' lone goal?"
+ },
+ {
+  "id": "q:ae8e77a7a7e46c2b",
+  "question": "Across the available regulation footage from 2019–20, 2021–22 and 2022–23, which team’s most productive scoring period shifted one period earlier each season—from the third period to the second and then the first?"
+ },
+ {
+  "id": "q:e4ec5afb9666cf61",
+  "question": "In Minnesota's late comeback over Chicago after Marcus Foligno fought Andreas Englund, what neutral-zone pattern led to both of Marcus Johansson's goals?"
+ },
+ {
+  "id": "q:b713c151381c9875",
+  "question": "Seattle had two second-period goals overturned before finally tying Pittsburgh on Oct. 29, 2022. How did Jordan Eberle's role change from the first disallowed goal to the equalizer that followed the second?"
+ },
+ {
+  "id": "q:01d9320a85f28bd5",
+  "question": "Kyle Connor's third-period cross-check led to Colorado tying Winnipeg on Dec. 31, 2019, but he then put the Jets ahead for good and completed his hat trick. How did his finishing method change across those two post-penalty goals?"
+ },
+ {
+  "id": "q:a377f2f124981d21",
+  "question": "In the available regulation footage from 2019–20 through 2022–23, who had the shortest turnaround from taking a penalty to later scoring a goal that tied the game or put his team ahead?"
+ },
+ {
+  "id": "q:f51fcaf0340ac284",
+  "question": "Among regulation games from 2019–20 through 2022–23 whose available footage covers every goal, which team overcame the largest deficit in a win where two of its goaltenders faced shots?"
+ },
+ {
+  "id": "q:32731d444ec839ab",
+  "question": "Among NHL outdoor regular-season games from 2019-20 through 2022-23 whose available footage shows the teams' passing, in which game did the two teams' combined pass completion fall furthest below what those same teams managed in their indoor regular-season games that season?"
+ },
+ {
+  "id": "q:965f6a3ce6086f04",
+  "question": "Playoff hockey is supposed to bring more hitting. Between 2019-20 and 2022-23, how did playoff teams' hits per game in the postseason played without fans compare with their own regular-season rate that year, and how did that compare with the later postseasons played in front of crowds?"
+ },
+ {
+  "id": "q:67bdce762d1b9121",
+  "question": "After a 2023 playoff elimination game, Mathew Barzal said the Islanders had played aggressively for two periods but then sat back in the third period to try to protect their lead. In the game footage, how did the share of the Islanders' plays made in the opponent's end change from the first two periods to the part of the third period before the opponent tied the game?"
+ },
+ {
+  "id": "q:a7d8e6c0ec52a604",
+  "question": "Between 2019-20 and 2022-23, only one player picked up an assist on every goal of the same teammate's hat trick on two different nights. Who was that set-up man, and whose hat tricks did he feed?"
+ },
+ {
+  "id": "q:5ee7ddf376ed9da3",
+  "question": "New Jersey came back from 2-0 down to win 5-2 at Tampa Bay on March 19, 2023. Afterwards Lightning coach Jon Cooper blamed the turnaround first on one kind of goal and then said the rest came from another kind of mistake. How did the Devils' five goals actually split between those two explanations?"
+ },
+ {
+  "id": "q:f0453540c5e579b2",
+  "question": "In Game 5 of their 2022 second-round series, Edmonton and Calgary set an NHL playoff record for the fastest four goals scored by two teams. Across all games from 2019-20 through 2022-23 with available footage, regular season included, how many goals scored against a goaltender (rather than into an empty net) came in four-goal flurries that were even faster than that record burst?"
+ },
+ {
+  "id": "q:ce024c489c33d96a",
+  "question": "In the available game footage from 2019-20 through 2022-23, one player scored more goals than anyone else in the final minute of the first or second period. How did the share of his first- and second-period goals that came in those closing minutes compare with the league-wide share?"
+ },
+ {
+  "id": "q:c91f5e549c29015e",
+  "question": "From 2019-20 through 2022-23, among goaltenders who faced at least ten shootout attempts, how did the gap between the best shootout goalie's in-game save percentage and his shootout save rate compare with the same gap league-wide?"
+ },
+ {
+  "id": "q:570fbefb51435c51",
+  "question": "After ending a 13-game goal drought in late March 2023, Seattle rookie Matty Beniers said he felt he had been playing the same game before and after he started scoring again. In the available 2022-23 regular-season games, how did his shots on goal per game during that drought compare with his rate earlier that season?"
+ },
+ {
+  "id": "q:827c7b8c705be66a",
+  "question": "After his second straight shutout, a 3-0 win in Los Angeles in March 2022, Colorado's goaltender said the Kings' shots had come from the outside and that he had been able to see them. Over his 2021-22 regular-season appearances in the available game footage, how did his save percentage on shots that reached him through a screen compare with his save percentage when he had a clear view?"
+ },
+ {
+  "id": "q:db206a09335e6c9b",
+  "question": "During the 2021-22 season, Columbus coach Brad Larsen reacted to the Blue Jackets' fourth goal of the season being wiped out for offside by saying everybody understood the puck has to cross the blue line first, \"but maybe we have to go over it a bit.\" In the available regular-season footage, how did Columbus's rank among the 32 NHL teams in its share of the offside calls in its own games change from the start of the season through the game in which he said that to the rest of the regular season?"
+ },
+ {
+  "id": "q:db657230512b50f6",
+  "question": "Minnesota lost in overtime at St. Louis twice in April 2022. After one of those losses, Dean Evason said the last two goals the Blues scored in regulation \"were not great goals by us\" and that the Wild \"didn't make them earn those two.\" On each of those two goals, which Wild player was the last Minnesota skater to have the puck before St. Louis won it and went the other way to score?"
+ },
+ {
+  "id": "q:5ffb34e021a32d95",
+  "question": "Columbus coach Brad Larsen said the Blue Jackets turned the puck over on each of Washington's first three goals in the Capitals' 4-3 win in Columbus on Nov. 12, 2021. Columbus later fought back from 3-1 down to tie the game. Which Blue Jacket whose giveaway led to one of those three Washington goals had no part in either of the goals that brought Columbus back level?"
+ },
+ {
+  "id": "q:08696089ecf3c82f",
+  "question": "Mathew Barzal said the Islanders played aggressively for two periods of their 2023 first-round Game 6 loss to Carolina, then sat back in the third trying to protect their 1-0 lead before losing in overtime. How did the shot-attempt split between the teams change from the first two periods to the part of the third period the Islanders played with the lead?"
+ },
+ {
+  "id": "q:9ba113c45f5b51b4",
+  "question": "Twice in 2019-20, Winnipeg's Andrew Copp won the puck and skated the length of the ice to create a goal: once he scored himself, and once he set up a short-handed goal. How did the way he won the puck differ between those two plays?"
+ },
+ {
+  "id": "q:88193aed95953f01",
+  "question": "Minnesota alternated Filip Gustavsson and Marc-Andre Fleury in goal over the first three games of its 2023 first-round series against Dallas, and after the Stars scored seven times in Game 2, Dean Evason said nothing was on Fleury and it was all on the skaters. Over those three games, on how many of the Dallas goals each goalie allowed was that goalie himself charged with a mistake?"
+ },
+ {
+  "id": "q:da81534f9b6437e5",
+  "question": "Columbus came back from 3-1 down to force overtime at Ottawa on Dec. 14, 2019 before losing 4-3. Afterward Eric Robinson said the Senators had clogged the neutral zone, that the Blue Jackets were at their best when they got the puck in behind them and went to work on the forecheck, and that the period of the comeback was \"a product of that.\" In the available footage of that period, how many of Columbus's dump-ins set up one of its goals?"
+ },
+ {
+  "id": "q:cc4ab2ff82f27dbe",
+  "question": "Between 2019-20 and 2022-23, playoffs included, game stories noted several road goaltenders who were playing in or near the place where they grew up, in front of hometown crowds and family. Among those homecoming goalies, who beat his own save percentage from his other games that season by the widest margin?"
+ },
+ {
+  "id": "q:7c7053dd4e37e4fa",
+  "question": "Across NHL games from 2019-20 through 2022-23, playoffs included, the two skaters who were at fault on the most opponent goals in a single game set those marks in the same game. On how many of that game's goals were both of them at fault?"
+ },
+ {
+  "id": "q:985c243c4de05476",
+  "question": "At the 2023 trade deadline, Washington sent defenseman Erik Gustafsson to Toronto and got a young defenseman back from the Maple Leafs. In the available 2022-23 regular-season footage, how did the newcomer's share of the Capitals' successful breakouts compare with the share Gustafsson had handled for Washington before the trade?"
+ },
+ {
+  "id": "q:1714f287105bd18c",
+  "question": "After the New York Islanders beat Florida 2-1 on Nov. 9, 2019, one Islanders forward said the shift right after a goal is \"kind of huge.\" In the available 2019-20 regular-season game footage, how did that player's share of the Islanders' center-ice faceoffs immediately after a goal differ between goals New York allowed and goals New York scored?"
+ },
+ {
+  "id": "q:8b4abd0a90a745c1",
+  "question": "Anaheim's scorer of the fourth lacrosse-style goal in NHL history, against Montreal in January 2022, scored it on the shift that began right after Montreal had scored. Over the 2021-22 regular-season games he played that have available footage, how did his share of Anaheim's center-ice faceoffs taken immediately after an opponent's goal compare with his share of all Anaheim faceoffs in those games?"
+ },
+ {
+  "id": "q:ba147e1c631aaa92",
+  "question": "From 2019-20 through 2022-23, playoffs included, among games whose available footage shows every regulation goal and in which the lead changed hands the most times during regulation, in which one did the team that last went ahead in regulation still end up losing?"
+ },
+ {
+  "id": "q:1bc2bee97fd8c137",
+  "question": "From 2019-20 through 2022-23, playoffs included, in games whose available footage shows every regulation goal, defining a lead-flipping goal as one that put a team ahead after the other team had held the most recent lead, for the player who scored the most such goals, how often did his team go on to win those games compared with how often teams won after lead-flipping goals by all other players?"
+ },
+ {
+  "id": "q:48d2db1744f432c2",
+  "question": "Los Angeles and Buffalo traded routs in 2022-23 with Craig Anderson and Pheonix Copley in goal both nights. The Sabres won 6-0 in Buffalo on Dec. 13, 2022, and the Kings won 5-2 in Los Angeles on Feb. 13, 2023. In the period that decided each game, one goal from each involved the same three players, counting the scorer, the assisters and anyone charged with a defensive mistake, but with their sides flipped. Who were the three players?"
+ },
+ {
+  "id": "q:aff9565e2ceb42d6",
+  "question": "From 2019-20 through 2022-23, playoffs included, among NHL games whose available footage shows every regulation goal, in the game with the longest unbroken run of goals alternating between the two teams, the trailing team kept pulling within one goal and the leaders kept restoring a two-goal lead. What was the quickest that the leaders restored it?"
+ },
+ {
+  "id": "q:5a1bd1ddb4198227",
+  "question": "Nashville finished its 3-2 home loss to Ottawa on Dec. 10, 2022 with only four defensemen after losing two blueliners during the second period. In the available footage, several Senators hit one or both of those two defensemen in that game. When the clubs next met, which of those Senators did no Predator take a fighting or roughing penalty against?"
+ },
+ {
+  "id": "q:263ada195a7306ae",
+  "question": "In Game 2 of the 2023 Western Conference final, Dallas twice took the lead in regulation and Vegas twice tied it before the Golden Knights won 3-2 in overtime. Taking those four regulation goals in the order they were scored, what was Ryan Suter's involvement on each one?"
+ },
+ {
+  "id": "q:a65ac131d9dc5e82",
+  "question": "Vancouver snapped a four-game losing streak by beating Colorado 6-3 on March 6, 2020, after squandering third-period leads in its two previous losses. Which Canuck was at fault on the goal that tied the game in both of those losses?"
+ },
+ {
+  "id": "q:36cc4f785e9b5ac7",
+  "question": "In the available NHL game footage from 2019-20 through 2022-23, for the skater who was most often stripped of the puck in a battle by an opponent who then scored himself within 15 seconds, which goal scored off one of those steals ended up as the game-winning goal?"
+ },
+ {
+  "id": "q:01b8d925dfa50e05",
+  "question": "Connor McDavid was cut by Brady Skjei's high stick in the first period of Edmonton's Feb. 27, 2022 game at Carolina and had to leave for treatment. Which Oiler was at fault on every goal Carolina scored while McDavid was out?"
+ },
+ {
+  "id": "q:68e7ee26654aa205",
+  "question": "Among NHL skaters who played at least 20 available regular-season games in both 2021-22 and 2022-23, for the skater whose share of non-faceoff actions in the offensive zone fell more than anyone else's from one season to the next, how did the share of his own faceoffs taken in his defensive zone change in the available game footage of those two regular seasons?"
+ },
+ {
+  "id": "q:3eab53e42558f426",
+  "question": "From 2019-20 through 2022-23, playoffs included, for the NHL team that most often won games in which its opponent scored at least five goals, which of its skaters had at least one point in every one of those wins?"
+ },
+ {
+  "id": "q:62f9c984bf671972",
+  "question": "Patrick Kane scored in each of Chicago's three 2021-22 games against Anaheim. What shot type did he use on all three goals?"
+ },
+ {
+  "id": "q:53ece9953ab1de99",
+  "question": "In the available 2019-20 Washington games where Todd Reirden called timeout after the Capitals fell at least two goals behind, what was the scorer sequence in the game they came back to win?"
+ },
+ {
+  "id": "q:f8f654b6559d10a5",
+  "question": "In the comeback where Victor Olofsson had a goal overturned before later winning in overtime, how did the assist roles change between Tage Thompson's two third-period goals?"
+ },
+ {
+  "id": "q:701db04d52014f8b",
+  "question": "In the available regulation footage from 2019-20 through 2022-23, which scorer did this in the most games: beat two different opposing goalies and have at least one same teammate assist on goals against both?"
+ },
+ {
+  "id": "q:d590ca0853a761b8",
+  "question": "In the available regulation footage from 2019-20 through 2022-23, which scorers beat two different goalies in the same game on two goals set up by the same pair of teammates, with the two assisters swapping primary and secondary credit between the goals?"
+ },
+ {
+  "id": "q:589d08388558cd39",
+  "question": "How did the shot type and goaltender sightline change from Juraj Slafkovsky’s first NHL goal to his next one?"
+ },
+ {
+  "id": "q:d82b517ea70396cb",
+  "question": "Across the available NHL games from 2019-20 through 2022-23, whose successful first career penalty shot also became the game-winning goal?"
+ },
+ {
+  "id": "q:f7412e0e21894c0a",
+  "question": "Across the available regulation footage from the 2020, 2022 and 2023 playoffs, for the skater who was credited on every regulation goal his team scored in a victory after trailing by three, how was that involvement divided between goals and assists?"
+ },
+ {
+  "id": "q:3698729e70ed8371",
+  "question": "Across the available NHL games from 2019-20, 2021-22 and 2022-23, by how many percentage points did the final win rate for teams trailing by one goal after two periods exceed that of teams trailing by at least two?"
+ },
+ {
+  "id": "q:28813338d8ff1ecc",
+  "question": "In Edmonton's four-goal third-period comeback at the Rangers, Ryan McLeod carried the puck into the offensive zone before both the rally's opening and tying goals. What extra action did he make in the tying-goal buildup?"
+ },
+ {
+  "id": "q:5f5e52088a5942d0",
+  "question": "Across the available regulation footage from the 2019-20, 2021-22 and 2022-23 NHL games, which three Jets each scored once from another member's primary assist and each primary-assisted another member's goal during a comeback win that began with them down 2-0?"
+ },
+ {
+  "id": "q:ab0a317b3e3cc2a9",
+  "question": "Across the available NHL games from 2019-20, 2021-22 and 2022-23, in wins by teams that were outshot on goal in every regulation period, which regulation period contributed the most goals by those winning teams in each season, in season order?"
+ },
+ {
+  "id": "q:2e553485da03b2b1",
+  "question": "In the 2019-20 game in which Pittsburgh ended the Islanders' 10-game winning streak by erasing a 3-0 third-period deficit, how was Jared McCann involved, in order, in the three goals that tied the game?"
+ },
+ {
+  "id": "q:8af9e0cd3ad27c0e",
+  "question": "Mason Shaw made his long-awaited NHL debut for Minnesota against San Jose after recovering from three ACL surgeries. In the available game footage, how did his most frequent completed-pass recipient change between offensive-zone and defensive-zone passes?"
+ },
+ {
+  "id": "q:96abf709b6798316",
+  "question": "Vancouver had two apparent goals disallowed in the second period against Arizona on Dec. 3, 2022. What was the ordered sequence of reasons for the reversals?"
+ },
+ {
+  "id": "q:cc44a8519d15a6b5",
+  "question": "Among first NHL hat tricks in the available regulation footage from 2019-20 through 2022-23 where the scorer's team still lost, whose first two goals were set up by the same two teammates with the primary and secondary assist roles reversed?"
+ },
+ {
+  "id": "q:39a2e1887da2bab8",
+  "question": "Across the available regulation footage from 2019-20, 2021-22 and 2022-23, which skaters scored in a game but finished on the losing side after also being assessed at least three different named infractions in that game?"
+ },
+ {
+  "id": "q:a16fc9bc7055a0bd",
+  "question": "In Pittsburgh's comeback win over Vancouver where the Penguins erased a 6-3 third-period deficit, how was Evgeni Malkin involved, in order, in the goals he directly contributed to during the closing surge?"
+ },
+ {
+  "id": "q:ac602bba71496a7d",
+  "question": "In the late-second-period melee of Edmonton's 8-3 win at Calgary that ended with both goaltenders ejected, what sequence of infractions was Cam Talbot assessed for his clashes during the scrum?"
+ },
+ {
+  "id": "q:a297fcacce19cdd9",
+  "question": "In Toronto's Game 4 win that kept Florida from completing a sweep, how did the scoring role of the Maple Leaf credited on both William Nylander's referee-deflected opener and Toronto's insurance goal change between the two plays?"
+ },
+ {
+  "id": "q:b5a42278f8c7ce48",
+  "question": "In Sergei Bobrovsky's Panthers debut, Mikhail Sergachev assisted Tampa Bay's first three goals, the last restoring the Lightning lead on the same power play after Florida tied it short-handed. What were Sergachev's assist roles on those three goals, in order?"
+ },
+ {
+  "id": "q:a416c4baddd6c5d2",
+  "question": "On Jan. 16, 2022, Alex Ovechkin scored against Bruce Boudreau's Vancouver Canucks for his ninth goal in 12 games against his former coach, and Boudreau said afterward that he had told Ovechkin, \"No more.\" In the later Capitals–Canucks games available here with Boudreau still coaching Vancouver, how did Ovechkin's goals-per-game rate against him compare with that nine-in-12 pace?"
+ },
+ {
+  "id": "q:76aee1d751a48790",
+  "question": "Mathew Barzal, who grew up in the Vancouver suburb of Coquitlam, had reached the scoresheet in every one of his first 10 NHL games against the Canucks by January 2023. In the Islanders–Canucks games of that run available here, what play kept the streak alive latest in a game?"
+ },
+ {
+  "id": "q:95bdde0c660a09b7",
+  "question": "In Game 3 of the 2023 first-round series between Vegas and Winnipeg, Michael Amadio won it 5-4 in double overtime after a Jets defenseman's clearing attempt deflected to him, and Rick Bowness said afterward that Winnipeg would keep playing that defenseman. Earlier, the goal that put Vegas up 4-1 had been blamed on that same defenseman and one teammate. Through the Jets' three third-period goals that forced overtime, what was that teammate's assist role on each goal, in order?"
+ },
+ {
+  "id": "q:f8f0c6818ebea01f",
+  "question": "Jay Bouwmeester collapsed on the St. Louis bench in Anaheim on Feb. 11, 2020 and never played again. For the Blues teammate with whom Bouwmeester exchanged the most passes in 2019-20, who was that teammate's most frequent passing partner in each of St. Louis's first three games after the collapse with available footage, in game order?"
+ },
+ {
+  "id": "q:0b66479cc9b026fe",
+  "question": "Early in 2022-23, San Jose coach David Quinn said Erik Karlsson was \"playing like a Norris Trophy winner.\" In the available regular-season footage of Sharks games Karlsson played, counting regulation goals only, how did Karlsson's per-game balance of Sharks goals he scored or assisted on minus opponents' goals on which he was charged with the mistake that led to the goal change from 2021-22 to 2022-23?"
+ },
+ {
+  "id": "q:bbfc751bb994e539",
+  "question": "Carolina lost Andrei Svechnikov to a season-ending knee injury in March 2023, and Martin Necas kept setting up goals after that. In the available 2022-23 regular-season regulation footage, how did the share of Necas-assisted Carolina goals that were scored by defensemen change from the games Svechnikov played to the games he missed?"
+ },
+ {
+  "id": "q:4aa09d03ef367d17",
+  "question": "Kirill Kaprizov missed 13 games late in the 2022-23 season with a lower-body injury, and Minnesota had to find scoring elsewhere. Among Wild skaters who had also played earlier 2022-23 Minnesota games with Kaprizov in the lineup, for the skater whose points per game rose the most during the absence, which two teammates were most often credited alongside him on the goals he scored or assisted in the available games from that absence?"
+ },
+ {
+  "id": "q:1e814da8c0ffa9be",
+  "question": "In the available game footage from 2019-20 through 2022-23, for the three-player teammate group in which each member scored a goal assisted by the other two in the same game, two members remained teammates after the group's first trade. On regulation goals in the available footage on which both of those remaining teammates were credited, as scorer or assister, who was most often the third credited player before that trade and who was most often the third credited player after it, and on how many of those goals in each case?"
+ },
+ {
+  "id": "q:65fb8b8aa90850db",
+  "question": "Roman Josi matched Nashville's single-season points record for a defenseman in March 2020 and later passed David Legwand for the franchise career points lead in December 2022. How did Josi's role on the scoring play change between the record-matching point and the point that put him ahead of Legwand?"
+ },
+ {
+  "id": "q:5b4a77917f5b6616",
+  "question": "In the available regulation footage from the 2019-20, 2021-22 and 2022-23 NHL games, which components most often completed a Gordie Howe hat trick?"
+ },
+ {
+  "id": "q:bb8955a8a90855f3",
+  "question": "Across the available 2019-20, 2021-22 and 2022-23 NHL games, which team had two apparent goals taken away for the same reason in a single game?"
+ },
+ {
+  "id": "q:1541f6ae584954d4",
+  "question": "Across the available regulation footage from 2019-20, 2021-22 and 2022-23, which skaters supplied every goal for a multi-goal regulation winner even though that team was outshot on goal in each of the three periods?"
+ },
+ {
+  "id": "q:e5c9673eed324085",
+  "question": "Jon Cooper benched Tampa Bay's Brayden Point-Steven Stamkos-Nikita Kucherov line for the third period in Buffalo. What happened to their scorer-assist order from the last goal involving all three before the benching to the first goal involving all three in the next available game against Vegas?"
+ },
+ {
+  "id": "q:ff03dc9313646998",
+  "question": "After Carolina lost starting goalie Antti Raanta in Game 2 against Boston, how did the shot type change between the first and second Bruins goals against his replacement?"
+ },
+ {
+  "id": "q:2e09fbc826dbc160",
+  "question": "Jacob Markstrom combined a scoring credit with a foul in one period against Dallas on November 4, 2021, and did so again at Montreal on March 3, 2022. How did the order of his offensive and disciplinary contributions change?"
+ }
+]

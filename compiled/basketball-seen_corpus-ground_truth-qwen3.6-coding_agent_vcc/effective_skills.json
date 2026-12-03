@@ -1,0 +1,45 @@
+{
+ "candidate": "iter_010",
+ "parent": "iter_009",
+ "inherited": [
+  "game_stretch",
+  "locate_described_moment",
+  "population_count",
+  "profile_comparison"
+ ],
+ "added": [],
+ "modified": [],
+ "dropped": [],
+ "n_skills": 4,
+ "body_tokens": 1587,
+ "effective_skills": {
+  "game_stretch": {
+   "description": "For questions about a stretch inside one game (a run, a comeback, from a deficit or lead to a later moment, the closing minutes): pin both ends exactly and account for every event between them.",
+   "body": "1. Identify the game and confirm every premise the question states against it: date, opponent, final score, home or away, overtime, and for a playoff game its number in the series (count the series games before it).\n2. Fix the start: the first moment the stated condition holds \u2014 the named score, the lead or deficit first reaching its size, the largest deficit. If the condition holds more than once, take the occurrence that fits the other clues (period, time left, what followed). Decide whether the event that created the condition belongs to the stretch; usually the stretch is what happens after it.\n3. Fix the end the same way: the named basket, score or buzzer. \"The basket that first put them ahead\" is the first event after the start at which their score exceeds the opponent's; \"the end of regulation\" excludes overtime.\n4. List every event between the two ends, in recorded order and unfiltered. Several events can share one clock time; keep their order.\n5. Classify from that full list what the question asks about: points by team or player, shots made and missed, and how each possession of the team in question ended (a made basket, a miss the other team rebounded, a turnover). A lost ball may be recorded only as the opponent's steal or as an error that led to a basket: count each lost ball once, from whichever record exists. Note offensive rebounds that kept a possession alive.\n6. Reconcile: each team's points in the stretch must equal its score change between the two ends; the two teams' possession counts should differ by at most one; any size the question gives (a 17-0 run, a 14-point deficit) must match. If anything fails, a boundary or a classification is wrong: fix it.\n7. Report the values at both ends and the counts, in the question's unit.",
+   "body_sha": "586de1268db0fb87",
+   "origin_iter": 8,
+   "last_modified_iter": 8
+  },
+  "locate_described_moment": {
+   "description": "For questions that point to a game, play, occasion or group of players by narrative clues (a quote, a milestone, a record, an absence, a trade or signing) rather than by date: find it and verify every clue before analysing it.",
+   "body": "1. List every clue: people, month or date, opponent, score, place, milestone or record, quotes, injuries or absences, what came before or after.\n2. Search with the most selective clue first \u2014 a distinctive quote or phrase in the written game accounts, a rare event, an exact score \u2014 to get candidates.\n3. Check every other clue on each candidate and reject any that fails one. A clue no candidate matches means the search was wrong, not the question; widen it (nearby dates, other phrasings, the other team's perspective).\n4. If the clue is a threshold crossed during the game (a career mark, a record, a lead size), find the exact event that crossed it by counting up to it in order, not the first or last event of that kind.\n5. For a \"how\" question about one play (how a player got the ball, who was beaten, how it was set up), read the events immediately before and around it, including its descriptive detail, and describe the mechanism \u2014 a pass from whom, his own rebound of whose miss, a steal \u2014 not only the outcome.\n6. For a group defined in prose (players signed during an outbreak, players moved by a trade, players described as doing something), assemble the members from the written accounts and the rosters of the relevant dates, then check the list against any count the question states.\n7. Only then compute what the question asks about the located moment or group.",
+   "body_sha": "b206963604ad092f",
+   "origin_iter": 8,
+   "last_modified_iter": 8
+  },
+  "population_count": {
+   "description": "For questions that count, rank, or take a percentage over many games, players or plays (often across seasons): define the population exactly, check it against the question's own facts, then compute.",
+   "body": "1. Before computing, write down: (a) the unit being counted \u2014 a play, a possession, a player in one game, a team in one game, a game, a player-season; (b) every condition, one per line, keeping its edge words exactly (at least / more than / outright / only / every / first / last / in the same game / regular season or playoffs); (c) the quantity measured and the answer's form \u2014 one name, a set of names, a percentage, a difference in percentage points, values in chronological order.\n2. For each condition naming a category (a shot type, a court area, an offensive action, a hand, a kind of mistake or event), first list every value the data actually records for that attribute with its frequency, and decide which values the question's words cover. A category may be spelled several ways or split across values; a similar-sounding attribute may be the wrong one.\n3. Apply the conditions one at a time and note the population size after each. A condition about order (the next play, the first basket of a period, the last one before a buzzer, the basket that put a team ahead for good) must be checked on each game's ordered events, not on totals.\n4. Compare those sizes with every count, uniqueness or name the question states (\"five players\", \"the only team\", \"X and Y were the only ones\", \"the third such game\"). A disagreement means a condition is read wrongly or too loosely: revise and recount before going on. Hundreds of names for a \"which players\" question, or a population far larger than the wording implies, is the same signal.\n5. Take two or three members of the final population, including one near a cutoff, and read their underlying events to confirm every condition really holds for them.\n6. Compute. For a percentage keep numerator and denominator; for a difference of rates compute each rate from its own numerator and denominator first; for \"which / most\" look at the top several with their values to see ties and the margin, and report all tied members if the question allows more than one.\n7. Answer in the form fixed in step 1, with the key numbers behind it.",
+   "body_sha": "edad8358730f5dd8",
+   "origin_iter": 8,
+   "last_modified_iter": 8
+  },
+  "profile_comparison": {
+   "description": "For questions comparing a mix or rate in a subset (one game, wins, overtime, a stretch, a group of games) with a baseline (a season profile, other games, regulation, everywhere else): compute both sides the same way and rank the change.",
+   "body": "1. Define the subset and the baseline exactly, and whether the baseline includes the subset (a \"season profile\", \"his season average\") or excludes it (\"his other games\", \"everywhere else\").\n2. Use the same unit and denominator on both sides \u2014 shot attempts, made baskets, points, possessions. A share is a category's count over the total of that unit on the same side.\n3. Decide which attribute the question means (shot type, offensive action, court area, hand are different attributes) and which of its recorded values are in scope (for instance whether free throws count as shots). Treat events with no recorded value the same way on both sides, and say how.\n4. Compute every category on both sides in one pass, then the change \u2014 in percentage points for shares, in the question's unit for rates \u2014 and rank by it. Check the direction: \"increased the most\" wants the largest positive change, \"gained\" likewise.\n5. Check each side's denominator against an independent total (the official totals for that game, those games or that season).\n6. Report the category the question asks for, with its value on each side.",
+   "body_sha": "ba969173ed4d1092",
+   "origin_iter": 8,
+   "last_modified_iter": 8
+  }
+ }
+}

@@ -1,0 +1,28 @@
+You are grading a {sport} research Q&A pair.
+
+Question: {question}
+Ground Truth: {gt_answer}
+Prediction: {pred_answer}
+
+Task: Decide whether the Prediction correctly answers the Question and conveys the same substantive answer as the Ground Truth.
+
+Rules:
+
+* Judge the Prediction in the context of the Question, not by comparing the two answer strings in isolation.
+* Wording can differ. Synonyms, paraphrases, different grammatical forms, and equivalent ways of expressing the same answer are acceptable when they preserve the same meaning.
+* Information already explicitly established by the Question does not need to be repeated in the Prediction.
+* The Prediction must preserve any Ground Truth detail that is not already supplied by the Question and is necessary to distinguish the correct answer from a materially different answer.
+* When the Ground Truth gives concrete numbers or facts as evidence for its answer, the Prediction must preserve enough of that evidence to substantiate the same answer. Omitting necessary supporting evidence makes the Prediction incomplete.
+* No fixed answer format or separate evidence section is required. Concise equivalent expressions are acceptable, and redundant details need not be repeated.
+* Answer-specific qualifiers such as occurrence, rank, ordinal, subtype, location, action, or other distinguishing properties must be preserved when they are necessary to identify the correct answer.
+* Domain-specific labels that refer to materially different concepts, event types, play types, actions, or categories are not interchangeable merely because their wording is similar.
+* Extra context is acceptable if it does not contradict or change the requested answer.
+* For numerical answers, mathematically equivalent representations are acceptable. A fraction, decimal, or percentage may be accepted when it represents the same value. After converting to the same quantity and unit, allow only ordinary rounding differences of at most 0.1 in the stated unit. Do not accept a materially different numerical value merely because it has the same direction or approximate magnitude as the Ground Truth.
+* A unit may be omitted when the Question already makes the unit explicit and the Prediction is otherwise unambiguous. A unit or qualifier must be preserved when omitting it would change or obscure the meaning.
+* Pronouns or shortened references are acceptable when their referent is unambiguous from the Question.
+* If the Prediction contains a materially incorrect or contradictory statement about the requested answer, mark it Wrong even if it also contains some correct information.
+* If the Prediction says "Not found", "I cannot find...", or similar, and the Ground Truth provides a specific answer, mark Wrong.
+* "0" is a valid numeric answer and is NOT equivalent to "not found".
+
+Return exactly one JSON object on a single line:
+{{"verdict": "Right" | "Wrong", "reason": "<one short sentence>"}}
