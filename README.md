@@ -208,6 +208,7 @@ cp experiments/templates/compile.yaml experiments/<version>/experiment.yaml
 #   agent.class: compiled/<version>/candidate.py:Candidate
 #   loop.iterations: 0
 #   loop.skill: ../common/STATIC.md
+scripts/node_mode.sh eval
 evo run --experiment <version> --prepare-only
 evo test --run <run id> --candidate iter_000 --name test
 ```
