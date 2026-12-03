@@ -3,6 +3,9 @@ runs/
 builds/
 scratch/
 
+# the corpus, downloaded into data/inference_corpus/
+data/
+
 # the leakage barrier: answer files never enter git or a workspace
 benchmarks/answers/
 
@@ -19,12 +22,12 @@ __pycache__/
 .venv/
 
 # SLURM output written where a job was launched. loop/evaluate.py sends its logs elsewhere; a stray
-# one must never make the tree dirty and block the next run.
+# one would make the tree dirty, and a build made then records its commit as `<commit>-dirty`.
 slurm-*.out
 slurm-*.err
 
 # NFS placeholders: the old copy of a file edited while a process holds it open. They disappear on
-# their own, and one in a commit leaves the tree dirty once it goes, which stops `evo run`.
+# their own, and one in a commit leaves the tree dirty once it goes.
 .nfs*
 
 # credentials, read by evosearch/services.py. services.env is versioned and this must never be.

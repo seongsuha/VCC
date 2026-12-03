@@ -248,6 +248,10 @@ VCC/
 └── tests/
 ```
 
+## License
+
+Code is MIT (see [`LICENSE`](LICENSE)).
+
 ## Citation
 
 ```bibtex
