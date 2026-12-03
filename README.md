@@ -1,6 +1,6 @@
 # VCC: Video Corpus Compiler
 
-**Paper:** <!-- TODO: arXiv link -->  ·  **Dataset:** <!-- TODO: Hugging Face link -->
+**Paper:** <!-- TODO: arXiv link -->  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)
 
 Code for *Learning to Compile Video Corpora for Agentic Analysis*.
 
@@ -61,7 +61,8 @@ your partition allows less.
 ## Data
 
 ```bash
-# TODO: Hugging Face download command
+hf download MVP-Group/VCI --repo-type dataset --include "inference_corpus/*" --local-dir data
+hf download MVP-Group/VCI --repo-type dataset --include "answers/*" --local-dir benchmarks
 ```
 
 ```
