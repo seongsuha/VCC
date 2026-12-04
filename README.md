@@ -62,7 +62,9 @@ your partition allows less.
 
 ```bash
 hf download MVP-Group/VCI --repo-type dataset --include "inference_corpus/*" --local-dir data
-hf download MVP-Group/VCI --repo-type dataset --include "answers/*" --local-dir benchmarks
+for f in data/inference_corpus/*/*/*.tar.gz; do tar -xzf "$f" -C "$(dirname "$f")"; done
+hf download MVP-Group/VCI --repo-type dataset --include "qa/*" --local-dir benchmarks
+python scripts/split_qa.py      # writes benchmarks/answers/ from benchmarks/qa/
 ```
 
 ```
@@ -76,7 +78,8 @@ data/inference_corpus/
 └── default/                                  # generated descriptions, same layout
 benchmarks/
 ├── sets/<set>/questions.json                 # in the repo
-└── answers/<set>.json                        # from Hugging Face
+├── qa/<set>.json                             # from Hugging Face: each question with its answer
+└── answers/<set>.json                        # written by scripts/split_qa.py
 ```
 
 The corpus holds descriptions of the game video, not the video itself. If you need the game videos,

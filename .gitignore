@@ -8,6 +8,7 @@ data/
 
 # the leakage barrier: answer files never enter git or a workspace
 benchmarks/answers/
+benchmarks/qa/
 
 # scratch. Ignored as a directory rather than by pattern: a pattern only catches what someone
 # anticipated, and a copy of an answer key written here would walk straight around the rule above.
