@@ -2,6 +2,8 @@
 
 **Paper:** [arXiv:2612.06693](https://arxiv.org/abs/2612.06693)  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)
 
+![VCI questions and the Video Corpus Compiler](assets/vcc_overview.png)
+
 Code for *Learning to Compile Video Corpora for Agentic Analysis*.
 
 VCC learns how to organize a multimodal video corpus for an agent that answers analytical questions
@@ -10,6 +12,8 @@ answers and traces on training questions and writes a revised version of the age
 representation, its tools and its strategies. A revision is kept when it improves accuracy or lowers
 the cost of a question. The result, the **compiled corpus**, is reused on new questions, on a larger
 corpus, or on another sport.
+
+![From raw clips to queryable attributes, one row per event](assets/compiled_example.png)
 
 The benchmark, **VCI** (Video Corpus Intelligence), has analytical questions over basketball, soccer
 and hockey seasons: game video, game reports and statistics.
@@ -261,6 +265,7 @@ VCC/
 ├── configs/                 corpora, GPU layout, run groups, scopes
 ├── benchmarks/sets/         questions
 ├── scripts/  slurm/         node, build and description helpers
+├── assets/                  the README's figures
 └── tests/
 ```
 
