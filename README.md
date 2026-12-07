@@ -1,6 +1,6 @@
 # VCC: Video Corpus Compiler
 
-**Paper:** <!-- TODO: arXiv link -->  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)
+**Paper:** [arXiv:2612.06693](https://arxiv.org/abs/2612.06693)  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)
 
 Code for *Learning to Compile Video Corpora for Agentic Analysis*.
 
@@ -272,8 +272,12 @@ Code is MIT (see [`LICENSE`](LICENSE)).
 
 ```bibtex
 @misc{ha2026vcc,
-  title  = {Learning to Compile Video Corpora for Agentic Analysis},
-  author = {Ha, Seongsu and Li, Baiqi and Bertasius, Gedas},
-  year   = {2026}
+  title         = {Learning to Compile Video Corpora for Agentic Analysis},
+  author        = {Ha, Seongsu and Li, Baiqi and Bertasius, Gedas},
+  year          = {2026},
+  eprint        = {2612.06693},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.06693}
 }
 ```
