@@ -1,17 +1,21 @@
 # VCC: Video Corpus Compiler
 
-**Paper:** [arXiv:2612.06693](https://arxiv.org/abs/2612.06693)  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)
+**Paper:** [arXiv:2612.06693](https://arxiv.org/abs/2612.06693)  ·  **Project Page** (coming soon)  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)  ·  **[Video (0:58, MP4)][video]**
 
-![VCI questions and the Video Corpus Compiler](assets/vcc_overview.png)
+[![Video Corpus Compiler overview. Open the MP4 with audio.](assets/vcc_preview.webp)][video]
+
+[video]: https://github.com/seongsuha/VCC/raw/refs/heads/main/assets/vcc_promo.mp4
 
 Code for *Learning to Compile Video Corpora for Agentic Analysis*.
 
 VCC learns how to organize a multimodal video corpus for an agent that answers analytical questions
-about it. It starts from a coding agent working on the raw corpus files. A proposer reads the agent's
-answers and traces on training questions and writes a revised version of the agent: its corpus
-representation, its tools and its strategies. A revision is kept when it improves accuracy or lowers
+about it. An analysis agent answers training questions using the raw corpus. A coding agent reads
+the analysis agent's answers and execution traces and proposes changes to the corpus representation,
+tools, and strategies. A revision is kept when it improves accuracy or lowers
 the cost of a question. The result, the **compiled corpus**, is reused on new questions, on a larger
 corpus, or on another sport.
+
+![VCI questions and the Video Corpus Compiler](assets/vcc_overview.png)
 
 ![From raw clips to queryable attributes, one row per event](assets/compiled_example.png)
 
@@ -36,7 +40,7 @@ pytest                                                       # needs neither dat
 ```
 
 Download Elasticsearch 9.2.3 from elastic.co, turn security off and let the GPU node reach it. The
-Coding agent does not use Elasticsearch; every other agent does.
+shell agent runs without Elasticsearch. The other analysis agents require it.
 
 ```bash
 echo 'xpack.security.enabled: false' >> elasticsearch-9.2.3/config/elasticsearch.yml
@@ -187,8 +191,8 @@ adapts the compiled version reads the target corpus (`deployment_agent.corpus_ac
 
 ## Compiled versions
 
-`compiled/` holds the paper's compiled Coding agents: `candidate.py` (the agent, its representation
-and its tools) and `effective_skills.json` (its research skills).
+`compiled/` holds the paper's compiled versions of the shell agent. Each version includes
+`candidate.py` (the agent, its representation and its tools) and `effective_skills.json` (its research skills).
 
 | `compiled/<version>` | Video mode | Corpus | Scored on |
 |---|---|---|---|
@@ -226,16 +230,17 @@ The unseen-sport version is built on basketball 18-19_to_22-23; add
 
 ## Agents and models
 
-An experiment chooses its agent with `representation`:
+The `representation` setting determines how the analysis agent accesses the corpus.
 
 | Agent | `representation` | Reads the corpus through |
 |---|---|---|
-| Coding agent | `raw_files` | a shell over the raw corpus files |
+| Shell agent | `raw_files` | a shell over the raw corpus files |
 | Retrieval agent | `flat_es` | search over one index of documents and clips |
 | + Graph | `graph_es` | events and players as a graph |
 | + Hierarchy | `hierarchy_es` | seasons, months, games and periods, down to time segments |
 
-VCC compiles the Coding and Retrieval agents. + Graph and + Hierarchy are evaluated as they are.
+VCC can compile the corpus for the shell agent or the retrieval agent.
+We evaluate + Graph and + Hierarchy without compilation.
 
 | Model | Used as | GPUs | Served by |
 |---|---|---|---|
@@ -244,7 +249,7 @@ VCC compiles the Coding and Retrieval agents. + Graph and + Hierarchy are evalua
 | `gpt-5.6-sol` | agent | – | the OpenAI API; the fields are in `compile.yaml` |
 | `Qwen/Qwen3-VL-8B-Thinking` | the `document_qa` and `video_qa` tools | 1 | the held node |
 | `BAAI/bge-m3` | search embeddings | 2 | the held node |
-| `claude-opus-5-5` | proposer | – | the Claude Code CLI |
+| `claude-opus-5-5` | coding agent (proposer) | – | the Claude Code CLI |
 
 GPU assignment lives in `configs/gpus.yaml`.
 
@@ -265,7 +270,7 @@ VCC/
 ├── configs/                 corpora, GPU layout, run groups, scopes
 ├── benchmarks/sets/         questions
 ├── scripts/  slurm/         node, build and description helpers
-├── assets/                  the README's figures
+├── assets/                  the README's video and figures
 └── tests/
 ```
 
