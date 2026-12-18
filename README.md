@@ -1,10 +1,8 @@
 # VCC: Video Corpus Compiler
 
-**Paper:** [arXiv:2612.06693](https://arxiv.org/abs/2612.06693)  ·  **Project Page** (coming soon)  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)  ·  **[Video (0:58, MP4)][video]**
+**Paper:** [arXiv:2612.06693](https://arxiv.org/abs/2612.06693)  ·  **Project Page** (coming soon)  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)
 
-[![Video Corpus Compiler overview. Open the MP4 with audio.](assets/vcc_preview.webp)][video]
-
-[video]: https://github.com/seongsuha/VCC/raw/refs/heads/main/assets/vcc_promo.mp4
+![Video Corpus Compiler overview](assets/vcc_preview.webp)
 
 Code for *Learning to Compile Video Corpora for Agentic Analysis*.
 
