@@ -1,6 +1,6 @@
 # VCC: Video Corpus Compiler
 
-**Paper:** [arXiv:2612.06693](https://arxiv.org/abs/2612.06693)  ·  **Project Page** (coming soon)  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)
+**Paper:** [arXiv:2612.06693](https://arxiv.org/abs/2612.06693)  ·  **[Project Page](https://mvp-group.github.io/vcc/)**  ·  **Dataset:** [MVP-Group/VCI](https://huggingface.co/datasets/MVP-Group/VCI)
 
 ![Video Corpus Compiler overview](assets/vcc_preview.webp)
 
